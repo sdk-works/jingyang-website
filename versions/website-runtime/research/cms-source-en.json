@@ -1,0 +1,232 @@
+{
+  "settings": {
+    "id": 1,
+    "brand": "JINGYANG",
+    "companyName": "Shandong Jingyang Greenhouse Technology Co., Ltd.",
+    "icp": "鲁ICP备2026069637号",
+    "tagline": "A better environment for growth",
+    "email": "jingyangwenshikeji@163.com",
+    "phone": "+86 15275898666",
+    "whatsapp": "8615275898666",
+    "address": "No. 8 Hongtu Street, Industrial Park, Shen County, Liaocheng, Shandong, China",
+    "heroTitle": null,
+    "heroDescription": "Jingyang brings together greenhouse research, design, construction and supporting systems, planned around your crops, climate and growing ambitions.",
+    "about": "Shandong Jingyang Greenhouse Technology Co., Ltd. is based in Shen County, Liaocheng, Shandong, China. The company provides greenhouse research, design, construction, supporting systems, components and related services.\n\nJingyang focuses on quality and customer service, with projects presented on its existing website across Shandong, Henan, Hebei, northeastern China, Shanxi, Shaanxi, Jiangsu and Anhui.",
+    "demoMode": true,
+    "seo": {
+      "title": "Jingyang Greenhouse | Greenhouse Structures & Growing Systems",
+      "description": "Explore glass, polycarbonate, solar and multi-span film greenhouses, with design, construction and supporting systems from Jingyang Greenhouse."
+    },
+    "updatedAt": "2026-12-16T13:00:30.670Z",
+    "createdAt": "2026-12-16T12:54:42.632Z",
+    "globalType": "site-settings"
+  },
+  "products": [
+    {
+      "id": 10,
+      "title": "Single-span arched greenhouse",
+      "slug": "single-arch",
+      "status": "published",
+      "translated": true,
+      "demo": false,
+      "image": null,
+      "imagePath": "/images/jingyang/film.jpg",
+      "summary": "A straightforward, flexible structure planned around crops and intended use.",
+      "body": "A straightforward, flexible structure planned around crops and intended use.\n\nThe final structure, covering, supporting systems and quotation depend on the site, crop and design requirements. Contact us to discuss your project.",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "category": "structure",
+      "specs": [],
+      "updatedAt": "2026-12-16T13:00:30.639Z",
+      "createdAt": "2026-12-16T12:54:45.347Z"
+    },
+    {
+      "id": 9,
+      "title": "Multi-span film greenhouse",
+      "slug": "film-multispan",
+      "status": "published",
+      "translated": true,
+      "demo": false,
+      "image": null,
+      "imagePath": "/images/jingyang/film.jpg",
+      "summary": "A multi-span structure with film covering for commercial vegetable and fruit production.",
+      "body": "A multi-span structure with film covering for commercial vegetable and fruit production.\n\nThe final structure, covering, supporting systems and quotation depend on the site, crop and design requirements. Contact us to discuss your project.",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "category": "structure",
+      "specs": [],
+      "updatedAt": "2026-12-16T13:00:30.628Z",
+      "createdAt": "2026-12-16T12:54:45.340Z"
+    },
+    {
+      "id": 8,
+      "title": "Solar greenhouse",
+      "slug": "solar-room",
+      "status": "published",
+      "translated": true,
+      "demo": false,
+      "image": null,
+      "imagePath": "/images/jingyang/solar.jpg",
+      "summary": "Designed around thermal insulation and seasonal growing, with options for screens and irrigation.",
+      "body": "Designed around thermal insulation and seasonal growing, with options for screens and irrigation.\n\nThe final structure, covering, supporting systems and quotation depend on the site, crop and design requirements. Contact us to discuss your project.",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "category": "structure",
+      "specs": [],
+      "updatedAt": "2026-12-16T13:00:30.617Z",
+      "createdAt": "2026-12-16T12:54:45.332Z"
+    },
+    {
+      "id": 7,
+      "title": "Polycarbonate greenhouse",
+      "slug": "pc-panel",
+      "status": "published",
+      "translated": true,
+      "demo": false,
+      "image": null,
+      "imagePath": "/images/jingyang/pc.jpg",
+      "summary": "A galvanized structure with hollow polycarbonate panels, planned around light and insulation requirements.",
+      "body": "A galvanized structure with hollow polycarbonate panels, planned around light and insulation requirements.\n\nThe final structure, covering, supporting systems and quotation depend on the site, crop and design requirements. Contact us to discuss your project.",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "category": "structure",
+      "specs": [],
+      "updatedAt": "2026-12-16T13:00:30.606Z",
+      "createdAt": "2026-12-16T12:54:45.325Z"
+    },
+    {
+      "id": 6,
+      "title": "Venlo glass greenhouse",
+      "slug": "wenlo-glass",
+      "status": "published",
+      "translated": true,
+      "demo": false,
+      "image": null,
+      "imagePath": "/images/jingyang/glass.jpg",
+      "summary": "A hot-dip galvanized steel structure with glass covering, configured with environmental systems for the project.",
+      "body": "A hot-dip galvanized steel structure with glass covering, configured with environmental systems for the project.\n\nThe final structure, covering, supporting systems and quotation depend on the site, crop and design requirements. Contact us to discuss your project.",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "category": "structure",
+      "specs": [],
+      "updatedAt": "2026-12-16T13:00:30.595Z",
+      "createdAt": "2026-12-16T12:54:45.317Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": 4,
+      "title": "Liaocheng Ruitai growing facility",
+      "slug": "liaocheng-ruitai",
+      "status": "published",
+      "translated": true,
+      "demo": false,
+      "image": null,
+      "imagePath": "/images/jingyang/project-2.jpg",
+      "summary": "A 6,000 m² Venlo glass greenhouse for flowers and vegetables.",
+      "body": "Configured with internal and external screening, pad cooling and fertigation systems. Project information is from the existing Jingyang website.",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "location": "Liaocheng, Shandong, China",
+      "area": "6,000 ㎡",
+      "crop": "Flowers and vegetables",
+      "updatedAt": "2026-12-16T13:00:30.658Z",
+      "createdAt": "2026-12-16T12:54:45.360Z"
+    },
+    {
+      "id": 3,
+      "title": "Shandong Xuri Seed project",
+      "slug": "shandong-sunrise-seed",
+      "status": "published",
+      "translated": true,
+      "demo": false,
+      "image": null,
+      "imagePath": "/images/jingyang/project-1.jpg",
+      "summary": "An 8,000 m² multi-span film greenhouse for vegetable breeding.",
+      "body": "A galvanized frame with PO film covering, equipped with cooling, supplementary lighting and sprinkler irrigation. Project information is from the existing Jingyang website.",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "location": "Shandong, China",
+      "area": "8,000 ㎡",
+      "crop": "Vegetable breeding",
+      "updatedAt": "2026-12-16T13:00:30.648Z",
+      "createdAt": "2026-12-16T12:54:45.354Z"
+    }
+  ],
+  "articles": [
+    {
+      "id": 3,
+      "title": "What belongs in your greenhouse budget?",
+      "slug": "greenhouse-investment-guide",
+      "status": "published",
+      "translated": true,
+      "demo": true,
+      "image": null,
+      "imagePath": "/images/growing.jpg",
+      "summary": "Consider foundations, systems, installation and ongoing operation in your plan.",
+      "body": "This page demonstrates the website content structure. Actual specifications must be confirmed by the company engineering team based on site conditions, wind and snow loads, crops and operating requirements.\n\nA complete brief considers the structure, covering material, ventilation, shading, heating, cooling and irrigation systems. Final specifications depend on the agreed design and quotation.\n\nShare your location, planned area and crops through the project inquiry form to start a more detailed conversation.",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "topic": "BUYING GUIDE",
+      "publishedAt": "2026-12-16T12:54:42.622Z",
+      "updatedAt": "2026-12-16T12:54:42.627Z",
+      "createdAt": "2026-12-16T12:54:42.623Z"
+    },
+    {
+      "id": 2,
+      "title": "Glass, film or polycarbonate?",
+      "slug": "greenhouse-covering-materials",
+      "status": "published",
+      "translated": true,
+      "demo": true,
+      "image": null,
+      "imagePath": "/images/greenhouse.jpg",
+      "summary": "Compare coverings in the context of your climate and maintenance requirements.",
+      "body": "This page demonstrates the website content structure. Actual specifications must be confirmed by the company engineering team based on site conditions, wind and snow loads, crops and operating requirements.\n\nA complete brief considers the structure, covering material, ventilation, shading, heating, cooling and irrigation systems. Final specifications depend on the agreed design and quotation.\n\nShare your location, planned area and crops through the project inquiry form to start a more detailed conversation.",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "topic": "MATERIALS & STRUCTURES",
+      "publishedAt": "2026-12-16T12:54:42.615Z",
+      "updatedAt": "2026-12-16T12:54:42.619Z",
+      "createdAt": "2026-12-16T12:54:42.616Z"
+    },
+    {
+      "id": 1,
+      "title": "Where does a greenhouse project begin?",
+      "slug": "how-to-choose-greenhouse",
+      "status": "published",
+      "translated": true,
+      "demo": true,
+      "image": null,
+      "imagePath": "/images/greenhouse.jpg",
+      "summary": "Start with your location, crops and production ambitions to create a useful brief.",
+      "body": "This page demonstrates the website content structure. Actual specifications must be confirmed by the company engineering team based on site conditions, wind and snow loads, crops and operating requirements.\n\nA complete brief considers the structure, covering material, ventilation, shading, heating, cooling and irrigation systems. Final specifications depend on the agreed design and quotation.\n\nShare your location, planned area and crops through the project inquiry form to start a more detailed conversation.",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "topic": "PROJECT PLANNING",
+      "publishedAt": "2026-12-16T12:54:42.608Z",
+      "updatedAt": "2026-12-16T12:54:42.612Z",
+      "createdAt": "2026-12-16T12:54:42.608Z"
+    }
+  ]
+}

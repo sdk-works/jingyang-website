@@ -1,0 +1,407 @@
+[
+  {
+    "slug": "wenlo-glass",
+    "index": 1,
+    "cover": true,
+    "source": "1玻璃温室/1玻璃温室/玻璃温室 (1).jpg",
+    "sourceSHA256": "e4bb67bca37420be9f8e7cff2f659a815df60298c3e1f424161c0779d21ee9d2",
+    "path": "/images/company/wenlo-glass-01.webp",
+    "bytes": 298512
+  },
+  {
+    "slug": "wenlo-glass",
+    "index": 2,
+    "cover": false,
+    "source": "1玻璃温室/1玻璃温室/玻璃温室 (2).jpg",
+    "sourceSHA256": "360e09db4e187f94303f1a68638a492c24652e9c6bbd60684adfe40c0cfcbf6d",
+    "path": "/images/company/wenlo-glass-02.webp",
+    "bytes": 318882
+  },
+  {
+    "slug": "wenlo-glass",
+    "index": 3,
+    "cover": false,
+    "source": "1玻璃温室/1玻璃温室/玻璃温室 (3).png",
+    "sourceSHA256": "cfa1bafb4649acfe6b39e0e036f57d26906fa1e37698603c7482a00230d1871c",
+    "path": "/images/company/wenlo-glass-03.webp",
+    "bytes": 131584
+  },
+  {
+    "slug": "solar-room",
+    "index": 1,
+    "cover": true,
+    "source": "2冬暖式日光温室/1传统土墙日光温室/传统土墙日光温室 (1).jpg",
+    "sourceSHA256": "d21d2b6a18aa5b0c1e8f712ff4cf753529e6e4ea6c309731f8e955d4b265bef5",
+    "path": "/images/company/solar-room-01.webp",
+    "bytes": 150002
+  },
+  {
+    "slug": "solar-room",
+    "index": 2,
+    "cover": false,
+    "source": "2冬暖式日光温室/1传统土墙日光温室/传统土墙日光温室 (2).jpg",
+    "sourceSHA256": "bdb029336d0524a65eab2e424f9ac824399f62b353667a4724feab2c6ebf4633",
+    "path": "/images/company/solar-room-02.webp",
+    "bytes": 196268
+  },
+  {
+    "slug": "solar-room",
+    "index": 3,
+    "cover": false,
+    "source": "2冬暖式日光温室/1传统土墙日光温室/传统土墙日光温室 (3).jpg",
+    "sourceSHA256": "076932846b6c8a0555dc7b96461f3d82e6b09f6d7749efa3c0b4e73e5f0d94f9",
+    "path": "/images/company/solar-room-03.webp",
+    "bytes": 323538
+  },
+  {
+    "slug": "solar-room",
+    "index": 4,
+    "cover": false,
+    "source": "2冬暖式日光温室/1传统土墙日光温室/传统土墙日光温室 (4).jpg",
+    "sourceSHA256": "a6a371d86955919127a2d9e213a71fa95dda80525421e61d038d26595736f253",
+    "path": "/images/company/solar-room-04.webp",
+    "bytes": 266984
+  },
+  {
+    "slug": "adobe-wall-solar",
+    "index": 1,
+    "cover": false,
+    "source": "2冬暖式日光温室/2新型土坯墙日光温室/新型土坯墙日光温室 (1).jpg",
+    "sourceSHA256": "194aabc2822781e5e8fe05a5888e9b1d928373798c92d6070d2bc475ae07a7a9",
+    "path": "/images/company/adobe-wall-solar-01.webp",
+    "bytes": 183678
+  },
+  {
+    "slug": "adobe-wall-solar",
+    "index": 2,
+    "cover": true,
+    "source": "2冬暖式日光温室/2新型土坯墙日光温室/新型土坯墙日光温室 (2).jpg",
+    "sourceSHA256": "a0170253ccb3934975851c3436d72d1ccf4908e708dfa0c4143d1f56a8a83344",
+    "path": "/images/company/adobe-wall-solar-02.webp",
+    "bytes": 303434
+  },
+  {
+    "slug": "adobe-wall-solar",
+    "index": 3,
+    "cover": false,
+    "source": "2冬暖式日光温室/2新型土坯墙日光温室/新型土坯墙日光温室 (3).jpg",
+    "sourceSHA256": "00712fcd39420a7a74eaab7903449c02d80d07eca0fa0644b05aeb79e7eba6be",
+    "path": "/images/company/adobe-wall-solar-03.webp",
+    "bytes": 321996
+  },
+  {
+    "slug": "backfilled-solar",
+    "index": 1,
+    "cover": false,
+    "source": "2冬暖式日光温室/3全钢架回填土日光温室/全钢架回填土日光温室 (1).jpg",
+    "sourceSHA256": "8be04fdfa2e3665c93f60f1e9dbfe8c296526367aa4c698f7eb3ae098b468841",
+    "path": "/images/company/backfilled-solar-01.webp",
+    "bytes": 221744
+  },
+  {
+    "slug": "backfilled-solar",
+    "index": 2,
+    "cover": false,
+    "source": "2冬暖式日光温室/3全钢架回填土日光温室/全钢架回填土日光温室 (2).jpg",
+    "sourceSHA256": "513f771364861fbbf3ccb531292181c26f1deb2106f36eab1464a44be4bb98d1",
+    "path": "/images/company/backfilled-solar-02.webp",
+    "bytes": 193070
+  },
+  {
+    "slug": "backfilled-solar",
+    "index": 3,
+    "cover": false,
+    "source": "2冬暖式日光温室/3全钢架回填土日光温室/全钢架回填土日光温室 (3).jpg",
+    "sourceSHA256": "7b1096c92589299243e593f0a5b1f2e25f6fc81a3989c2f3c2d369ea00145ba9",
+    "path": "/images/company/backfilled-solar-03.webp",
+    "bytes": 246188
+  },
+  {
+    "slug": "backfilled-solar",
+    "index": 4,
+    "cover": false,
+    "source": "2冬暖式日光温室/3全钢架回填土日光温室/全钢架回填土日光温室 (4).jpg",
+    "sourceSHA256": "7078413a29771f9561b72ad29964ccf1627829f8cc8f7b6d4c3d7df632df4304",
+    "path": "/images/company/backfilled-solar-04.webp",
+    "bytes": 99046
+  },
+  {
+    "slug": "backfilled-solar",
+    "index": 5,
+    "cover": true,
+    "source": "2冬暖式日光温室/3全钢架回填土日光温室/全钢架回填土日光温室 (5).jpg",
+    "sourceSHA256": "908e8a92d817b575fa9879547a3a16a80dc82eb0b6d9c9b3b480f9cd1f597594",
+    "path": "/images/company/backfilled-solar-05.webp",
+    "bytes": 161360
+  },
+  {
+    "slug": "backfilled-solar",
+    "index": 6,
+    "cover": false,
+    "source": "2冬暖式日光温室/3全钢架回填土日光温室/全钢架回填土日光温室 (6).jpg",
+    "sourceSHA256": "e5abf68918c28395c6da57b415a8250d11f744ac59705085e8920cd4769d08d7",
+    "path": "/images/company/backfilled-solar-06.webp",
+    "bytes": 440486
+  },
+  {
+    "slug": "backfilled-solar",
+    "index": 7,
+    "cover": false,
+    "source": "2冬暖式日光温室/3全钢架回填土日光温室/全钢架回填土日光温室 (7).jfif",
+    "sourceSHA256": "54854b2faecad843d8c11db11a69a05468ebea58c7585a89e5785510c6de5100",
+    "path": "/images/company/backfilled-solar-07.webp",
+    "bytes": 99424
+  },
+  {
+    "slug": "backfilled-solar",
+    "index": 8,
+    "cover": false,
+    "source": "2冬暖式日光温室/3全钢架回填土日光温室/全钢架回填土日光温室 (8).png",
+    "sourceSHA256": "a615c2f0f7c5a7132e9ad779cda825e0df954f244674aa3b8dc288f91814642d",
+    "path": "/images/company/backfilled-solar-08.webp",
+    "bytes": 153750
+  },
+  {
+    "slug": "c-steel-solar",
+    "index": 1,
+    "cover": true,
+    "source": "2冬暖式日光温室/4C型钢双膜骨架日光温室/C型钢双模骨架日光温室 (1).jpg",
+    "sourceSHA256": "feb267b4ed8bafa1f3dc4e2076c17ac7b8afff46ad070541a146ccb3071dcfaa",
+    "path": "/images/company/c-steel-solar-01.webp",
+    "bytes": 267750
+  },
+  {
+    "slug": "c-steel-solar",
+    "index": 2,
+    "cover": false,
+    "source": "2冬暖式日光温室/4C型钢双膜骨架日光温室/C型钢双模骨架日光温室 (2).jpg",
+    "sourceSHA256": "90cfb830098ad84ac597b03276bcecb218d8f83456493a011a2e6b03ee4a9be5",
+    "path": "/images/company/c-steel-solar-02.webp",
+    "bytes": 166814
+  },
+  {
+    "slug": "c-steel-solar",
+    "index": 3,
+    "cover": false,
+    "source": "2冬暖式日光温室/4C型钢双膜骨架日光温室/C型钢双模骨架日光温室 (3).jpg",
+    "sourceSHA256": "2aa1429c4b63356041b8cce8cd577b11af18fa1b1292ff93eb3923a5ddfa8884",
+    "path": "/images/company/c-steel-solar-03.webp",
+    "bytes": 249818
+  },
+  {
+    "slug": "double-layer-solar",
+    "index": 1,
+    "cover": true,
+    "source": "2冬暖式日光温室/5双层暖棚日光温室/双层暖棚日光温室 (1).jpg",
+    "sourceSHA256": "58988a7e91e2b6386ebeda1cff8d58ac79b4bc6ea78d8ffd91b98ee51f66f52b",
+    "path": "/images/company/double-layer-solar-01.webp",
+    "bytes": 223922
+  },
+  {
+    "slug": "double-layer-solar",
+    "index": 2,
+    "cover": false,
+    "source": "2冬暖式日光温室/5双层暖棚日光温室/双层暖棚日光温室 (2).jpg",
+    "sourceSHA256": "9577b40fbf26f5dbf2f862acffc4459aeea97ab1d4d2afe9f390e7205fd5ed4e",
+    "path": "/images/company/double-layer-solar-02.webp",
+    "bytes": 183678
+  },
+  {
+    "slug": "double-layer-solar",
+    "index": 3,
+    "cover": false,
+    "source": "2冬暖式日光温室/5双层暖棚日光温室/双层暖棚日光温室 (3).jpg",
+    "sourceSHA256": "ccdc2918a89d8229bfb751d75a74344154f0757ee9cc6506bc2b5d7702e712a9",
+    "path": "/images/company/double-layer-solar-03.webp",
+    "bytes": 262822
+  },
+  {
+    "slug": "brick-wall-solar",
+    "index": 1,
+    "cover": false,
+    "source": "2冬暖式日光温室/6砖墙日光温室/砖墙日光温室1.jpg",
+    "sourceSHA256": "fd3381d87afa514560606f70dcf8dd352fbfdbcd8525fc5d0114c42e619410b7",
+    "path": "/images/company/brick-wall-solar-01.webp",
+    "bytes": 107910
+  },
+  {
+    "slug": "brick-wall-solar",
+    "index": 2,
+    "cover": true,
+    "source": "2冬暖式日光温室/6砖墙日光温室/砖墙日光温室2.png",
+    "sourceSHA256": "bdc19449238bce4727073fefcb992ffb4dbc3b00585eaf425fbeb0356d9475db",
+    "path": "/images/company/brick-wall-solar-02.webp",
+    "bytes": 350856
+  },
+  {
+    "slug": "brick-wall-solar",
+    "index": 3,
+    "cover": false,
+    "source": "2冬暖式日光温室/6砖墙日光温室/砖墙日光温室3.jfif",
+    "sourceSHA256": "d35c032e74d664c7bc909fb0d43397fa77908870a9f0ca1d0ba8065a88cfc24b",
+    "path": "/images/company/brick-wall-solar-03.webp",
+    "bytes": 78738
+  },
+  {
+    "slug": "film-multispan",
+    "index": 1,
+    "cover": false,
+    "source": "3连栋温室/1单层连栋温室/IMG_20260526_111648.jpg",
+    "sourceSHA256": "a0ec55889a3f6a29efd2bf09b4f0f31a136972b4a5539cf0c0bc843e87bb7c5d",
+    "path": "/images/company/film-multispan-01.webp",
+    "bytes": 440246
+  },
+  {
+    "slug": "film-multispan",
+    "index": 2,
+    "cover": true,
+    "source": "3连栋温室/1单层连栋温室/连栋温室.png",
+    "sourceSHA256": "257d148b92a4c0bcb47dbfe73129a971a6d12c0a8950ca05ba3f53cc47c267e9",
+    "path": "/images/company/film-multispan-02.webp",
+    "bytes": 121864
+  },
+  {
+    "slug": "film-multispan",
+    "index": 3,
+    "cover": false,
+    "source": "3连栋温室/1单层连栋温室/连栋温室内部.jpg",
+    "sourceSHA256": "b744a3be68b453ceb9d1770b19775a049d76441eb16e498b703c848012e4c018",
+    "path": "/images/company/film-multispan-03.webp",
+    "bytes": 251384
+  },
+  {
+    "slug": "sawtooth-multispan",
+    "index": 1,
+    "cover": false,
+    "source": "3连栋温室/2锯齿型连栋温室/锯齿型连栋温室 (1).JPG",
+    "sourceSHA256": "a190bc4fd91a0a1d1dae744c559c1fe74d67cf8545e019a3d6341d2dd19f08fa",
+    "path": "/images/company/sawtooth-multispan-01.webp",
+    "bytes": 272256
+  },
+  {
+    "slug": "sawtooth-multispan",
+    "index": 2,
+    "cover": true,
+    "source": "3连栋温室/2锯齿型连栋温室/锯齿型连栋温室 (2).jpg",
+    "sourceSHA256": "1ef20a883aa91906ad3eaadf2504f77ca005bf7d7477cb1e552b3bd7d960da91",
+    "path": "/images/company/sawtooth-multispan-02.webp",
+    "bytes": 137534
+  },
+  {
+    "slug": "sawtooth-multispan",
+    "index": 3,
+    "cover": false,
+    "source": "3连栋温室/2锯齿型连栋温室/锯齿型连栋温室 (3).JPG",
+    "sourceSHA256": "6196f6a86ef495a5d19626e58a3dc5cbb3014b761edf8c54ed37bf037fe8cd3f",
+    "path": "/images/company/sawtooth-multispan-03.webp",
+    "bytes": 219832
+  },
+  {
+    "slug": "double-layer-multispan",
+    "index": 1,
+    "cover": false,
+    "source": "3连栋温室/4双层智能育苗连栋温室/双层智能育苗连栋温室 (1).jpg",
+    "sourceSHA256": "bdc4cd5d1f78158c7e02e20a1daef20a81b0b833487301d5082fcb6172aa8d44",
+    "path": "/images/company/double-layer-multispan-01.webp",
+    "bytes": 263578
+  },
+  {
+    "slug": "double-layer-multispan",
+    "index": 2,
+    "cover": true,
+    "source": "3连栋温室/4双层智能育苗连栋温室/双层智能育苗连栋温室 (2).jpg",
+    "sourceSHA256": "2fe2e7673dc08dd71d652a12adf364dba60c58ae9eb5179ff0db99a73bf8e5a7",
+    "path": "/images/company/double-layer-multispan-02.webp",
+    "bytes": 542060
+  },
+  {
+    "slug": "double-layer-multispan",
+    "index": 3,
+    "cover": false,
+    "source": "3连栋温室/4双层智能育苗连栋温室/双层智能育苗连栋温室 (3).jpg",
+    "sourceSHA256": "a09b77486468075a4bf120eb38fc64df6e7602b2f5464abda4c06b6d4ceaf009",
+    "path": "/images/company/double-layer-multispan-03.webp",
+    "bytes": 187828
+  },
+  {
+    "slug": "single-arch",
+    "index": 1,
+    "cover": true,
+    "source": "4拱棚温室/1春秋型椭圆管拱棚/春秋型椭圆管拱棚（1）.jpg",
+    "sourceSHA256": "0294052eca59ce446c30d622a05fc0b87888f5e64cbe4fb27a96e216248bfb40",
+    "path": "/images/company/single-arch-01.webp",
+    "bytes": 32822
+  },
+  {
+    "slug": "single-arch",
+    "index": 2,
+    "cover": false,
+    "source": "4拱棚温室/1春秋型椭圆管拱棚/春秋型椭圆管拱棚（2）.webp",
+    "sourceSHA256": "4c2281b47992d96911e88df265872380b036adbd31e469d2ce5c4288be7d8677",
+    "path": "/images/company/single-arch-02.webp",
+    "bytes": 122772
+  },
+  {
+    "slug": "winter-arch",
+    "index": 1,
+    "cover": false,
+    "source": "4拱棚温室/2冬暖型椭圆管拱棚/冬暖型椭圆管拱棚 (1).jpg",
+    "sourceSHA256": "d2744c433cc864742653ecb218759f2d08635cbee2878815ef8ab248c4c605aa",
+    "path": "/images/company/winter-arch-01.webp",
+    "bytes": 123620
+  },
+  {
+    "slug": "winter-arch",
+    "index": 2,
+    "cover": true,
+    "source": "4拱棚温室/2冬暖型椭圆管拱棚/冬暖型椭圆管拱棚 (2).jpg",
+    "sourceSHA256": "8fd8e2b6bf04e9a3c716e7a1bc063f6da1da208a1f572a9a05e55438cb5fdeb5",
+    "path": "/images/company/winter-arch-02.webp",
+    "bytes": 224490
+  },
+  {
+    "slug": "winter-arch",
+    "index": 3,
+    "cover": false,
+    "source": "4拱棚温室/2冬暖型椭圆管拱棚/冬暖型椭圆管拱棚 (3).png",
+    "sourceSHA256": "fcaf7272224c69fba86de63d3e674739bd1d5c6a1e5d1a637dcb7228b28893df",
+    "path": "/images/company/winter-arch-03.webp",
+    "bytes": 312012
+  },
+  {
+    "slug": "winter-arch",
+    "index": 4,
+    "cover": false,
+    "source": "4拱棚温室/2冬暖型椭圆管拱棚/冬暖型椭圆管拱棚（4）.jpg",
+    "sourceSHA256": "3006ad70f6b6e7e3425e2534fde822251dbee3f853923074f640234fca91da6d",
+    "path": "/images/company/winter-arch-04.webp",
+    "bytes": 198280
+  },
+  {
+    "slug": "mushroom-greenhouse",
+    "index": 1,
+    "cover": true,
+    "source": "5菌类温室/1菌类温室/菌菇温室 (1).png",
+    "sourceSHA256": "e8d1cc34a9a2d824c01e70bf62d45aa76a5bc9b372ee0512f86db07115b74a3e",
+    "path": "/images/company/mushroom-greenhouse-01.webp",
+    "bytes": 162146
+  },
+  {
+    "slug": "mushroom-greenhouse",
+    "index": 2,
+    "cover": false,
+    "source": "5菌类温室/1菌类温室/菌菇温室 (2).png",
+    "sourceSHA256": "f0723db299ab6356ef7f288881e22f1345ff1f59a0e52a3f9c81a2b02fe86f5e",
+    "path": "/images/company/mushroom-greenhouse-02.webp",
+    "bytes": 90918
+  },
+  {
+    "slug": "mushroom-greenhouse",
+    "index": 3,
+    "cover": false,
+    "source": "5菌类温室/1菌类温室/菌菇温室 (3).png",
+    "sourceSHA256": "c4054126f26d680c52c3d494dcbbe1f007a14fa8debd1a87a49b0e7e0d368d70",
+    "path": "/images/company/mushroom-greenhouse-03.webp",
+    "bytes": 88886
+  }
+]

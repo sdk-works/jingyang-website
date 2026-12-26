@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-25T13:41:55+08:00",
+  "host": "VM-0-6-ubuntu",
+  "project": "jingyang-website",
+  "env": "prod",
+  "root": "/opt/jingyang-greenhouse",
+  "version": "ops-20261225-110643",
+  "by": "Codex",
+  "status": "ok",
+  "note": "Deployed native drafts/rich editor/version recovery, review drafts, customer follow-up, private preview, security headers and nginx limits. Live smoke 14/14; backup/notification timers enabled; original accounts/content preserved. SMTP NOT_RUN until configured. Backup: /opt/greenhouse/backups/website-ops-20261225-110643",
+  "ports": {
+    "loopback_app": 3300,
+    "private_model_link": 11435,
+    "legacy_redirect": 8081
+  },
+  "services": [
+    "jy-website-backup.service",
+    "jy-website-backup.timer",
+    "jy-website-customer-notifications.service",
+    "jy-website-customer-notifications.timer",
+    "jy-website-translation.service",
+    "jy-website-translation.timer",
+    "jy-website-v2.service"
+  ]
+}

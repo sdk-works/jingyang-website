@@ -1,0 +1,2 @@
+'use client'
+export default function SiteError({error,retry}: {error:Error&{digest?:string},retry:()=>void}){return <section style={{padding:'8vh 24px',maxWidth:720,margin:'auto'}}><h1>页面暂时无法加载 / Unable to load this page</h1><p>请重试，或返回首页继续浏览。/ Please retry or return home.</p><button onClick={()=>retry()}>重试 / Retry</button>　<a href="/zh">返回首页 / Home</a>{error.digest&&<p>问题编号 / Reference: {error.digest}</p>}</section>}

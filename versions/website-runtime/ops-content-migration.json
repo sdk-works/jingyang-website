@@ -1,0 +1,17 @@
+[
+  {
+    "collection": "products",
+    "documents": 22,
+    "languages": 6
+  },
+  {
+    "collection": "projects",
+    "documents": 12,
+    "languages": 6
+  },
+  {
+    "collection": "articles",
+    "documents": 3,
+    "languages": 6
+  }
+]

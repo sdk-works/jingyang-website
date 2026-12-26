@@ -1,0 +1,1443 @@
+{
+  "checkedAt": "2026-12-17T13:36:59.929341",
+  "sourceHashes": {
+    "棚型介绍": "55f3e1a7ef26cb406d0834b7f78c5e1df4a08968b784d11a07611510d1266a15",
+    "温室配套系统介绍": "1ab9e5ece3613d08891f2c748def28a334854596dac2d4822bd94d8e29ef29fa",
+    "案例": "fc07298a5fe3c5c5ec302c7bf64b83045a92f45cd94405a35173ae95f43a766c"
+  },
+  "items": [
+    {
+      "collection": "products",
+      "category": "structure",
+      "slug": "wenlo-glass",
+      "title": "玻璃温室",
+      "sourceDocument": "棚型介绍",
+      "sourceBody": "玻璃温室是现代高端智慧农业标志性设施，采用经典文洛式结构，主体为热镀锌钢骨架，天沟、窗框及连接构件选用铝合金型材，防腐能力强，耐久稳定。温室顶部及四周采用中空钢化玻璃覆盖，透光率高、密封性能优异，使用寿命长久。\n\n室内可配套高位悬空栽培系统，草莓栽培槽整体离地架高，搭配升降式、固定式高架苗床、基质槽、滴灌管路配套设施，适配高架无土草莓等精品果蔬种植。\n\n温室配备齿轮齿条驱动顶窗、侧窗自然通风系统，同时可选内外遮阳、内保温、湿帘风机降温、水源空调加温系统、水肥一体化灌溉系统以及物联网环境控制终端，实现温、光、水、气、肥五大环境因子精准调控。整体外观通透大气，兼具生产实用性与示范展示效果，适合精品果蔬种植、观光农业、示范园区项目。",
+      "versions": {
+        "zh": {
+          "title": "玻璃温室",
+          "summary": "玻璃温室是现代高端智慧农业标志性设施，采用经典文洛式结构，主体为热镀锌钢骨架，天沟、窗框及连接构件选用铝合金型材，防腐能力强，耐久稳定。",
+          "body": "玻璃温室是现代高端智慧农业标志性设施，采用经典文洛式结构，主体为热镀锌钢骨架，天沟、窗框及连接构件选用铝合金型材，防腐能力强，耐久稳定。温室顶部及四周采用中空钢化玻璃覆盖，透光率高、密封性能优异，使用寿命长久。\n\n室内可配套高位悬空栽培系统，草莓栽培槽整体离地架高，搭配升降式、固定式高架苗床、基质槽、滴灌管路配套设施，适配高架无土草莓等精品果蔬种植。\n\n温室配备齿轮齿条驱动顶窗、侧窗自然通风系统，同时可选内外遮阳、内保温、湿帘风机降温、水源空调加温系统、水肥一体化灌溉系统以及物联网环境控制终端，实现温、光、水、气、肥五大环境因子精准调控。整体外观通透大气，兼具生产实用性与示范展示效果，适合精品果蔬种植、观光农业、示范园区项目。",
+          "verbatimBody": true
+        },
+        "en": {
+          "title": "Glass greenhouse",
+          "summary": "A Venlo galvanized steel structure with glass covering for premium crops, elevated strawberries, visitor agriculture and demonstration parks.",
+          "body": "A Venlo galvanized steel structure with glass covering for premium crops, elevated strawberries, visitor agriculture and demonstration parks.\n\nOptions include aluminum gutters and window frames, insulating tempered glass, elevated growing gutters and fixed or lifting benches. Roof and side vents, screens, insulation, pad-and-fan cooling, water-source heating, fertigation and IoT control can be specified.\n\nDimensions, wind and snow loads, coverings and equipment are designed for the site, crop and production cycle. Winter heating requirements depend on local climate and the insulation design.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Invernadero de vidrio",
+          "summary": "Estructura Venlo de acero galvanizado y vidrio para cultivos de calidad, fresas en altura, agroturismo y parques demostrativos.",
+          "body": "Estructura Venlo de acero galvanizado y vidrio para cultivos de calidad, fresas en altura, agroturismo y parques demostrativos.\n\nPuede incorporar canalones y marcos de aluminio, vidrio templado aislante, canales elevados y mesas fijas o elevables. Admite ventanas, sombreo, aislamiento, refrigeración evaporativa, bomba de calor, fertirriego y control IoT.\n\nLas dimensiones, las cargas de viento y nieve, la cubierta y los equipos se diseñan según el lugar, el cultivo y el ciclo productivo. La calefacción invernal depende del clima local y del aislamiento.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Serre en verre",
+          "summary": "Structure Venlo en acier galvanisé et verre pour cultures de qualité, fraises surélevées, agritourisme et parcs de démonstration.",
+          "body": "Structure Venlo en acier galvanisé et verre pour cultures de qualité, fraises surélevées, agritourisme et parcs de démonstration.\n\nOptions : chéneaux et cadres en aluminium, vitrage isolant trempé, gouttières de culture surélevées et tables fixes ou relevables. Aération, ombrage, isolation, refroidissement évaporatif, pompe à chaleur, fertigation et pilotage IoT peuvent être intégrés.\n\nDimensions, charges de vent et de neige, couverture et équipements sont définis selon le site, la culture et le cycle de production. Le besoin de chauffage hivernal dépend du climat et de l’isolation.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "بيت محمي زجاجي",
+          "summary": "هيكل فينلو من الفولاذ المجلفن بغطاء زجاجي للمحاصيل عالية الجودة والفراولة المرتفعة والسياحة الزراعية والمزارع الإرشادية.",
+          "body": "هيكل فينلو من الفولاذ المجلفن بغطاء زجاجي للمحاصيل عالية الجودة والفراولة المرتفعة والسياحة الزراعية والمزارع الإرشادية.\n\nيمكن تجهيزها بمزاريب وإطارات ألومنيوم وزجاج مقسّى عازل وأحواض زراعة مرتفعة وطاولات ثابتة أو قابلة للرفع. تشمل الخيارات النوافذ والتظليل والعزل والتبريد التبخيري والمضخة الحرارية والتسميد بالري والتحكم الذكي.\n\nتُحدَّد الأبعاد وأحمال الرياح والثلوج ومواد التغطية والتجهيزات وفق الموقع والمحصول ودورة الإنتاج. وتعتمد الحاجة إلى التدفئة الشتوية على المناخ المحلي وتصميم العزل.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Стеклянная теплица",
+          "summary": "Конструкция Venlo из оцинкованной стали со стеклянным покрытием для овощей и фруктов, клубники на стеллажах, агротуризма и демонстрационных парков.",
+          "body": "Конструкция Venlo из оцинкованной стали со стеклянным покрытием для овощей и фруктов, клубники на стеллажах, агротуризма и демонстрационных парков.\n\nВозможны алюминиевые желоба и оконные рамы, закалённые стеклопакеты, подвесные лотки и стационарные или подъёмные столы. Доступны форточки, экраны, утепление, испарительное охлаждение, тепловой насос, фертигация и IoT-управление.\n\nРазмеры, ветровые и снеговые нагрузки, покрытие и оборудование подбираются под участок, культуру и производственный цикл. Потребность в зимнем отоплении зависит от местного климата и теплоизоляции.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "products",
+      "category": "structure",
+      "slug": "solar-room",
+      "title": "传统土墙日光温室",
+      "sourceDocument": "棚型介绍",
+      "sourceBody": "传统土墙日光温室是北方地区应用广泛的经典冬暖棚型，采用坐北朝南布局，依靠厚实土墙作为核心蓄热保温结构，搭配椭圆管、高透光棚膜、保温被及卷帘设备。白天阳光进入棚内，土墙吸收热量储存；夜间缓慢释放热量，维持棚内温度，实现深冬季节不加温或少加温即可开展反季节生产，节能优势明显。\n\n整体投资性价比高，棚体采用热镀锌椭圆管骨架，适合各类蔬菜、瓜果、草莓等作物越冬栽培，也可用于冬季育苗。温室可根据需求选配侧开窗通风、滴灌水肥、自动卷被、等配套设施，改善棚内小环境，降低人工强度。\n\n作为经过多年田间验证的成熟棚型，它贴合北方越冬种植需求，是农户和基地反季节稳产增收的主流选择。",
+      "versions": {
+        "zh": {
+          "title": "传统土墙日光温室",
+          "summary": "传统土墙日光温室是北方地区应用广泛的经典冬暖棚型，采用坐北朝南布局，依靠厚实土墙作为核心蓄热保温结构，搭配椭圆管、高透光棚膜、保温被及卷帘设备。",
+          "body": "传统土墙日光温室是北方地区应用广泛的经典冬暖棚型，采用坐北朝南布局，依靠厚实土墙作为核心蓄热保温结构，搭配椭圆管、高透光棚膜、保温被及卷帘设备。白天阳光进入棚内，土墙吸收热量储存；夜间缓慢释放热量，维持棚内温度，实现深冬季节不加温或少加温即可开展反季节生产，节能优势明显。\n\n整体投资性价比高，棚体采用热镀锌椭圆管骨架，适合各类蔬菜、瓜果、草莓等作物越冬栽培，也可用于冬季育苗。温室可根据需求选配侧开窗通风、滴灌水肥、自动卷被、等配套设施，改善棚内小环境，降低人工强度。\n\n作为经过多年田间验证的成熟棚型，它贴合北方越冬种植需求，是农户和基地反季节稳产增收的主流选择。",
+          "verbatimBody": true
+        },
+        "en": {
+          "title": "Traditional earth-wall solar greenhouse",
+          "summary": "A south-facing greenhouse using a thick earth wall for thermal storage, oval-tube framing, film and quilts for northern off-season crops and nursery production.",
+          "body": "A south-facing greenhouse using a thick earth wall for thermal storage, oval-tube framing, film and quilts for northern off-season crops and nursery production.\n\nThe wall stores solar heat by day and releases it at night. Electric quilt rolling, ventilation and drip fertigation are optional; wall footprint, greenhouse spacing and insulation are planned together.\n\nDimensions, wind and snow loads, coverings and equipment are designed for the site, crop and production cycle. Winter heating requirements depend on local climate and the insulation design.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Invernadero solar con muro de tierra",
+          "summary": "Orientado al sur, combina un muro grueso de tierra, tubos ovalados, película y mantas térmicas para cultivos fuera de temporada y semilleros en zonas del norte.",
+          "body": "Orientado al sur, combina un muro grueso de tierra, tubos ovalados, película y mantas térmicas para cultivos fuera de temporada y semilleros en zonas del norte.\n\nEl muro almacena calor solar durante el día y lo libera por la noche. Puede incorporar enrollado eléctrico, ventilación y fertirriego por goteo; se planifican conjuntamente el muro, la separación y el aislamiento.\n\nLas dimensiones, las cargas de viento y nieve, la cubierta y los equipos se diseñan según el lugar, el cultivo y el ciclo productivo. La calefacción invernal depende del clima local y del aislamiento.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Serre solaire à mur en terre",
+          "summary": "Orientée au sud, elle associe un épais mur en terre, une ossature tubulaire ovale, un film et des couvertures isolantes pour cultures hors saison et pépinières du nord.",
+          "body": "Orientée au sud, elle associe un épais mur en terre, une ossature tubulaire ovale, un film et des couvertures isolantes pour cultures hors saison et pépinières du nord.\n\nLe mur stocke la chaleur solaire le jour et la restitue la nuit. Enroulement électrique, ventilation et fertigation goutte-à-goutte sont proposés ; emprise du mur, espacement et isolation sont étudiés ensemble.\n\nDimensions, charges de vent et de neige, couverture et équipements sont définis selon le site, la culture et le cycle de production. Le besoin de chauffage hivernal dépend du climat et de l’isolation.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "بيت شمسي بجدار ترابي تقليدي",
+          "summary": "تصميم مواجه للجنوب بجدار ترابي سميك لتخزين الحرارة وهيكل أنابيب بيضاوية وغشاء وأغطية عازلة للمحاصيل خارج الموسم وإنتاج الشتلات في المناطق الشمالية.",
+          "body": "تصميم مواجه للجنوب بجدار ترابي سميك لتخزين الحرارة وهيكل أنابيب بيضاوية وغشاء وأغطية عازلة للمحاصيل خارج الموسم وإنتاج الشتلات في المناطق الشمالية.\n\nيخزن الجدار حرارة الشمس نهاراً ويطلقها ليلاً. يمكن إضافة لفّ كهربائي للأغطية وتهوية وري بالتنقيط مع التسميد، مع تخطيط مساحة الجدار والمسافات والعزل معاً.\n\nتُحدَّد الأبعاد وأحمال الرياح والثلوج ومواد التغطية والتجهيزات وفق الموقع والمحصول ودورة الإنتاج. وتعتمد الحاجة إلى التدفئة الشتوية على المناخ المحلي وتصميم العزل.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Солнечная теплица с земляной стеной",
+          "summary": "Южная ориентация, массивная земляная стена, овальные трубы, плёнка и утепляющие маты для внесезонного выращивания и рассады в северных районах.",
+          "body": "Южная ориентация, массивная земляная стена, овальные трубы, плёнка и утепляющие маты для внесезонного выращивания и рассады в северных районах.\n\nСтена накапливает солнечное тепло днём и отдаёт его ночью. Возможны электропривод матов, вентиляция и капельная фертигация; площадь стены, расстояния между теплицами и утепление планируются совместно.\n\nРазмеры, ветровые и снеговые нагрузки, покрытие и оборудование подбираются под участок, культуру и производственный цикл. Потребность в зимнем отоплении зависит от местного климата и теплоизоляции.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "products",
+      "category": "structure",
+      "slug": "adobe-wall-solar",
+      "title": "新型土坯墙日光温室",
+      "sourceDocument": "棚型介绍",
+      "sourceBody": "新型土坯墙日光温室是新一代节地型冬暖日光棚，后墙体采用液压机高密度挤压成型，90°直立堆砌，土坯墙体占地仅1.4米，土地利用率较传统土墙温室提升40%以上。墙体蓄热性能优异，极寒天气条件下，无需大量加温设备，便可稳定维持棚内作物适宜生长温度。\n\n棚体选用C型钢双模骨架，上下弦通过斜连接件衔接，形成稳固三角受力体系，无焊点，有效规避锈蚀隐患，抗风雪荷载能力强。棚面覆盖进口棚膜，配套多层复合高保温棉被、电动卷帘系统、顶侧通风系统、滴灌水肥一体化设施以及温湿度采集终端，可实时监测棚内环境。\n\n棚内空间开阔无立柱遮挡，能够适配小型农机进场作业，方便机械化管理。兼顾土地节约、保温蓄热、结构安全与智能化管控，适合北方区域果蔬反季节越冬栽培、冬季育苗，是传统厚土墙温室升级换代的优选方案。",
+      "versions": {
+        "zh": {
+          "title": "新型土坯墙日光温室",
+          "summary": "新型土坯墙日光温室是新一代节地型冬暖日光棚，后墙体采用液压机高密度挤压成型，90°直立堆砌，土坯墙体占地仅1.4米，土地利用率较传统土墙温室提升40%以上。",
+          "body": "新型土坯墙日光温室是新一代节地型冬暖日光棚，后墙体采用液压机高密度挤压成型，90°直立堆砌，土坯墙体占地仅1.4米，土地利用率较传统土墙温室提升40%以上。墙体蓄热性能优异，极寒天气条件下，无需大量加温设备，便可稳定维持棚内作物适宜生长温度。\n\n棚体选用C型钢双模骨架，上下弦通过斜连接件衔接，形成稳固三角受力体系，无焊点，有效规避锈蚀隐患，抗风雪荷载能力强。棚面覆盖进口棚膜，配套多层复合高保温棉被、电动卷帘系统、顶侧通风系统、滴灌水肥一体化设施以及温湿度采集终端，可实时监测棚内环境。\n\n棚内空间开阔无立柱遮挡，能够适配小型农机进场作业，方便机械化管理。兼顾土地节约、保温蓄热、结构安全与智能化管控，适合北方区域果蔬反季节越冬栽培、冬季育苗，是传统厚土墙温室升级换代的优选方案。",
+          "verbatimBody": true
+        },
+        "en": {
+          "title": "Compressed-earth-block solar greenhouse",
+          "summary": "Vertical walls of compressed earth blocks combine thermal storage with a compact footprint and C-steel trusses.",
+          "body": "Vertical walls of compressed earth blocks combine thermal storage with a compact footprint and C-steel trusses.\n\nThe supplied design describes a wall footprint of about 1.4 m and triangulated C-steel upper and lower chords. Film, quilts, electric rolling, ventilation, fertigation and monitoring can be added; walls and foundations require site-specific design.\n\nDimensions, wind and snow loads, coverings and equipment are designed for the site, crop and production cycle. Winter heating requirements depend on local climate and the insulation design.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Invernadero solar de bloques de tierra comprimida",
+          "summary": "Muros verticales de bloques de tierra comprimida y cerchas de acero C combinan acumulación térmica y ocupación compacta.",
+          "body": "Muros verticales de bloques de tierra comprimida y cerchas de acero C combinan acumulación térmica y ocupación compacta.\n\nLa propuesta describe un muro de unos 1,4 m de base y cordones de acero C triangulados. Admite película, mantas, enrollado eléctrico, ventilación, fertirriego y sensores; muros y cimentación se diseñan para cada lugar.\n\nLas dimensiones, las cargas de viento y nieve, la cubierta y los equipos se diseñan según el lugar, el cultivo y el ciclo productivo. La calefacción invernal depende del clima local y del aislamiento.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Serre solaire en blocs de terre comprimée",
+          "summary": "Des murs verticaux en blocs de terre comprimée et des fermes en acier C associent inertie thermique et emprise compacte.",
+          "body": "Des murs verticaux en blocs de terre comprimée et des fermes en acier C associent inertie thermique et emprise compacte.\n\nLe modèle décrit une emprise de mur d’environ 1,4 m et des membrures en acier C triangulées. Film, couvertures, enroulement électrique, ventilation, fertigation et capteurs sont possibles ; murs et fondations sont adaptés au site.\n\nDimensions, charges de vent et de neige, couverture et équipements sont définis selon le site, la culture et le cycle de production. Le besoin de chauffage hivernal dépend du climat et de l’isolation.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "بيت شمسي بكتل ترابية مضغوطة",
+          "summary": "جدران رأسية من كتل ترابية مضغوطة وجمالونات فولاذية بشكل C تجمع تخزين الحرارة واستغلال المساحة.",
+          "body": "جدران رأسية من كتل ترابية مضغوطة وجمالونات فولاذية بشكل C تجمع تخزين الحرارة واستغلال المساحة.\n\nيصف النموذج المقدم جداراً بعرض قاعدة يقارب 1.4 متر وجمالونات C بروابط مثلثة. يمكن إضافة الغشاء والعزل واللف الكهربائي والتهوية والتسميد بالري والمراقبة؛ ويُصمَّم الجدار والأساس حسب الموقع.\n\nتُحدَّد الأبعاد وأحمال الرياح والثلوج ومواد التغطية والتجهيزات وفق الموقع والمحصول ودورة الإنتاج. وتعتمد الحاجة إلى التدفئة الشتوية على المناخ المحلي وتصميم العزل.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Солнечная теплица со стеной из прессованных блоков",
+          "summary": "Вертикальная кладка из прессованных земляных блоков и фермы из C-профиля сочетают теплоаккумуляцию с компактностью.",
+          "body": "Вертикальная кладка из прессованных земляных блоков и фермы из C-профиля сочетают теплоаккумуляцию с компактностью.\n\nВ описанном варианте основание стены занимает около 1,4 м, а пояса из C-профиля соединены диагоналями. Возможны плёнка, маты, электропривод, вентиляция, фертигация и датчики; стены и фундамент рассчитываются для участка.\n\nРазмеры, ветровые и снеговые нагрузки, покрытие и оборудование подбираются под участок, культуру и производственный цикл. Потребность в зимнем отоплении зависит от местного климата и теплоизоляции.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "products",
+      "category": "structure",
+      "slug": "backfilled-solar",
+      "title": "全钢架回填土日光温室",
+      "sourceDocument": "棚型介绍",
+      "sourceBody": "全钢架回填土日光温室，是适应性极强的节地型蓄热冬暖棚，突破传统土墙对土质与场地的限制，不挑地域、不挑土质，戈壁滩、砂石地均可落地建设。后墙采用椭圆管或C型钢组装梯形钢架，搭配钢丝网与黑色无纺布，就地取土回填，后墙仅占地2.2米，同等地块可规划更多棚体，土地利用率大幅提升。\n\n棚体采用热镀锌椭圆管或C型钢双模骨架，钢架体系经过荷载验算，承重性能稳定，土体依靠钢架约束，不易滑坡坍塌，兼顾钢架结构强度与素土优良蓄热特性。白天吸收太阳能储存热量，夜间持续释放，保障深冬反季节种植所需温度，越冬保温效果稳定。棚面选用进口棚膜，配套复合保温棉被、电动卷帘系统、顶侧通风、滴灌水肥一体化、环境监测终端等设施，可按需升级自动化管控。\n\n棚内空间开阔，无多余立柱遮挡，方便旋耕、移栽等小型农机进场作业。既保留土墙日光温室节能蓄热的优势，又解决老式土墙占地大、易垮塌的痛点，也支持原有老旧土墙棚改造补强方案，适配蔬菜、瓜果、草莓越冬栽培与育苗基地规模化建设。",
+      "versions": {
+        "zh": {
+          "title": "全钢架回填土日光温室",
+          "summary": "全钢架回填土日光温室，是适应性极强的节地型蓄热冬暖棚，突破传统土墙对土质与场地的限制，不挑地域、不挑土质，戈壁滩、砂石地均可落地建设。",
+          "body": "全钢架回填土日光温室，是适应性极强的节地型蓄热冬暖棚，突破传统土墙对土质与场地的限制，不挑地域、不挑土质，戈壁滩、砂石地均可落地建设。后墙采用椭圆管或C型钢组装梯形钢架，搭配钢丝网与黑色无纺布，就地取土回填，后墙仅占地2.2米，同等地块可规划更多棚体，土地利用率大幅提升。\n\n棚体采用热镀锌椭圆管或C型钢双模骨架，钢架体系经过荷载验算，承重性能稳定，土体依靠钢架约束，不易滑坡坍塌，兼顾钢架结构强度与素土优良蓄热特性。白天吸收太阳能储存热量，夜间持续释放，保障深冬反季节种植所需温度，越冬保温效果稳定。棚面选用进口棚膜，配套复合保温棉被、电动卷帘系统、顶侧通风、滴灌水肥一体化、环境监测终端等设施，可按需升级自动化管控。\n\n棚内空间开阔，无多余立柱遮挡，方便旋耕、移栽等小型农机进场作业。既保留土墙日光温室节能蓄热的优势，又解决老式土墙占地大、易垮塌的痛点，也支持原有老旧土墙棚改造补强方案，适配蔬菜、瓜果、草莓越冬栽培与育苗基地规模化建设。",
+          "verbatimBody": true
+        },
+        "en": {
+          "title": "Steel-frame earth-backfill solar greenhouse",
+          "summary": "A trapezoidal steel frame restrains an earth-filled wall, combining steel structure and thermal mass for sites including desert and gravel terrain.",
+          "body": "A trapezoidal steel frame restrains an earth-filled wall, combining steel structure and thermal mass for sites including desert and gravel terrain.\n\nThe wall uses oval tubes or C-steel, wire mesh, nonwoven fabric and earth backfill; the supplied design has a footprint of about 2.2 m. Insulation rolling, vents, drip and monitoring are optional. Foundations, drainage, fill and loads need site assessment, including for renovation.\n\nDimensions, wind and snow loads, coverings and equipment are designed for the site, crop and production cycle. Winter heating requirements depend on local climate and the insulation design.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Invernadero solar con estructura de acero y relleno de tierra",
+          "summary": "Un marco trapezoidal contiene el relleno de tierra, combinando acero e inercia térmica para terrenos desérticos o pedregosos.",
+          "body": "Un marco trapezoidal contiene el relleno de tierra, combinando acero e inercia térmica para terrenos desérticos o pedregosos.\n\nEl muro combina tubos ovalados o acero C, malla, tejido no tejido y tierra; la propuesta ocupa unos 2,2 m. Admite mantas enrollables, ventilación, goteo y sensores. Se evalúan cimentación, drenaje, relleno y cargas, también en reformas.\n\nLas dimensiones, las cargas de viento y nieve, la cubierta y los equipos se diseñan según el lugar, el cultivo y el ciclo productivo. La calefacción invernal depende del clima local y del aislamiento.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Serre solaire à ossature acier et remblai de terre",
+          "summary": "Une ossature trapézoïdale retient le remblai de terre, associant acier et inertie thermique sur des terrains désertiques ou graveleux.",
+          "body": "Une ossature trapézoïdale retient le remblai de terre, associant acier et inertie thermique sur des terrains désertiques ou graveleux.\n\nLe mur associe tubes ovales ou acier C, grillage, non-tissé et remblai ; son emprise décrite est d’environ 2,2 m. Couvertures motorisées, aération, goutte-à-goutte et suivi sont possibles. Sol, drainage, remblai et charges sont évalués, y compris en rénovation.\n\nDimensions, charges de vent et de neige, couverture et équipements sont définis selon le site, la culture et le cycle de production. Le besoin de chauffage hivernal dépend du climat et de l’isolation.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "بيت شمسي بهيكل فولاذي وجدار ردم ترابي",
+          "summary": "هيكل شبه منحرف يحتجز ردم الجدار الترابي، فيجمع متانة الفولاذ والكتلة الحرارية لتخطيط منشآت في الأراضي الصحراوية والحصوية.",
+          "body": "هيكل شبه منحرف يحتجز ردم الجدار الترابي، فيجمع متانة الفولاذ والكتلة الحرارية لتخطيط منشآت في الأراضي الصحراوية والحصوية.\n\nيتكون الجدار من أنابيب بيضاوية أو فولاذ C وشبك ونسيج غير منسوج وردم، بقاعدة تقارب 2.2 متر في النموذج المقدم. تشمل الخيارات العزل الملفوف والتهوية والتنقيط والمراقبة. يلزم تقييم الأساسات والصرف والردم والأحمال، بما فيها مشاريع التجديد.\n\nتُحدَّد الأبعاد وأحمال الرياح والثلوج ومواد التغطية والتجهيزات وفق الموقع والمحصول ودورة الإنتاج. وتعتمد الحاجة إلى التدفئة الشتوية على المناخ المحلي وتصميم العزل.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Солнечная теплица со стальным каркасом и грунтовой засыпкой",
+          "summary": "Трапециевидный стальной каркас удерживает грунтовую засыпку стены, сочетая несущую конструкцию и тепловую массу для пустынных и гравийных участков.",
+          "body": "Трапециевидный стальной каркас удерживает грунтовую засыпку стены, сочетая несущую конструкцию и тепловую массу для пустынных и гравийных участков.\n\nСтена состоит из овальных труб или C-профиля, сетки, нетканого полотна и грунта; в описанном варианте её основание занимает около 2,2 м. Возможны маты, вентиляция, капельный полив и мониторинг. Основание, дренаж, засыпка и нагрузки оцениваются на месте, в том числе при реконструкции.\n\nРазмеры, ветровые и снеговые нагрузки, покрытие и оборудование подбираются под участок, культуру и производственный цикл. Потребность в зимнем отоплении зависит от местного климата и теплоизоляции.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "products",
+      "category": "structure",
+      "slug": "c-steel-solar",
+      "title": "C型钢双模骨架日光温室",
+      "sourceDocument": "棚型介绍",
+      "sourceBody": "C型钢双模骨架日光温室，为一体式全钢架冬暖棚，主体采用C型钢双模骨架，上下弦型材搭配斜连接件组成三角稳定受力结构，工厂预制、螺栓装配，全程无焊点，保护热镀锌层，防腐耐久。整体经过专业荷载验算，抗风雪性能优异，设计使用寿命长。\n\n棚体采光布局遵循日光温室原理，搭配高透光耐老化PO棚膜，可配置复合保温棉被、电动卷帘系统、顶侧通风、滴灌水肥一体化及温湿度采集终端，按需搭建蓄热墙体，兼顾越冬保温与环境调控。棚内无立柱遮挡，空间开阔，适合旋耕、移栽等小型农机作业，管理便捷。",
+      "versions": {
+        "zh": {
+          "title": "C型钢双模骨架日光温室",
+          "summary": "C型钢双模骨架日光温室，为一体式全钢架冬暖棚，主体采用C型钢双模骨架，上下弦型材搭配斜连接件组成三角稳定受力结构，工厂预制、螺栓装配，全程无焊点，保护热镀锌层，防腐耐久。",
+          "body": "C型钢双模骨架日光温室，为一体式全钢架冬暖棚，主体采用C型钢双模骨架，上下弦型材搭配斜连接件组成三角稳定受力结构，工厂预制、螺栓装配，全程无焊点，保护热镀锌层，防腐耐久。整体经过专业荷载验算，抗风雪性能优异，设计使用寿命长。\n\n棚体采光布局遵循日光温室原理，搭配高透光耐老化PO棚膜，可配置复合保温棉被、电动卷帘系统、顶侧通风、滴灌水肥一体化及温湿度采集终端，按需搭建蓄热墙体，兼顾越冬保温与环境调控。棚内无立柱遮挡，空间开阔，适合旋耕、移栽等小型农机作业，管理便捷。",
+          "verbatimBody": true
+        },
+        "en": {
+          "title": "C-steel truss solar greenhouse",
+          "summary": "Factory-prefabricated, bolted C-steel trusses create an open growing space without interior columns.",
+          "body": "Factory-prefabricated, bolted C-steel trusses create an open growing space without interior columns.\n\nDiagonal connectors form triangulated upper and lower chords; bolted assembly reduces on-site welding damage to galvanizing. Thermal-storage walls, PO film, quilts, rolling, ventilation, fertigation and sensors can be selected.\n\nDimensions, wind and snow loads, coverings and equipment are designed for the site, crop and production cycle. Winter heating requirements depend on local climate and the insulation design.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Invernadero solar con cerchas de acero C",
+          "summary": "Cerchas de acero C prefabricadas y atornilladas crean un espacio de cultivo sin pilares interiores.",
+          "body": "Cerchas de acero C prefabricadas y atornilladas crean un espacio de cultivo sin pilares interiores.\n\nLos conectores diagonales forman un sistema triangulado; el atornillado reduce el daño al galvanizado por soldadura en obra. Puede combinar muros térmicos, película PO, mantas, enrollado, ventilación, fertirriego y sensores.\n\nLas dimensiones, las cargas de viento y nieve, la cubierta y los equipos se diseñan según el lugar, el cultivo y el ciclo productivo. La calefacción invernal depende del clima local y del aislamiento.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Serre solaire à fermes en acier C",
+          "summary": "Des fermes en acier C préfabriquées et boulonnées offrent un espace de culture sans poteaux intérieurs.",
+          "body": "Des fermes en acier C préfabriquées et boulonnées offrent un espace de culture sans poteaux intérieurs.\n\nLes diagonales forment une structure triangulée ; l’assemblage boulonné limite les soudures sur site et leurs effets sur la galvanisation. Murs inertiels, film PO, couvertures, enroulement, ventilation, fertigation et capteurs sont proposés.\n\nDimensions, charges de vent et de neige, couverture et équipements sont définis selon le site, la culture et le cycle de production. Le besoin de chauffage hivernal dépend du climat et de l’isolation.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "بيت شمسي بجمالونات فولاذ C",
+          "summary": "جمالونات C مسبقة التصنيع ومثبتة بالبراغي توفر مساحة زراعة مفتوحة دون أعمدة داخلية.",
+          "body": "جمالونات C مسبقة التصنيع ومثبتة بالبراغي توفر مساحة زراعة مفتوحة دون أعمدة داخلية.\n\nتشكل الوصلات القطرية نظاماً مثلثاً، ويقلل الربط بالبراغي آثار اللحام الموقعي على الجلفنة. يمكن اختيار جدران تخزين حراري وغشاء PO وأغطية عازلة ولفّ وتهوية وتسميد بالري وحساسات.\n\nتُحدَّد الأبعاد وأحمال الرياح والثلوج ومواد التغطية والتجهيزات وفق الموقع والمحصول ودورة الإنتاج. وتعتمد الحاجة إلى التدفئة الشتوية على المناخ المحلي وتصميم العزل.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Солнечная теплица с фермами из C-профиля",
+          "summary": "Заводские фермы из C-профиля на болтовых соединениях образуют пространство без внутренних стоек.",
+          "body": "Заводские фермы из C-профиля на болтовых соединениях образуют пространство без внутренних стоек.\n\nДиагонали образуют треугольную систему; болтовая сборка снижает повреждение оцинковки при сварке на площадке. Возможны теплоаккумулирующие стены, PO-плёнка, маты, приводы, вентиляция, фертигация и датчики.\n\nРазмеры, ветровые и снеговые нагрузки, покрытие и оборудование подбираются под участок, культуру и производственный цикл. Потребность в зимнем отоплении зависит от местного климата и теплоизоляции.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "products",
+      "category": "structure",
+      "slug": "double-layer-solar",
+      "title": "双层暖棚日光温室",
+      "sourceDocument": "棚型介绍",
+      "sourceBody": "双层暖棚日光温室，依托日光采光原理，兼顾土体蓄热与双层隔热优势，是保温升级型日光棚。采用独立双层骨架、双层棚膜构造，两层棚膜之间形成稳定空气隔热夹层，进一步减缓热量散失；保温棉被布置于夹层内部，不受雨雪浸湿冻损，延长使用寿命。\n\n主体钢架选用热镀锌椭圆管或C型钢双模骨架，结构简洁，占地紧凑、建造周期短，投入成本可控。棚面搭配进口棚膜，可配套通风系统、滴灌水肥一体化、环境监测终端，灵活调控棚内温湿度。白天阳光射入棚内，土壤蓄积热量，夜间缓慢释放，配合双层膜保温效果，无需任何加温即可保障作物平稳越冬。",
+      "versions": {
+        "zh": {
+          "title": "双层暖棚日光温室",
+          "summary": "双层暖棚日光温室，依托日光采光原理，兼顾土体蓄热与双层隔热优势，是保温升级型日光棚。",
+          "body": "双层暖棚日光温室，依托日光采光原理，兼顾土体蓄热与双层隔热优势，是保温升级型日光棚。采用独立双层骨架、双层棚膜构造，两层棚膜之间形成稳定空气隔热夹层，进一步减缓热量散失；保温棉被布置于夹层内部，不受雨雪浸湿冻损，延长使用寿命。\n\n主体钢架选用热镀锌椭圆管或C型钢双模骨架，结构简洁，占地紧凑、建造周期短，投入成本可控。棚面搭配进口棚膜，可配套通风系统、滴灌水肥一体化、环境监测终端，灵活调控棚内温湿度。白天阳光射入棚内，土壤蓄积热量，夜间缓慢释放，配合双层膜保温效果，无需任何加温即可保障作物平稳越冬。",
+          "verbatimBody": true
+        },
+        "en": {
+          "title": "Double-layer solar greenhouse",
+          "summary": "Independent double frames and film layers form an insulating air gap, with thermal quilts housed between them.",
+          "body": "Independent double frames and film layers form an insulating air gap, with thermal quilts housed between them.\n\nThe intermediate layer helps protect quilts from direct rain and snow. Galvanized oval tubes or C-steel can be used, with optional ventilation, drip fertigation and monitoring to balance daylight and night insulation.\n\nDimensions, wind and snow loads, coverings and equipment are designed for the site, crop and production cycle. Winter heating requirements depend on local climate and the insulation design.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Invernadero solar de doble capa",
+          "summary": "Dos estructuras y películas independientes forman una cámara de aire aislante, con mantas térmicas en el interior.",
+          "body": "Dos estructuras y películas independientes forman una cámara de aire aislante, con mantas térmicas en el interior.\n\nLa cámara protege las mantas de la lluvia y nieve directas. Puede emplear tubos ovalados galvanizados o acero C, con ventilación, fertirriego por goteo y sensores para equilibrar luz diurna y aislamiento nocturno.\n\nLas dimensiones, las cargas de viento y nieve, la cubierta y los equipos se diseñan según el lugar, el cultivo y el ciclo productivo. La calefacción invernal depende del clima local y del aislamiento.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Serre solaire à double enveloppe",
+          "summary": "Deux ossatures et films indépendants créent une lame d’air isolante abritant les couvertures thermiques.",
+          "body": "Deux ossatures et films indépendants créent une lame d’air isolante abritant les couvertures thermiques.\n\nLa lame intermédiaire protège les couvertures de la pluie et de la neige directes. Tubes ovales galvanisés ou acier C, ventilation, fertigation et capteurs permettent de concilier lumière et isolation nocturne.\n\nDimensions, charges de vent et de neige, couverture et équipements sont définis selon le site, la culture et le cycle de production. Le besoin de chauffage hivernal dépend du climat et de l’isolation.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "بيت شمسي بطبقتين",
+          "summary": "يشكل هيكلان وغشاءان مستقلان فجوة هوائية عازلة توضع الأغطية الحرارية داخلها.",
+          "body": "يشكل هيكلان وغشاءان مستقلان فجوة هوائية عازلة توضع الأغطية الحرارية داخلها.\n\nتساعد الطبقة الوسطى في حماية الأغطية من المطر والثلج المباشرين. يمكن استخدام أنابيب بيضاوية مجلفنة أو فولاذ C، مع تهوية وتسميد بالتنقيط ومراقبة لتحقيق التوازن بين الضوء والعزل الليلي.\n\nتُحدَّد الأبعاد وأحمال الرياح والثلوج ومواد التغطية والتجهيزات وفق الموقع والمحصول ودورة الإنتاج. وتعتمد الحاجة إلى التدفئة الشتوية على المناخ المحلي وتصميم العزل.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Двухслойная солнечная теплица",
+          "summary": "Два независимых каркаса и слоя плёнки образуют воздушную прослойку, внутри которой размещаются утепляющие маты.",
+          "body": "Два независимых каркаса и слоя плёнки образуют воздушную прослойку, внутри которой размещаются утепляющие маты.\n\nПрослойка защищает маты от прямого дождя и снега. Применяются оцинкованные овальные трубы или C-профиль, с вентиляцией, капельной фертигацией и мониторингом для сочетания освещения и ночного утепления.\n\nРазмеры, ветровые и снеговые нагрузки, покрытие и оборудование подбираются под участок, культуру и производственный цикл. Потребность в зимнем отоплении зависит от местного климата и теплоизоляции.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "products",
+      "category": "structure",
+      "slug": "brick-wall-solar",
+      "title": "砖墙日光温室",
+      "sourceDocument": "棚型介绍",
+      "sourceBody": "砖墙日光温室，是地质条件受限区域优选的长效型冬暖日光棚，以砖混复合墙体作为蓄热围护主体，兼顾结构稳定性与日光蓄热保温特性，适配不能施工土墙的地块。墙体采用砖块砌筑，可增设保温层优化隔热效果，白天吸收光能蓄积热量，夜间平稳释热，保障深冬作物生长所需温度。\n\n棚体搭配热镀锌全钢骨架，可实现无立柱大跨度设计，棚内空间开阔通透，便于农机通行与田间管理。棚面选用进口棚膜，配套复合保温棉被、电动卷帘系统、顶侧通风、滴灌水肥一体化、温湿度采集终端等设施，按需实现环境精细化调控。墙体抗冲刷、不易坍塌，经久耐用，土地利用率优于传统厚土墙温室，整体整洁规整。",
+      "versions": {
+        "zh": {
+          "title": "砖墙日光温室",
+          "summary": "砖墙日光温室，是地质条件受限区域优选的长效型冬暖日光棚，以砖混复合墙体作为蓄热围护主体，兼顾结构稳定性与日光蓄热保温特性，适配不能施工土墙的地块。",
+          "body": "砖墙日光温室，是地质条件受限区域优选的长效型冬暖日光棚，以砖混复合墙体作为蓄热围护主体，兼顾结构稳定性与日光蓄热保温特性，适配不能施工土墙的地块。墙体采用砖块砌筑，可增设保温层优化隔热效果，白天吸收光能蓄积热量，夜间平稳释热，保障深冬作物生长所需温度。\n\n棚体搭配热镀锌全钢骨架，可实现无立柱大跨度设计，棚内空间开阔通透，便于农机通行与田间管理。棚面选用进口棚膜，配套复合保温棉被、电动卷帘系统、顶侧通风、滴灌水肥一体化、温湿度采集终端等设施，按需实现环境精细化调控。墙体抗冲刷、不易坍塌，经久耐用，土地利用率优于传统厚土墙温室，整体整洁规整。",
+          "verbatimBody": true
+        },
+        "en": {
+          "title": "Brick-wall solar greenhouse",
+          "summary": "A brick-and-concrete wall provides enclosure and thermal mass for sites where earth-wall construction is unsuitable.",
+          "body": "A brick-and-concrete wall provides enclosure and thermal mass for sites where earth-wall construction is unsuitable.\n\nAn insulation layer can be added to the wall, alongside galvanized framing, film and quilts. Spans and access routes suit operations; electric rolling, roof and side ventilation, fertigation and monitoring are optional.\n\nDimensions, wind and snow loads, coverings and equipment are designed for the site, crop and production cycle. Winter heating requirements depend on local climate and the insulation design.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Invernadero solar con muro de ladrillo",
+          "summary": "Un muro de ladrillo y hormigón aporta cerramiento e inercia térmica donde no conviene construir muros de tierra.",
+          "body": "Un muro de ladrillo y hormigón aporta cerramiento e inercia térmica donde no conviene construir muros de tierra.\n\nEl muro puede incorporar aislamiento junto con acero galvanizado, película y mantas. Se definen luces y pasos según el trabajo, con enrollado eléctrico, ventilación superior y lateral, fertirriego y sensores.\n\nLas dimensiones, las cargas de viento y nieve, la cubierta y los equipos se diseñan según el lugar, el cultivo y el ciclo productivo. La calefacción invernal depende del clima local y del aislamiento.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Serre solaire à mur en briques",
+          "summary": "Un mur composite en briques et béton assure enveloppe et inertie thermique lorsque les murs en terre sont peu adaptés.",
+          "body": "Un mur composite en briques et béton assure enveloppe et inertie thermique lorsque les murs en terre sont peu adaptés.\n\nLe mur peut recevoir un isolant, avec ossature galvanisée, film et couvertures. Portées et circulations sont adaptées au travail ; enroulement, ventilation haute et latérale, fertigation et capteurs sont possibles.\n\nDimensions, charges de vent et de neige, couverture et équipements sont définis selon le site, la culture et le cycle de production. Le besoin de chauffage hivernal dépend du climat et de l’isolation.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "بيت شمسي بجدار من الطوب",
+          "summary": "جدار مركب من الطوب والخرسانة يوفر الإحاطة والكتلة الحرارية للمواقع غير الملائمة للجدران الترابية.",
+          "body": "جدار مركب من الطوب والخرسانة يوفر الإحاطة والكتلة الحرارية للمواقع غير الملائمة للجدران الترابية.\n\nيمكن إضافة عزل للجدار مع هيكل مجلفن وغشاء وأغطية حرارية. تُخطط البحور والممرات وفق العمل، مع خيارات اللف الكهربائي والتهوية العلوية والجانبية والتسميد بالري والمراقبة.\n\nتُحدَّد الأبعاد وأحمال الرياح والثلوج ومواد التغطية والتجهيزات وفق الموقع والمحصول ودورة الإنتاج. وتعتمد الحاجة إلى التدفئة الشتوية على المناخ المحلي وتصميم العزل.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Солнечная теплица с кирпичной стеной",
+          "summary": "Кирпично-бетонная стена служит ограждением и тепловым аккумулятором на участках, где земляная стена не подходит.",
+          "body": "Кирпично-бетонная стена служит ограждением и тепловым аккумулятором на участках, где земляная стена не подходит.\n\nК стене можно добавить утепление; используются оцинкованный каркас, плёнка и маты. Пролёты и проходы планируются под работы, возможны электропривод, верхняя и боковая вентиляция, фертигация и мониторинг.\n\nРазмеры, ветровые и снеговые нагрузки, покрытие и оборудование подбираются под участок, культуру и производственный цикл. Потребность в зимнем отоплении зависит от местного климата и теплоизоляции.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "products",
+      "category": "structure",
+      "slug": "film-multispan",
+      "title": "连栋温室",
+      "sourceDocument": "棚型介绍",
+      "sourceBody": "连栋温室是现代化规模农业的标准连体棚型，8 米一跨、4 米一开间，结构布局均衡合理，兼顾力学稳定性、通风采光与场地规划便利性，土地利用率高，适合集中管控、机械化作业与集约化生产。\n\n主体为热镀锌钢骨架，全部经过风雪荷载验算，防腐耐久，可根据需求选用薄膜、阳光板、玻璃等不同覆盖材料。温室可配套内外遮阳系统、顶侧开窗自然通风、湿帘风机降温、加温设备、滴灌水肥一体化、物联网智能控制终端，精准调控温、光、水、湿等环境因子，实现迎春、延秋、周年连续生产。薄膜连栋温室性价比高，多用于育苗、花卉、果蔬栽培。适配大型育苗中心、现代农业产业园、示范基地建设，是规模化设施农业项目的优选方案。",
+      "versions": {
+        "zh": {
+          "title": "连栋温室",
+          "summary": "连栋温室是现代化规模农业的标准连体棚型，8 米一跨、4 米一开间，结构布局均衡合理，兼顾力学稳定性、通风采光与场地规划便利性，土地利用率高，适合集中管控、机械化作业与集约化生产。",
+          "body": "连栋温室是现代化规模农业的标准连体棚型，8 米一跨、4 米一开间，结构布局均衡合理，兼顾力学稳定性、通风采光与场地规划便利性，土地利用率高，适合集中管控、机械化作业与集约化生产。\n\n主体为热镀锌钢骨架，全部经过风雪荷载验算，防腐耐久，可根据需求选用薄膜、阳光板、玻璃等不同覆盖材料。温室可配套内外遮阳系统、顶侧开窗自然通风、湿帘风机降温、加温设备、滴灌水肥一体化、物联网智能控制终端，精准调控温、光、水、湿等环境因子，实现迎春、延秋、周年连续生产。薄膜连栋温室性价比高，多用于育苗、花卉、果蔬栽培。适配大型育苗中心、现代农业产业园、示范基地建设，是规模化设施农业项目的优选方案。",
+          "verbatimBody": true
+        },
+        "en": {
+          "title": "Multi-span greenhouse",
+          "summary": "Connected galvanized steel spans support centralized management of vegetable, fruit, flower and nursery production.",
+          "body": "Connected galvanized steel spans support centralized management of vegetable, fruit, flower and nursery production.\n\nThe supplied reference layout uses 8 m spans and 4 m bays. Film, polycarbonate or glass coverings can be selected, with screening, ventilation, pad-and-fan cooling, heating, fertigation and IoT control. Actual spans and bays depend on site and loads.\n\nDimensions, wind and snow loads, coverings and equipment are designed for the site, crop and production cycle. Winter heating requirements depend on local climate and the insulation design.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Invernadero multitúnel",
+          "summary": "Módulos conectados de acero galvanizado para la gestión centralizada de hortalizas, frutas, flores y semilleros.",
+          "body": "Módulos conectados de acero galvanizado para la gestión centralizada de hortalizas, frutas, flores y semilleros.\n\nLa referencia propone luces de 8 m y módulos de 4 m. Admite película, policarbonato o vidrio, con sombreo, ventilación, refrigeración evaporativa, calefacción, fertirriego e IoT. Las medidas finales dependen del terreno y las cargas.\n\nLas dimensiones, las cargas de viento y nieve, la cubierta y los equipos se diseñan según el lugar, el cultivo y el ciclo productivo. La calefacción invernal depende del clima local y del aislamiento.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Serre multichapelle",
+          "summary": "Des travées reliées en acier galvanisé facilitent la gestion des légumes, fruits, fleurs et plants.",
+          "body": "Des travées reliées en acier galvanisé facilitent la gestion des légumes, fruits, fleurs et plants.\n\nL’exemple décrit des portées de 8 m et des travées de 4 m. Film, polycarbonate ou verre peuvent être associés à l’ombrage, l’aération, le refroidissement, le chauffage, la fertigation et l’IoT. Les dimensions finales dépendent du site et des charges.\n\nDimensions, charges de vent et de neige, couverture et équipements sont définis selon le site, la culture et le cycle de production. Le besoin de chauffage hivernal dépend du climat et de l’isolation.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "بيت محمي متعدد البحور",
+          "summary": "بحور مترابطة من الفولاذ المجلفن لإدارة موحدة لإنتاج الخضروات والفواكه والزهور والشتلات.",
+          "body": "بحور مترابطة من الفولاذ المجلفن لإدارة موحدة لإنتاج الخضروات والفواكه والزهور والشتلات.\n\nيستخدم المخطط المرجعي بحوراً 8 أمتار وتباعداً 4 أمتار. يمكن اختيار الغشاء أو البولي كربونات أو الزجاج مع التظليل والتهوية والتبريد والتدفئة والتسميد بالري والتحكم الذكي. تحدَّد المقاسات النهائية حسب الموقع والأحمال.\n\nتُحدَّد الأبعاد وأحمال الرياح والثلوج ومواد التغطية والتجهيزات وفق الموقع والمحصول ودورة الإنتاج. وتعتمد الحاجة إلى التدفئة الشتوية على المناخ المحلي وتصميم العزل.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Многопролётная теплица",
+          "summary": "Объединённые пролёты из оцинкованной стали для централизованного выращивания овощей, фруктов, цветов и рассады.",
+          "body": "Объединённые пролёты из оцинкованной стали для централизованного выращивания овощей, фруктов, цветов и рассады.\n\nВ примере указаны пролёт 8 м и шаг 4 м. Возможны плёнка, поликарбонат или стекло, затенение, вентиляция, испарительное охлаждение, отопление, фертигация и IoT. Фактические размеры зависят от участка и нагрузок.\n\nРазмеры, ветровые и снеговые нагрузки, покрытие и оборудование подбираются под участок, культуру и производственный цикл. Потребность в зимнем отоплении зависит от местного климата и теплоизоляции.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "products",
+      "category": "structure",
+      "slug": "sawtooth-multispan",
+      "title": "锯齿型连栋温室",
+      "sourceDocument": "棚型介绍",
+      "sourceBody": "锯齿型连栋温室是适配南方高温高湿气候的专用连栋棚型。温室风口设置在垂直的竖立面上，棚顶积聚的湿热空气能够快速向上排出，依靠热压原理形成持续自然换气通道，通风降湿效果优异，有效减少棚内闷热、高湿引发的作物病害。\n\n主体采用热镀锌钢骨架，工厂标准化预制、现场装配，经过风雪荷载验算，防腐耐久，结构稳定。\n\n可配套内外遮阳系统、风机湿帘降温系统、滴灌水肥一体化以及物联网环境监测控制系统。在南方多雨高温环境下，优先依靠立面高位风口自然通风，降低降温能耗，为花卉、叶菜、种苗等对湿度敏感的作物营造适宜生长环境。是南方规模化育苗、精品蔬菜、花卉种植园区的优选棚型。",
+      "versions": {
+        "zh": {
+          "title": "锯齿型连栋温室",
+          "summary": "锯齿型连栋温室是适配南方高温高湿气候的专用连栋棚型。",
+          "body": "锯齿型连栋温室是适配南方高温高湿气候的专用连栋棚型。温室风口设置在垂直的竖立面上，棚顶积聚的湿热空气能够快速向上排出，依靠热压原理形成持续自然换气通道，通风降湿效果优异，有效减少棚内闷热、高湿引发的作物病害。\n\n主体采用热镀锌钢骨架，工厂标准化预制、现场装配，经过风雪荷载验算，防腐耐久，结构稳定。\n\n可配套内外遮阳系统、风机湿帘降温系统、滴灌水肥一体化以及物联网环境监测控制系统。在南方多雨高温环境下，优先依靠立面高位风口自然通风，降低降温能耗，为花卉、叶菜、种苗等对湿度敏感的作物营造适宜生长环境。是南方规模化育苗、精品蔬菜、花卉种植园区的优选棚型。",
+          "verbatimBody": true
+        },
+        "en": {
+          "title": "Sawtooth multi-span greenhouse",
+          "summary": "High vertical roof vents use buoyancy to release warm humid air, supporting natural ventilation in hot, humid regions.",
+          "body": "High vertical roof vents use buoyancy to release warm humid air, supporting natural ventilation in hot, humid regions.\n\nGalvanized prefabricated framing can be paired with screens, pad-and-fan cooling, fertigation and monitoring. Vent orientation, opening area and rain protection depend on local wind and rainfall.\n\nDimensions, wind and snow loads, coverings and equipment are designed for the site, crop and production cycle. Winter heating requirements depend on local climate and the insulation design.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Invernadero multitúnel de dientes de sierra",
+          "summary": "Ventanas verticales altas evacuan aire cálido y húmedo por convección, favoreciendo la ventilación natural en climas cálidos y húmedos.",
+          "body": "Ventanas verticales altas evacuan aire cálido y húmedo por convección, favoreciendo la ventilación natural en climas cálidos y húmedos.\n\nLa estructura galvanizada prefabricada admite sombreo, refrigeración evaporativa, fertirriego y sensores. Orientación, superficie de apertura y protección de lluvia se diseñan según viento y precipitaciones.\n\nLas dimensiones, las cargas de viento y nieve, la cubierta y los equipos se diseñan según el lugar, el cultivo y el ciclo productivo. La calefacción invernal depende del clima local y del aislamiento.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Serre multichapelle à toiture en dents de scie",
+          "summary": "Des ouvrants verticaux hauts évacuent l’air chaud et humide par tirage thermique dans les régions chaudes et humides.",
+          "body": "Des ouvrants verticaux hauts évacuent l’air chaud et humide par tirage thermique dans les régions chaudes et humides.\n\nL’ossature galvanisée préfabriquée accepte ombrage, refroidissement, fertigation et suivi. Orientation et surface des ouvrants ainsi que protection contre la pluie dépendent du vent et des précipitations.\n\nDimensions, charges de vent et de neige, couverture et équipements sont définis selon le site, la culture et le cycle de production. Le besoin de chauffage hivernal dépend du climat et de l’isolation.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "بيت متعدد البحور بسقف مسنن",
+          "summary": "فتحات رأسية مرتفعة تطرد الهواء الحار الرطب بفعل الطفو الحراري لتعزيز التهوية الطبيعية في المناطق الحارة والرطبة.",
+          "body": "فتحات رأسية مرتفعة تطرد الهواء الحار الرطب بفعل الطفو الحراري لتعزيز التهوية الطبيعية في المناطق الحارة والرطبة.\n\nهيكل مجلفن مسبق التصنيع مع خيارات التظليل والتبريد التبخيري والتسميد بالري والمراقبة. يُصمَّم اتجاه الفتحات ومساحتها والحماية من المطر حسب الرياح والأمطار المحلية.\n\nتُحدَّد الأبعاد وأحمال الرياح والثلوج ومواد التغطية والتجهيزات وفق الموقع والمحصول ودورة الإنتاج. وتعتمد الحاجة إلى التدفئة الشتوية على المناخ المحلي وتصميم العزل.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Многопролётная теплица с пилообразной кровлей",
+          "summary": "Высокие вертикальные форточки отводят тёплый влажный воздух за счёт тепловой тяги в жарких и влажных регионах.",
+          "body": "Высокие вертикальные форточки отводят тёплый влажный воздух за счёт тепловой тяги в жарких и влажных регионах.\n\nСборный оцинкованный каркас дополняется экранами, испарительным охлаждением, фертигацией и мониторингом. Ориентация и площадь форточек, защита от дождя зависят от местных ветров и осадков.\n\nРазмеры, ветровые и снеговые нагрузки, покрытие и оборудование подбираются под участок, культуру и производственный цикл. Потребность в зимнем отоплении зависит от местного климата и теплоизоляции.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "products",
+      "category": "structure",
+      "slug": "double-layer-multispan",
+      "title": "双层连栋温室",
+      "sourceDocument": "棚型介绍",
+      "sourceBody": "双层连栋温室，兼顾周年育苗与多茬栽培的模块化连栋设施，采用双层骨架、双层棚膜的设计结构，两层棚膜之间形成静止空气隔热层，保温性能优于常规单层连栋温室。棚体连片贯通，空间规整开阔，便于统一管理、布设移动苗床、高架栽培设施，适配机械化作业。\n\n主体为热镀锌钢骨架，经过风雪荷载验算，防腐耐久。双层构造有效减少热量流失，缓解棚内结露问题。温室支持加装水源热泵系统，冬季可持续稳定加温，满足种苗越冬育苗需求；同时可配套外遮阳、内遮阳保温、湿帘风机、滴灌水肥一体化、物联网环境控制终端，夏季降温、春秋保温、冬季加温，实现多季节连续生产。适合育苗中心、花卉基地、延季叶菜种植项目，是需要周年育苗、错峰生产园区的优选。",
+      "versions": {
+        "zh": {
+          "title": "双层连栋温室",
+          "summary": "双层连栋温室，兼顾周年育苗与多茬栽培的模块化连栋设施，采用双层骨架、双层棚膜的设计结构，两层棚膜之间形成静止空气隔热层，保温性能优于常规单层连栋温室。",
+          "body": "双层连栋温室，兼顾周年育苗与多茬栽培的模块化连栋设施，采用双层骨架、双层棚膜的设计结构，两层棚膜之间形成静止空气隔热层，保温性能优于常规单层连栋温室。棚体连片贯通，空间规整开阔，便于统一管理、布设移动苗床、高架栽培设施，适配机械化作业。\n\n主体为热镀锌钢骨架，经过风雪荷载验算，防腐耐久。双层构造有效减少热量流失，缓解棚内结露问题。温室支持加装水源热泵系统，冬季可持续稳定加温，满足种苗越冬育苗需求；同时可配套外遮阳、内遮阳保温、湿帘风机、滴灌水肥一体化、物联网环境控制终端，夏季降温、春秋保温、冬季加温，实现多季节连续生产。适合育苗中心、花卉基地、延季叶菜种植项目，是需要周年育苗、错峰生产园区的优选。",
+          "verbatimBody": true
+        },
+        "en": {
+          "title": "Double-layer multi-span greenhouse",
+          "summary": "Double frames, two film layers and an air gap support multi-season nursery, flowers and extended-season growing.",
+          "body": "Double frames, two film layers and an air gap support multi-season nursery, flowers and extended-season growing.\n\nThe connected interior accommodates mobile benches and elevated growing systems. Water-source heat pumps, screens, insulation, pad-and-fan cooling, fertigation and IoT control can balance light, insulation, ventilation and heating.\n\nDimensions, wind and snow loads, coverings and equipment are designed for the site, crop and production cycle. Winter heating requirements depend on local climate and the insulation design.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Invernadero multitúnel de doble capa",
+          "summary": "Doble estructura, dos películas y cámara de aire para semilleros multitemporada, flores y cultivos de temporada ampliada.",
+          "body": "Doble estructura, dos películas y cámara de aire para semilleros multitemporada, flores y cultivos de temporada ampliada.\n\nEl interior continuo admite mesas móviles y cultivos elevados. Bombas de calor de fuente de agua, pantallas, aislamiento, refrigeración evaporativa, fertirriego e IoT permiten coordinar luz, aislamiento, ventilación y calefacción.\n\nLas dimensiones, las cargas de viento y nieve, la cubierta y los equipos se diseñan según el lugar, el cultivo y el ciclo productivo. La calefacción invernal depende del clima local y del aislamiento.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Serre multichapelle à double enveloppe",
+          "summary": "Double ossature, deux films et lame d’air pour pépinières sur plusieurs saisons, fleurs et cultures prolongées.",
+          "body": "Double ossature, deux films et lame d’air pour pépinières sur plusieurs saisons, fleurs et cultures prolongées.\n\nL’intérieur continu accueille tables mobiles et cultures surélevées. Pompe à chaleur sur eau, écrans, isolation, refroidissement, fertigation et IoT permettent de coordonner lumière, isolation, ventilation et chauffage.\n\nDimensions, charges de vent et de neige, couverture et équipements sont définis selon le site, la culture et le cycle de production. Le besoin de chauffage hivernal dépend du climat et de l’isolation.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "بيت متعدد البحور بطبقتين",
+          "summary": "هيكل مزدوج وغشاءان وفجوة هوائية لإنتاج الشتلات عبر مواسم متعددة والزهور وإطالة موسم الزراعة.",
+          "body": "هيكل مزدوج وغشاءان وفجوة هوائية لإنتاج الشتلات عبر مواسم متعددة والزهور وإطالة موسم الزراعة.\n\nتستوعب المساحة المترابطة طاولات شتلات متحركة وزراعة مرتفعة. يمكن تنسيق الضوء والعزل والتهوية والتدفئة عبر مضخة حرارية مائية وشاشات وعزل وتبريد وتسميد بالري وتحكم ذكي.\n\nتُحدَّد الأبعاد وأحمال الرياح والثلوج ومواد التغطية والتجهيزات وفق الموقع والمحصول ودورة الإنتاج. وتعتمد الحاجة إلى التدفئة الشتوية على المناخ المحلي وتصميم العزل.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Двухслойная многопролётная теплица",
+          "summary": "Двойной каркас, два слоя плёнки и воздушная прослойка для многосезонной рассады, цветов и продлённого выращивания.",
+          "body": "Двойной каркас, два слоя плёнки и воздушная прослойка для многосезонной рассады, цветов и продлённого выращивания.\n\nОбщее пространство вмещает передвижные столы и подвесные системы выращивания. Водяной тепловой насос, экраны, утепление, охлаждение, фертигация и IoT позволяют согласовать свет, вентиляцию и отопление.\n\nРазмеры, ветровые и снеговые нагрузки, покрытие и оборудование подбираются под участок, культуру и производственный цикл. Потребность в зимнем отоплении зависит от местного климата и теплоизоляции.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "products",
+      "category": "structure",
+      "slug": "single-arch",
+      "title": "春秋型椭圆管拱棚",
+      "sourceDocument": "棚型介绍",
+      "sourceBody": "春秋型椭圆管拱棚，是性价比突出的简易装配式设施棚型，专为早春提前定植、秋季延后栽培打造。主体采用热镀锌椭圆管骨架，抗弯性能好，受力均匀，抗风抗压能力优于普通圆管拱架，构件标准化程度高，现场搭建便捷。\n\n棚体覆盖进口棚膜，可按需配置卷膜通风、防虫网、滴灌系统，灵活调节棚内温湿度。棚型结构简洁，占地灵活，投入成本低，回本快，主打春提前、秋延后，帮助种植户错开集中上市期，提升收益。\n\n可单棚独立建设，也可连片排布，适合瓜果、蔬菜、辣椒、西瓜等经济作物短期保护栽培，也可用于种苗假植、临时育苗，是基地轻量扩产、灵活补茬的常用棚型。",
+      "versions": {
+        "zh": {
+          "title": "春秋型椭圆管拱棚",
+          "summary": "春秋型椭圆管拱棚，是性价比突出的简易装配式设施棚型，专为早春提前定植、秋季延后栽培打造。",
+          "body": "春秋型椭圆管拱棚，是性价比突出的简易装配式设施棚型，专为早春提前定植、秋季延后栽培打造。主体采用热镀锌椭圆管骨架，抗弯性能好，受力均匀，抗风抗压能力优于普通圆管拱架，构件标准化程度高，现场搭建便捷。\n\n棚体覆盖进口棚膜，可按需配置卷膜通风、防虫网、滴灌系统，灵活调节棚内温湿度。棚型结构简洁，占地灵活，投入成本低，回本快，主打春提前、秋延后，帮助种植户错开集中上市期，提升收益。\n\n可单棚独立建设，也可连片排布，适合瓜果、蔬菜、辣椒、西瓜等经济作物短期保护栽培，也可用于种苗假植、临时育苗，是基地轻量扩产、灵活补茬的常用棚型。",
+          "verbatimBody": true
+        },
+        "en": {
+          "title": "Spring-autumn oval-tube tunnel",
+          "summary": "A simple prefabricated film tunnel for earlier spring planting, extended autumn harvests and seasonal crop protection.",
+          "body": "A simple prefabricated film tunnel for earlier spring planting, extended autumn harvests and seasonal crop protection.\n\nGalvanized oval tubes suit individual tunnels or grouped layouts. Roll-up ventilation, insect nets and drip irrigation are optional for vegetables, melons, peppers, watermelons and temporary nursery use.\n\nDimensions, wind and snow loads, coverings and equipment are designed for the site, crop and production cycle. Winter heating requirements depend on local climate and the insulation design.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Túnel de tubos ovalados para primavera y otoño",
+          "summary": "Túnel prefabricado de película para adelantar plantaciones en primavera, prolongar el otoño y proteger cultivos de temporada.",
+          "body": "Túnel prefabricado de película para adelantar plantaciones en primavera, prolongar el otoño y proteger cultivos de temporada.\n\nLos tubos ovalados galvanizados permiten túneles individuales o agrupados. Ventilación enrollable, malla antiinsectos y goteo son opciones para hortalizas, melones, pimientos, sandías y semilleros temporales.\n\nLas dimensiones, las cargas de viento y nieve, la cubierta y los equipos se diseñan según el lugar, el cultivo y el ciclo productivo. La calefacción invernal depende del clima local y del aislamiento.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Tunnel en tubes ovales pour printemps et automne",
+          "summary": "Tunnel préfabriqué sous film pour plantations précoces au printemps, récoltes prolongées en automne et protection saisonnière.",
+          "body": "Tunnel préfabriqué sous film pour plantations précoces au printemps, récoltes prolongées en automne et protection saisonnière.\n\nLes tubes ovales galvanisés conviennent aux tunnels isolés ou groupés. Aération enroulable, filets anti-insectes et goutte-à-goutte sont proposés pour légumes, melons, poivrons, pastèques et pépinières temporaires.\n\nDimensions, charges de vent et de neige, couverture et équipements sont définis selon le site, la culture et le cycle de production. Le besoin de chauffage hivernal dépend du climat et de l’isolation.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "نفق بأنابيب بيضاوية للربيع والخريف",
+          "summary": "نفق بسيط مسبق التجميع بغشاء لتبكير زراعة الربيع وإطالة حصاد الخريف وحماية المحاصيل موسمياً.",
+          "body": "نفق بسيط مسبق التجميع بغشاء لتبكير زراعة الربيع وإطالة حصاد الخريف وحماية المحاصيل موسمياً.\n\nأنابيب بيضاوية مجلفنة لإنشاء نفق منفرد أو مجموعة أنفاق. تشمل الخيارات فتحات ملفوفة وشبك حشرات وتنقيط للخضروات والشمام والفلفل والبطيخ والشتلات المؤقتة.\n\nتُحدَّد الأبعاد وأحمال الرياح والثلوج ومواد التغطية والتجهيزات وفق الموقع والمحصول ودورة الإنتاج. وتعتمد الحاجة إلى التدفئة الشتوية على المناخ المحلي وتصميم العزل.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Арочная теплица из овальных труб для весны и осени",
+          "summary": "Простая сборная плёночная теплица для ранних весенних посадок, продления осеннего сезона и сезонной защиты.",
+          "body": "Простая сборная плёночная теплица для ранних весенних посадок, продления осеннего сезона и сезонной защиты.\n\nОцинкованные овальные трубы подходят для отдельных теплиц и групп. Возможны скручиваемые плёночные проёмы, сетки и капельный полив для овощей, дынь, перца, арбузов и временного выращивания рассады.\n\nРазмеры, ветровые и снеговые нагрузки, покрытие и оборудование подбираются под участок, культуру и производственный цикл. Потребность в зимнем отоплении зависит от местного климата и теплоизоляции.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "products",
+      "category": "structure",
+      "slug": "winter-arch",
+      "title": "冬暖型椭圆管拱棚",
+      "sourceDocument": "棚型介绍",
+      "sourceBody": "冬暖型椭圆管拱棚，是兼顾投入成本与冬季保温能力的加强型拱棚设施，依托热镀锌椭圆管优良力学特性打造，抗弯抗雪、不易变形，对比普通圆管拱棚结构强度更高。棚面搭配进口棚膜，配套电动卷帘系统、多层复合防雨保温棉被，夜间覆盖锁温，实现冬季保护性栽培。\n\n棚型采光坡面设计合理，白天充分吸纳光照蓄热，夜间依靠保温被阻隔热量流失，可按需增设卷膜通风、滴灌水肥一体化、环境监测等配套。相比传统日光温室，它建设周期短、地块限制少，布局灵活，可用于草莓、瓜果、耐寒蔬菜越冬栽培以及冬季育苗。根据地域严寒程度，还可灵活选配辅助加温设备，进一步提升抗寒能力，是中小型基地冬季错峰生产的高性价比选择。",
+      "versions": {
+        "zh": {
+          "title": "冬暖型椭圆管拱棚",
+          "summary": "冬暖型椭圆管拱棚，是兼顾投入成本与冬季保温能力的加强型拱棚设施，依托热镀锌椭圆管优良力学特性打造，抗弯抗雪、不易变形，对比普通圆管拱棚结构强度更高。",
+          "body": "冬暖型椭圆管拱棚，是兼顾投入成本与冬季保温能力的加强型拱棚设施，依托热镀锌椭圆管优良力学特性打造，抗弯抗雪、不易变形，对比普通圆管拱棚结构强度更高。棚面搭配进口棚膜，配套电动卷帘系统、多层复合防雨保温棉被，夜间覆盖锁温，实现冬季保护性栽培。\n\n棚型采光坡面设计合理，白天充分吸纳光照蓄热，夜间依靠保温被阻隔热量流失，可按需增设卷膜通风、滴灌水肥一体化、环境监测等配套。相比传统日光温室，它建设周期短、地块限制少，布局灵活，可用于草莓、瓜果、耐寒蔬菜越冬栽培以及冬季育苗。根据地域严寒程度，还可灵活选配辅助加温设备，进一步提升抗寒能力，是中小型基地冬季错峰生产的高性价比选择。",
+          "verbatimBody": true
+        },
+        "en": {
+          "title": "Insulated oval-tube winter tunnel",
+          "summary": "Oval-tube framing, film and motorized insulating quilts combine flexible layouts with winter crop protection.",
+          "body": "Oval-tube framing, film and motorized insulating quilts combine flexible layouts with winter crop protection.\n\nDaylight supplies solar energy; quilts reduce heat loss at night. Ventilation, fertigation and monitoring are optional for strawberries, melons, cold-tolerant vegetables and seedlings. Cold regions require assessment of supplementary heating.\n\nDimensions, wind and snow loads, coverings and equipment are designed for the site, crop and production cycle. Winter heating requirements depend on local climate and the insulation design.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Túnel invernal aislado de tubos ovalados",
+          "summary": "Estructura ovalada, película y mantas térmicas motorizadas combinan distribución flexible y protección invernal.",
+          "body": "Estructura ovalada, película y mantas térmicas motorizadas combinan distribución flexible y protección invernal.\n\nAprovecha el sol de día y despliega mantas de noche para reducir pérdidas. Admite ventilación, fertirriego y sensores para fresas, melones, hortalizas resistentes al frío y plantines. En zonas muy frías se evalúa calefacción auxiliar.\n\nLas dimensiones, las cargas de viento y nieve, la cubierta y los equipos se diseñan según el lugar, el cultivo y el ciclo productivo. La calefacción invernal depende del clima local y del aislamiento.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Tunnel hivernal isolé en tubes ovales",
+          "summary": "Ossature ovale, film et couvertures isolantes motorisées associent implantation souple et protection hivernale.",
+          "body": "Ossature ovale, film et couvertures isolantes motorisées associent implantation souple et protection hivernale.\n\nLe soleil est capté le jour et les couvertures limitent les pertes la nuit. Ventilation, fertigation et capteurs conviennent aux fraises, melons, légumes tolérants au froid et plants. En climat rigoureux, un chauffage d’appoint doit être étudié.\n\nDimensions, charges de vent et de neige, couverture et équipements sont définis selon le site, la culture et le cycle de production. Le besoin de chauffage hivernal dépend du climat et de l’isolation.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "نفق شتوي معزول بأنابيب بيضاوية",
+          "summary": "هيكل أنابيب بيضاوية وغشاء وأغطية حرارية كهربائية لتخطيط مرن وحماية المحاصيل شتاءً.",
+          "body": "هيكل أنابيب بيضاوية وغشاء وأغطية حرارية كهربائية لتخطيط مرن وحماية المحاصيل شتاءً.\n\nيستفيد من الشمس نهاراً وتقلل الأغطية فقد الحرارة ليلاً. يمكن إضافة تهوية وتسميد بالري ومراقبة للفراولة والشمام والخضروات المتحملة للبرد والشتلات. يلزم تقييم التدفئة المساعدة بالمناطق شديدة البرودة.\n\nتُحدَّد الأبعاد وأحمال الرياح والثلوج ومواد التغطية والتجهيزات وفق الموقع والمحصول ودورة الإنتاج. وتعتمد الحاجة إلى التدفئة الشتوية على المناخ المحلي وتصميم العزل.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Утеплённая зимняя теплица из овальных труб",
+          "summary": "Овальные трубы, плёнка и утепляющие маты с электроприводом сочетают гибкую планировку и зимнюю защиту растений.",
+          "body": "Овальные трубы, плёнка и утепляющие маты с электроприводом сочетают гибкую планировку и зимнюю защиту растений.\n\nДнём используется солнечная энергия, ночью маты уменьшают теплопотери. Вентиляция, фертигация и мониторинг подходят для клубники, дынь, холодостойких овощей и рассады. Для суровых зим оценивается дополнительное отопление.\n\nРазмеры, ветровые и снеговые нагрузки, покрытие и оборудование подбираются под участок, культуру и производственный цикл. Потребность в зимнем отоплении зависит от местного климата и теплоизоляции.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "products",
+      "category": "structure",
+      "slug": "mushroom-greenhouse",
+      "title": "菌类温室",
+      "sourceDocument": "棚型介绍",
+      "sourceBody": "菌类温室是专为食用菌生长特性定制的专用棚室，区别于果蔬种植温室，重点打造遮光、恒温、恒湿、低二氧化碳的稳定生长环境，适配香菇、平菇、羊肚菌、灵芝等各类食药用菌规模化栽培。主体可选用热镀锌拱棚骨架或连栋钢结构，根据栽培模式、地域气候灵活选型，结构稳固，防腐耐久。\n\n棚体配套多层遮光隔热构造，搭配外遮阳、黑白膜，按需调节弱光环境；配置强制通风系统、微雾加湿装置、湿帘风机降温、加温设备与防虫网，精准管控温度、湿度、新风量，及时排出棚内积聚的二氧化碳，规避高温高湿引发的杂菌污染、烧菌问题。内部可搭建多层立体菇架，大幅提升单位面积栽培量，通道布局合理，方便菌棒摆放、采摘与清理。\n\n可选配物联网环境监测控制系统，24小时自动采集数据，联动各设备调节环境参数，实现发菌、出菇全周期精细化管理。兼顾工厂化连续生产与基地常规栽培，不受季节限制，稳定出菇，是食用菌产业园、规模化菌菇基地的专业设施方案。",
+      "versions": {
+        "zh": {
+          "title": "菌类温室",
+          "summary": "菌类温室是专为食用菌生长特性定制的专用棚室，区别于果蔬种植温室，重点打造遮光、恒温、恒湿、低二氧化碳的稳定生长环境，适配香菇、平菇、羊肚菌、灵芝等各类食药用菌规模化栽培。",
+          "body": "菌类温室是专为食用菌生长特性定制的专用棚室，区别于果蔬种植温室，重点打造遮光、恒温、恒湿、低二氧化碳的稳定生长环境，适配香菇、平菇、羊肚菌、灵芝等各类食药用菌规模化栽培。主体可选用热镀锌拱棚骨架或连栋钢结构，根据栽培模式、地域气候灵活选型，结构稳固，防腐耐久。\n\n棚体配套多层遮光隔热构造，搭配外遮阳、黑白膜，按需调节弱光环境；配置强制通风系统、微雾加湿装置、湿帘风机降温、加温设备与防虫网，精准管控温度、湿度、新风量，及时排出棚内积聚的二氧化碳，规避高温高湿引发的杂菌污染、烧菌问题。内部可搭建多层立体菇架，大幅提升单位面积栽培量，通道布局合理，方便菌棒摆放、采摘与清理。\n\n可选配物联网环境监测控制系统，24小时自动采集数据，联动各设备调节环境参数，实现发菌、出菇全周期精细化管理。兼顾工厂化连续生产与基地常规栽培，不受季节限制，稳定出菇，是食用菌产业园、规模化菌菇基地的专业设施方案。",
+          "verbatimBody": true
+        },
+        "en": {
+          "title": "Mushroom greenhouse",
+          "summary": "Designed around light, humidity, temperature and fresh-air requirements for crops such as ganoderma, oyster, shiitake and morel mushrooms.",
+          "body": "Designed around light, humidity, temperature and fresh-air requirements for crops such as ganoderma, oyster, shiitake and morel mushrooms.\n\nTunnel or multi-span steel frames can integrate blackout film, screens, forced ventilation, mist humidification, cooling or heating. Multi-tier racks and access paths are planned around species, incubation and fruiting stages, with appropriate CO₂ targets.\n\nDimensions, wind and snow loads, coverings and equipment are designed for the site, crop and production cycle. Winter heating requirements depend on local climate and the insulation design.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Invernadero para hongos",
+          "summary": "Diseñado según luz, humedad, temperatura y aire fresco para ganoderma, setas ostra, shiitake y colmenillas.",
+          "body": "Diseñado según luz, humedad, temperatura y aire fresco para ganoderma, setas ostra, shiitake y colmenillas.\n\nEstructuras de túnel o multitúnel admiten película opaca, sombreo, ventilación forzada, nebulización, frío o calor. Estanterías y pasillos se planifican según especie y fases de incubación y fructificación, con objetivos de CO₂ adecuados.\n\nLas dimensiones, las cargas de viento y nieve, la cubierta y los equipos se diseñan según el lugar, el cultivo y el ciclo productivo. La calefacción invernal depende del clima local y del aislamiento.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Serre pour champignons",
+          "summary": "Conçue selon les besoins en lumière, humidité, température et air neuf du ganoderme, pleurote, shiitaké et de la morille.",
+          "body": "Conçue selon les besoins en lumière, humidité, température et air neuf du ganoderme, pleurote, shiitaké et de la morille.\n\nOssature tunnel ou multichapelle avec film occultant, ombrage, ventilation forcée, brumisation, froid ou chauffage. Racks et circulations sont prévus selon l’espèce et les phases d’incubation et fructification, avec des consignes de CO₂ adaptées.\n\nDimensions, charges de vent et de neige, couverture et équipements sont définis selon le site, la culture et le cycle de production. Le besoin de chauffage hivernal dépend du climat et de l’isolation.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "بيت محمي للفطر",
+          "summary": "تصميم يراعي الضوء والرطوبة والحرارة والهواء النقي لزراعة الغانوديرما والمحاري والشيتاكي والموريل.",
+          "body": "تصميم يراعي الضوء والرطوبة والحرارة والهواء النقي لزراعة الغانوديرما والمحاري والشيتاكي والموريل.\n\nيمكن تجهيز أنفاق أو هياكل متعددة البحور بغشاء معتم وتظليل وتهوية قسرية وضباب وترطيب وتبريد أو تدفئة. تُرتَّب الرفوف والممرات وتُضبط البيئة وثاني أكسيد الكربون حسب النوع ومرحلتي الحضانة والإثمار.\n\nتُحدَّد الأبعاد وأحمال الرياح والثلوج ومواد التغطية والتجهيزات وفق الموقع والمحصول ودورة الإنتاج. وتعتمد الحاجة إلى التدفئة الشتوية على المناخ المحلي وتصميم العزل.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Теплица для грибов",
+          "summary": "Проектируется под освещение, влажность, температуру и приток воздуха для ганодермы, вешенки, шиитаке и сморчков.",
+          "body": "Проектируется под освещение, влажность, температуру и приток воздуха для ганодермы, вешенки, шиитаке и сморчков.\n\nАрочные или многопролётные каркасы оснащаются светонепроницаемой плёнкой, экранами, принудительной вентиляцией, туманом, охлаждением или отоплением. Стеллажи, проходы и режим CO₂ определяются видом и стадией инкубации или плодоношения.\n\nРазмеры, ветровые и снеговые нагрузки, покрытие и оборудование подбираются под участок, культуру и производственный цикл. Потребность в зимнем отоплении зависит от местного климата и теплоизоляции.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "products",
+      "category": "system",
+      "slug": "iot-control",
+      "title": "物联网智能环境控制系统",
+      "sourceDocument": "温室配套系统介绍",
+      "sourceBody": "由各类环境传感器、智能控制柜、网关、云平台、手机 / 电脑终端组成，传感器实时采集棚内温度、湿度、光照、二氧化碳等环境数据。系统可联动湿帘风机、内外遮阳、EVA内保温、顶侧开窗、电动卷帘保温被、滴灌水肥一体化、高压雾喷、加温设备等执行机构，按照设定阈值实现自动启停，也支持手动、远程手机电脑操作，具备数据存储、超限报警、历史数据查询功能，降低人工值守强度，实现温室环境精细化管控",
+      "versions": {
+        "zh": {
+          "title": "物联网智能环境控制系统",
+          "summary": "传感器、控制柜、网关与云平台联动，让温、湿、光和二氧化碳数据参与设备控制。",
+          "body": "传感器、控制柜、网关与云平台联动，让温、湿、光和二氧化碳数据参与设备控制。\n\n支持阈值自动启停、手动操作、手机或电脑远程控制、历史查询和超限报警。可对接遮阳、通风、保温、降温、加温与水肥，具体联动点位和远程服务按项目配置。",
+          "verbatimBody": false
+        },
+        "en": {
+          "title": "IoT climate control",
+          "summary": "Sensors, a control cabinet, gateway and cloud platform connect temperature, humidity, light and CO₂ readings to equipment control.",
+          "body": "Sensors, a control cabinet, gateway and cloud platform connect temperature, humidity, light and CO₂ readings to equipment control.\n\nSupports threshold automation, manual operation, mobile or desktop remote control, history and alarms. Screening, vents, insulation, cooling, heating and fertigation can be linked; control points and remote services are project-specific.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Control climático IoT",
+          "summary": "Sensores, cuadro de control, pasarela y plataforma en la nube conectan temperatura, humedad, luz y CO₂ con los equipos.",
+          "body": "Sensores, cuadro de control, pasarela y plataforma en la nube conectan temperatura, humedad, luz y CO₂ con los equipos.\n\nPermite automatización por umbrales, manejo manual, control remoto móvil o PC, historial y alarmas. Integra sombreo, ventilación, aislamiento, frío, calor y fertirriego según el proyecto.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Pilotage climatique IoT",
+          "summary": "Capteurs, armoire, passerelle et plateforme cloud relient température, humidité, lumière et CO₂ aux équipements.",
+          "body": "Capteurs, armoire, passerelle et plateforme cloud relient température, humidité, lumière et CO₂ aux équipements.\n\nAutomatisation par seuils, commande manuelle, accès mobile ou PC, historique et alarmes. Ombrage, aération, isolation, refroidissement, chauffage et fertigation sont raccordés selon le projet.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "تحكم مناخي بإنترنت الأشياء",
+          "summary": "تربط الحساسات ولوحة التحكم والبوابة والمنصة السحابية قراءات الحرارة والرطوبة والضوء وثاني أكسيد الكربون بالتجهيزات.",
+          "body": "تربط الحساسات ولوحة التحكم والبوابة والمنصة السحابية قراءات الحرارة والرطوبة والضوء وثاني أكسيد الكربون بالتجهيزات.\n\nيدعم التشغيل الآلي بالعتبات واليدوي والتحكم بالهاتف أو الحاسوب والسجلات والإنذارات. يمكن ربط التظليل والتهوية والعزل والتبريد والتدفئة والتسميد بالري وفق تجهيز المشروع.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "IoT-управление микроклиматом",
+          "summary": "Датчики, шкаф управления, шлюз и облачная платформа связывают температуру, влажность, свет и CO₂ с работой оборудования.",
+          "body": "Датчики, шкаф управления, шлюз и облачная платформа связывают температуру, влажность, свет и CO₂ с работой оборудования.\n\nПоддерживаются пороговая автоматика, ручной режим, управление с телефона или ПК, история и тревоги. Экраны, форточки, утепление, охлаждение, отопление и фертигация подключаются по проекту.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "products",
+      "category": "system",
+      "slug": "pad-fan-cooling",
+      "title": "风机湿帘降温系统",
+      "sourceDocument": "温室配套系统介绍",
+      "sourceBody": "采用负压降温工作模式，由湿帘箱体、水循环管路、循环水泵、排风机组成。排风机向外抽取温室内空气，使棚内形成负压，室外大气压将外界热空气压入温室，空气强制流经充分浸湿的湿帘，水分蒸发吸收热量，实现整体降温；搭配外遮阳系统使用，降温效果更佳。",
+      "versions": {
+        "zh": {
+          "title": "风机湿帘降温系统",
+          "summary": "排风机形成负压，使进风经过湿帘，利用水分蒸发吸热辅助降温。",
+          "body": "排风机形成负压，使进风经过湿帘，利用水分蒸发吸热辅助降温。\n\n由湿帘、水循环管路、水泵与排风机组成，可配合外遮阳。降温能力受室外温湿度、水质、进排风布置及温室密封条件影响，需按通风量和当地气候选型。",
+          "verbatimBody": false
+        },
+        "en": {
+          "title": "Pad-and-fan cooling",
+          "summary": "Exhaust fans create negative pressure, drawing air through wet pads for evaporative cooling.",
+          "body": "Exhaust fans create negative pressure, drawing air through wet pads for evaporative cooling.\n\nIncludes pads, circulation pipes, pumps and exhaust fans, optionally with external screens. Performance depends on outdoor temperature and humidity, water quality, airflow layout and enclosure sealing; sizing uses local climate and required airflow.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Refrigeración con panel húmedo y ventiladores",
+          "summary": "Los extractores crean presión negativa y hacen pasar el aire por paneles húmedos para enfriarlo por evaporación.",
+          "body": "Los extractores crean presión negativa y hacen pasar el aire por paneles húmedos para enfriarlo por evaporación.\n\nIncluye paneles, tuberías, bomba y extractores, con sombreo exterior opcional. El rendimiento depende de temperatura y humedad exterior, agua, distribución del aire y estanqueidad; se dimensiona según clima y caudal.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Refroidissement par panneaux humides et extracteurs",
+          "summary": "Les extracteurs créent une dépression et aspirent l’air à travers les panneaux humides pour le refroidir par évaporation.",
+          "body": "Les extracteurs créent une dépression et aspirent l’air à travers les panneaux humides pour le refroidir par évaporation.\n\nComprend panneaux, canalisations, pompe et extracteurs, avec ombrage extérieur possible. L’efficacité dépend du climat, de l’eau, du trajet d’air et de l’étanchéité ; le dimensionnement suit le débit requis.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "تبريد بالمراوح والوسائد الرطبة",
+          "summary": "تولد مراوح الشفط ضغطاً سالباً لسحب الهواء عبر الوسائد المبللة وتبريده بتبخر الماء.",
+          "body": "تولد مراوح الشفط ضغطاً سالباً لسحب الهواء عبر الوسائد المبللة وتبريده بتبخر الماء.\n\nيتكون من وسائد وأنابيب تدوير ومضخة ومراوح، ويمكن دعمه بتظليل خارجي. تتأثر الفعالية بحرارة ورطوبة الخارج ونوعية الماء وتوزيع الهواء والإحكام، وتُختار السعة وفق المناخ والتدفق المطلوب.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Охлаждение влажными панелями и вентиляторами",
+          "summary": "Вытяжные вентиляторы создают разрежение, протягивая воздух через влажные панели для испарительного охлаждения.",
+          "body": "Вытяжные вентиляторы создают разрежение, протягивая воздух через влажные панели для испарительного охлаждения.\n\nВключает панели, трубопроводы, насос и вентиляторы, возможно наружное затенение. Эффект зависит от наружной температуры и влажности, воды, воздушных потоков и герметичности; подбор ведётся по климату и воздухообмену.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "products",
+      "category": "system",
+      "slug": "shading-system",
+      "title": "内外遮阳降温系统",
+      "sourceDocument": "温室配套系统介绍",
+      "sourceBody": "分为外遮阳、内遮阳两套独立机构，主要由遮阳幕网、齿轮齿条 / 钢缆传动机构、驱动电机、限位装置组成，可手动或接入物联网实现自动开合。外遮阳安装于温室屋面外侧，在太阳光进入棚室之前直接阻隔太阳辐射热量，从源头减少棚内积热，降温效果突出，不影响屋面通风散热。 内遮阳安装在温室内部桁架上方，夏季起到柔光遮光，避免作物强光灼伤。可根据项目需求单独配置外遮阳，或采用内外双遮阳组合模式。",
+      "versions": {
+        "zh": {
+          "title": "内外遮阳降温系统",
+          "summary": "外遮阳拦截太阳辐射，内遮阳调节入射光，按需组合控制采光与热负荷。",
+          "body": "外遮阳拦截太阳辐射，内遮阳调节入射光，按需组合控制采光与热负荷。\n\n由幕网、齿轮齿条或钢缆传动、电机和限位装置组成。内外机构可独立运行，支持手动或物联网联动；幕网遮阳率和布置需同时考虑作物光需求及屋面通风。",
+          "verbatimBody": false
+        },
+        "en": {
+          "title": "Internal and external screening",
+          "summary": "External screens intercept solar radiation; internal screens moderate light, with configurations tailored to light and heat loads.",
+          "body": "External screens intercept solar radiation; internal screens moderate light, with configurations tailored to light and heat loads.\n\nScreens, rack-and-pinion or cable drives, motors and limit switches form independently operated systems. Manual or IoT control is available; screen density and layout consider crop light needs and roof ventilation.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Sombreo interior y exterior",
+          "summary": "Las pantallas exteriores interceptan radiación y las interiores moderan la luz, según las necesidades luminosas y térmicas.",
+          "body": "Las pantallas exteriores interceptan radiación y las interiores moderan la luz, según las necesidades luminosas y térmicas.\n\nPantallas, transmisión por cremallera o cable, motores y finales de carrera forman sistemas independientes. Admite control manual o IoT; el porcentaje de sombreo y la disposición consideran la luz del cultivo y la ventilación.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Ombrage intérieur et extérieur",
+          "summary": "Les écrans extérieurs interceptent le rayonnement et les intérieurs modèrent la lumière selon les besoins lumineux et thermiques.",
+          "body": "Les écrans extérieurs interceptent le rayonnement et les intérieurs modèrent la lumière selon les besoins lumineux et thermiques.\n\nÉcrans, entraînement par crémaillère ou câble, moteurs et fins de course forment des systèmes indépendants. Commande manuelle ou IoT ; densité et implantation tiennent compte de la lumière et de la ventilation.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "تظليل داخلي وخارجي",
+          "summary": "تعترض الشاشات الخارجية الإشعاع الشمسي وتعدل الداخلية الضوء، بتكوين يناسب الإضاءة والحمل الحراري.",
+          "body": "تعترض الشاشات الخارجية الإشعاع الشمسي وتعدل الداخلية الضوء، بتكوين يناسب الإضاءة والحمل الحراري.\n\nتضم شبكاً ونقل حركة بمسننات أو كابلات ومحركات ومحددات، مع تشغيل مستقل للداخل والخارج. يتاح التحكم اليدوي أو الذكي وتُراعى حاجة المحصول للضوء وتهوية السقف عند الاختيار.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Внутреннее и наружное затенение",
+          "summary": "Наружные экраны перехватывают солнечное излучение, внутренние регулируют свет с учётом освещения и тепловой нагрузки.",
+          "body": "Наружные экраны перехватывают солнечное излучение, внутренние регулируют свет с учётом освещения и тепловой нагрузки.\n\nСистемы включают полотна, реечные или тросовые приводы, моторы и концевики и работают независимо. Возможны ручной режим и IoT; степень затенения и размещение учитывают свет для растений и вентиляцию кровли.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "products",
+      "category": "system",
+      "slug": "thermal-screen",
+      "title": "内保温系统",
+      "sourceDocument": "温室配套系统介绍",
+      "sourceBody": "安装于温室内部桁架下方，主要由EVA 复合折叠保温棉被、齿轮齿条 / 钢缆传动机构、驱动电机、托幕导向配件、电控箱组成。保温被采用EVA多层复合材质，可折叠收拢，防水防潮、耐温抗老化；夜间完全展开闭合，在温室上部形成一道隔热层，阻挡棚内热量向上辐射散失，大幅降低冬季加温设备能耗；白天折叠收拢，不影响温室采光。系统可手动控制，也可接入物联网，按时间、温度自动展开与收拢。",
+      "versions": {
+        "zh": {
+          "title": "内保温系统",
+          "summary": "EVA复合折叠保温被夜间展开、白天收拢，减少温室上部热量散失。",
+          "body": "EVA复合折叠保温被夜间展开、白天收拢，减少温室上部热量散失。\n\n配置齿条或钢缆驱动、电机、导向托幕部件和电控箱，可手动、定时或根据温度控制。设计需兼顾闭合间隙、设备避让、通风和白天采光。",
+          "verbatimBody": false
+        },
+        "en": {
+          "title": "Internal thermal insulation",
+          "summary": "Folding EVA composite quilts close at night and retract by day to reduce heat loss through the upper greenhouse.",
+          "body": "Folding EVA composite quilts close at night and retract by day to reduce heat loss through the upper greenhouse.\n\nUses rack or cable drives, motors, guides and a control cabinet, with manual, timed or temperature-based operation. Design considers closure gaps, equipment clearances, ventilation and daylight.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Aislamiento térmico interior",
+          "summary": "Mantas compuestas de EVA se despliegan de noche y se recogen de día para reducir pérdidas térmicas superiores.",
+          "body": "Mantas compuestas de EVA se despliegan de noche y se recogen de día para reducir pérdidas térmicas superiores.\n\nIncorpora transmisión por cremallera o cable, motores, guías y cuadro, con operación manual, horaria o por temperatura. Se estudian juntas, interferencias, ventilación y luz diurna.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Isolation thermique intérieure",
+          "summary": "Des couvertures composites EVA se déploient la nuit et se replient le jour pour limiter les pertes par le haut de la serre.",
+          "body": "Des couvertures composites EVA se déploient la nuit et se replient le jour pour limiter les pertes par le haut de la serre.\n\nEntraînement par crémaillère ou câble, moteurs, guidages et armoire assurent une commande manuelle, horaire ou thermique. Joints de fermeture, dégagements, aération et lumière sont étudiés.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "عزل حراري داخلي",
+          "summary": "تُفرد أغطية EVA المركبة ليلاً وتُطوى نهاراً للحد من فقد الحرارة من الجزء العلوي.",
+          "body": "تُفرد أغطية EVA المركبة ليلاً وتُطوى نهاراً للحد من فقد الحرارة من الجزء العلوي.\n\nتشمل محركات وتوجيهات ولوحة تحكم ونقل حركة بمسننات أو كابلات، للتشغيل اليدوي أو المؤقت أو الحراري. يراعي التصميم فجوات الإغلاق والتجهيزات والتهوية وضوء النهار.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Внутренняя теплоизоляция",
+          "summary": "Складные композитные маты EVA закрываются ночью и убираются днём для снижения потерь тепла через верх теплицы.",
+          "body": "Складные композитные маты EVA закрываются ночью и убираются днём для снижения потерь тепла через верх теплицы.\n\nПрименяются реечные или тросовые приводы, моторы, направляющие и шкаф управления: вручную, по времени или температуре. Учитываются зазоры, оборудование, вентиляция и дневной свет.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "products",
+      "category": "system",
+      "slug": "water-source-heating",
+      "title": "水源空调升温系统",
+      "sourceDocument": "温室配套系统介绍",
+      "sourceBody": "由水源热泵主机、循环管路、末端风机盘管 / 散热器、电控控制单元组成，系统利用地下水常年稳定的温度，提取水体当中的热量转换为温室所需热源，向棚内输送热量，满足冬季育苗及作物越冬加温需求。系统可手动控制，也可接入物联网控制柜，根据棚内温度数据自动启停。具备耗能低、节能环保、运行稳定的特点，多用于双层连栋温室、玻璃温室冬季加温使用。",
+      "versions": {
+        "zh": {
+          "title": "水源空调升温系统",
+          "summary": "利用适用水源的热量，经热泵、循环管路与末端设备为温室提供冬季加温。",
+          "body": "利用适用水源的热量，经热泵、循环管路与末端设备为温室提供冬季加温。\n\n系统包含热泵主机、循环管路、风机盘管或散热器及控制单元，可接入温度联动。需评估水源条件、水量、水质、当地取排水要求及热负荷，不能按所有场地通用配置。",
+          "verbatimBody": false
+        },
+        "en": {
+          "title": "Water-source heat-pump heating",
+          "summary": "A heat pump transfers heat from a suitable water source through circulation pipes and terminal units for winter greenhouse heating.",
+          "body": "A heat pump transfers heat from a suitable water source through circulation pipes and terminal units for winter greenhouse heating.\n\nIncludes the heat pump, circulation, fan coils or radiators and controls, with temperature automation. Water availability, quality, local abstraction and discharge requirements and heat load must be assessed for each site.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Calefacción con bomba de calor de fuente de agua",
+          "summary": "Una bomba de calor transfiere energía de una fuente de agua adecuada mediante tuberías y terminales para calefacción invernal.",
+          "body": "Una bomba de calor transfiere energía de una fuente de agua adecuada mediante tuberías y terminales para calefacción invernal.\n\nIncluye bomba, circuito, fan coils o radiadores y control automático por temperatura. Se evalúan disponibilidad, caudal y calidad del agua, requisitos locales de captación y vertido y carga térmica.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Chauffage par pompe à chaleur sur eau",
+          "summary": "Une pompe à chaleur valorise une source d’eau adaptée via un circuit et des émetteurs pour le chauffage hivernal.",
+          "body": "Une pompe à chaleur valorise une source d’eau adaptée via un circuit et des émetteurs pour le chauffage hivernal.\n\nComprend pompe, circuit, ventilo-convecteurs ou radiateurs et régulation thermique. Disponibilité, débit et qualité de l’eau, règles locales de prélèvement et rejet et besoins thermiques doivent être vérifiés.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "تدفئة بمضخة حرارية مائية",
+          "summary": "تنقل المضخة حرارة من مصدر مياه مناسب عبر شبكة تدوير ووحدات طرفية لتدفئة البيت شتاءً.",
+          "body": "تنقل المضخة حرارة من مصدر مياه مناسب عبر شبكة تدوير ووحدات طرفية لتدفئة البيت شتاءً.\n\nيشمل المضخة والأنابيب ووحدات الملف والمروحة أو المشعات والتحكم الحراري. يلزم تقييم توفر الماء وكميته وجودته ومتطلبات السحب والتصريف المحلية والحمل الحراري لكل موقع.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Отопление водяным тепловым насосом",
+          "summary": "Тепловой насос передаёт тепло подходящего водоисточника через циркуляционный контур и приборы для зимнего отопления.",
+          "body": "Тепловой насос передаёт тепло подходящего водоисточника через циркуляционный контур и приборы для зимнего отопления.\n\nВключает насос, контур, фанкойлы или радиаторы и температурную автоматику. Для участка оцениваются наличие, объём и качество воды, местные требования к водозабору и сбросу, тепловая нагрузка.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "products",
+      "category": "system",
+      "slug": "high-pressure-fogging",
+      "title": "高压雾喷系统",
+      "sourceDocument": "温室配套系统介绍",
+      "sourceBody": "由高压主机、多级精密过滤器、高压管路、防滴雾化喷头、控制单元组成。水经过加压后形成微米级超细雾滴，雾滴在空气中快速汽化蒸发，同时实现棚内增湿与辅助降温。喷头具备防滴漏功能，停机后不会滴水损伤作物。系统支持手动定时控制，也可对接物联网控制柜，根据棚内温湿度数据自动启停。运行过程中需要配合通风设备，避免棚室湿度过高，诱发病害。",
+      "versions": {
+        "zh": {
+          "title": "高压雾喷系统",
+          "summary": "高压细雾蒸发增湿并辅助降温，适用于需要精细湿度管理的种植环境。",
+          "body": "高压细雾蒸发增湿并辅助降温，适用于需要精细湿度管理的种植环境。\n\n由高压主机、精密过滤器、高压管路、防滴喷头和控制单元组成，支持定时或温湿度联动。应配合通风并维护过滤与喷头，避免湿度过高和滴水影响作物。",
+          "verbatimBody": false
+        },
+        "en": {
+          "title": "High-pressure fogging",
+          "summary": "Fine high-pressure droplets evaporate to humidify and assist cooling where close humidity management is needed.",
+          "body": "Fine high-pressure droplets evaporate to humidify and assist cooling where close humidity management is needed.\n\nIncludes a high-pressure unit, fine filters, piping, anti-drip nozzles and controls for timed or sensor-based operation. Coordinate with ventilation and maintain filters and nozzles to avoid excess humidity and dripping on crops.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Nebulización de alta presión",
+          "summary": "Las gotas finas a alta presión se evaporan para humidificar y ayudar al enfriamiento cuando se precisa controlar la humedad.",
+          "body": "Las gotas finas a alta presión se evaporan para humidificar y ayudar al enfriamiento cuando se precisa controlar la humedad.\n\nIncluye unidad de alta presión, filtros finos, tubería, boquillas antigoteo y control por tiempo o sensores. Se coordina con ventilación y mantenimiento para evitar exceso de humedad y goteo sobre cultivos.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Brumisation haute pression",
+          "summary": "De fines gouttelettes sous haute pression s’évaporent pour humidifier et contribuer au refroidissement.",
+          "body": "De fines gouttelettes sous haute pression s’évaporent pour humidifier et contribuer au refroidissement.\n\nComprend groupe haute pression, filtration fine, conduites, buses antigoutte et régulation horaire ou par capteurs. Ventilation et entretien des filtres et buses limitent l’humidité excessive et les gouttes sur les plantes.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "ضباب عالي الضغط",
+          "summary": "تتبخر قطرات دقيقة عالية الضغط للترطيب والمساعدة على التبريد في بيئات تتطلب ضبط الرطوبة.",
+          "body": "تتبخر قطرات دقيقة عالية الضغط للترطيب والمساعدة على التبريد في بيئات تتطلب ضبط الرطوبة.\n\nيتكون من وحدة ضغط وفلاتر دقيقة وأنابيب وفوهات مانعة للتنقيط وتحكم زمني أو بالحساسات. يجب تنسيقه مع التهوية وصيانة المرشحات والفوهات لتجنب الرطوبة الزائدة وتقطير الماء على المحاصيل.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Туманообразование высокого давления",
+          "summary": "Мелкие капли высокого давления испаряются, увлажняя и помогая охлаждать воздух при точном регулировании влажности.",
+          "body": "Мелкие капли высокого давления испаряются, увлажняя и помогая охлаждать воздух при точном регулировании влажности.\n\nВключает агрегат высокого давления, тонкие фильтры, трубы, противокапельные форсунки и управление по времени или датчикам. Нужны вентиляция и обслуживание фильтров и форсунок во избежание избыточной влажности и капель.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "products",
+      "category": "system",
+      "slug": "fertigation",
+      "title": "水肥一体化灌溉系统",
+      "sourceDocument": "温室配套系统介绍",
+      "sourceBody": "主要由水源过滤设备、施肥设备、输配水管路、末端滴灌部件、控制单元五部分组成。过滤器净化水源杂质，避免滴头堵塞；施肥设备分为文丘里施肥器、智能施肥机两种，可根据基地规模选配；水肥通过PE管路输送，由滴灌管、压力补偿滴头直接供给作物根部。系统可手动操作，也可搭配物联网控制柜，完成分区、定时自动灌溉施肥。相比传统大水漫灌，能够有效节水节肥，同时降低棚内空气湿度，减少霜霉、灰霉等高湿类病害发生。",
+      "versions": {
+        "zh": {
+          "title": "水肥一体化灌溉系统",
+          "summary": "过滤、施肥、输配水和滴灌末端配合，将水肥直接送至作物根区。",
+          "body": "过滤、施肥、输配水和滴灌末端配合，将水肥直接送至作物根区。\n\n可选文丘里施肥器或智能施肥机，通过PE管路、滴灌管和压力补偿滴头供给。支持手动、分区及定时控制，需按水质、水压、作物需水与营养方案设计并定期冲洗维护。",
+          "verbatimBody": false
+        },
+        "en": {
+          "title": "Integrated drip fertigation",
+          "summary": "Filtration, dosing, distribution and drip emitters deliver water and nutrients directly to the crop root zone.",
+          "body": "Filtration, dosing, distribution and drip emitters deliver water and nutrients directly to the crop root zone.\n\nVenturi injectors or smart dosing units feed PE pipes, drip lines and pressure-compensating emitters. Manual, zoned and timed operation is available; design and flushing depend on water quality, pressure and crop nutrition needs.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Fertirriego por goteo integrado",
+          "summary": "Filtración, dosificación, distribución y goteros aportan agua y nutrientes directamente a las raíces.",
+          "body": "Filtración, dosificación, distribución y goteros aportan agua y nutrientes directamente a las raíces.\n\nInyectores Venturi o dosificadores inteligentes alimentan tuberías PE y goteros autocompensantes. Admite operación manual, por sectores o programada; diseño y lavado consideran agua, presión y nutrición del cultivo.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Fertigation goutte-à-goutte intégrée",
+          "summary": "Filtration, dosage, distribution et goutteurs apportent l’eau et les nutriments à la zone racinaire.",
+          "body": "Filtration, dosage, distribution et goutteurs apportent l’eau et les nutriments à la zone racinaire.\n\nInjecteurs Venturi ou doseurs intelligents alimentent les conduites PE et goutteurs autorégulants. Commande manuelle, par zones ou horaire ; dimensionnement et rinçage dépendent de l’eau, de la pression et de la nutrition.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "ري وتسميد متكامل بالتنقيط",
+          "summary": "ترشيح وحقن وتوزيع ونقاطات لتوصيل الماء والمغذيات مباشرة إلى منطقة الجذور.",
+          "body": "ترشيح وحقن وتوزيع ونقاطات لتوصيل الماء والمغذيات مباشرة إلى منطقة الجذور.\n\nيمكن اختيار حاقن فنتوري أو وحدة تسميد ذكية مع أنابيب PE ونقاطات معوضة للضغط. يتاح التشغيل اليدوي أو المقسم أو المؤقت، مع تصميم وغسيل وصيانة وفق الماء والضغط واحتياجات المحصول.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Комплексная капельная фертигация",
+          "summary": "Фильтрация, дозирование, распределение и капельницы подают воду и питание непосредственно к корням.",
+          "body": "Фильтрация, дозирование, распределение и капельницы подают воду и питание непосредственно к корням.\n\nИнжекторы Вентури или умные дозаторы питают PE-трубы, линии и компенсированные капельницы. Возможны ручной, зональный и временной режимы; проектирование и промывка учитывают воду, давление и питание растений.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "products",
+      "category": "system",
+      "slug": "natural-ventilation",
+      "title": "顶侧窗自然通风系统",
+      "sourceDocument": "温室配套系统介绍",
+      "sourceBody": "包含齿轮齿条顶开窗、侧开窗，电机驱动窗扇开启。依靠热压与风压完成棚内外空气交换，排出棚内高温、高湿空气；锯齿型连栋依靠立面侧窗快速排出湿热空气；日光温室配置侧窗实现换气调湿，节约用电。",
+      "versions": {
+        "zh": {
+          "title": "顶侧窗自然通风系统",
+          "summary": "电机驱动顶窗与侧窗，依靠风压和热压交换空气、排出棚内湿热。",
+          "body": "电机驱动顶窗与侧窗，依靠风压和热压交换空气、排出棚内湿热。\n\n齿轮齿条机构开启窗扇，可结合不同棚型设计：锯齿温室利用高位立面风口，日光温室按方案布置通风口。开窗面积、防虫网阻力及风雨保护需综合考虑。",
+          "verbatimBody": false
+        },
+        "en": {
+          "title": "Roof and side natural ventilation",
+          "summary": "Motorized roof and side vents use wind and thermal buoyancy to exchange air and release heat and humidity.",
+          "body": "Motorized roof and side vents use wind and thermal buoyancy to exchange air and release heat and humidity.\n\nRack-and-pinion drives open the vents. Sawtooth structures use high vertical openings; solar greenhouse vents follow the design. Opening area, insect-net resistance and wind and rain protection must be considered together.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Ventilación natural cenital y lateral",
+          "summary": "Ventanas cenitales y laterales motorizadas utilizan viento y convección para renovar aire y evacuar calor y humedad.",
+          "body": "Ventanas cenitales y laterales motorizadas utilizan viento y convección para renovar aire y evacuar calor y humedad.\n\nLas cremalleras abren las ventanas. Los dientes de sierra usan aberturas verticales altas; los invernaderos solares disponen ventilación según diseño. Se consideran área, resistencia de mallas y protección contra viento y lluvia.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Ventilation naturelle en toiture et latérale",
+          "summary": "Des ouvrants motorisés en toiture et sur les côtés utilisent le vent et le tirage thermique pour évacuer chaleur et humidité.",
+          "body": "Des ouvrants motorisés en toiture et sur les côtés utilisent le vent et le tirage thermique pour évacuer chaleur et humidité.\n\nLes crémaillères actionnent les fenêtres. Les toitures en dents de scie utilisent des ouvertures verticales hautes ; les serres solaires suivent leur propre plan. Surface, résistance des filets et protection au vent et à la pluie sont étudiées ensemble.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "تهوية طبيعية علوية وجانبية",
+          "summary": "تستخدم النوافذ العلوية والجانبية الكهربائية ضغط الرياح والطفو الحراري لتجديد الهواء وطرد الحرارة والرطوبة.",
+          "body": "تستخدم النوافذ العلوية والجانبية الكهربائية ضغط الرياح والطفو الحراري لتجديد الهواء وطرد الحرارة والرطوبة.\n\nتفتح آلية المسننات النوافذ؛ تستخدم الأسقف المسننة فتحات رأسية مرتفعة، وتوزع فتحات البيوت الشمسية حسب المخطط. تُراعى مساحة الفتحات ومقاومة شبك الحشرات والحماية من الرياح والمطر معاً.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Естественная вентиляция через кровлю и боковые окна",
+          "summary": "Моторизованные верхние и боковые окна используют ветер и тепловую тягу для воздухообмена и удаления тепла и влаги.",
+          "body": "Моторизованные верхние и боковые окна используют ветер и тепловую тягу для воздухообмена и удаления тепла и влаги.\n\nРеечные приводы открывают окна. Пилообразная кровля использует высокие вертикальные проёмы, солнечные теплицы — вентиляцию по проекту. Совместно учитываются площадь проёмов, сопротивление сеток и защита от ветра и дождя.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "projects",
+      "category": null,
+      "slug": "xinjiang-gobi-agriculture",
+      "title": "新疆万亩戈壁（沙漠）现代设施农业项目（阿克陶县、伽师县、疏附县）",
+      "sourceDocument": "案例",
+      "sourceBody": "建设978座全钢架回填土日光温室，后墙采用椭圆管组装成梯形骨架，配合无纺布和钢丝网，就地取土回填，仅占地2.2米，棚体全部采用热镀锌C型钢双模骨架，无焊点，不生锈，抗风沙能力强，配套保温卷帘、通风、滴灌水肥一体化系统，实现戈壁地区果蔬越冬生产。",
+      "versions": {
+        "zh": {
+          "title": "新疆万亩戈壁（沙漠）现代设施农业项目（阿克陶县、伽师县、疏附县）",
+          "summary": "978座全钢架回填土日光温室，配套保温卷帘、通风及滴灌水肥系统，面向戈壁地区果蔬生产。",
+          "body": "978座全钢架回填土日光温室，配套保温卷帘、通风及滴灌水肥系统，面向戈壁地区果蔬生产。\n\n后墙采用椭圆管梯形骨架、无纺布、钢丝网与就地回填土，资料标明后墙占地2.2米；棚体采用热镀锌C型钢上下弦骨架。项目结合当地风沙与冬季生产条件配置围护及环境系统。",
+          "verbatimBody": false
+        },
+        "en": {
+          "title": "Xinjiang Gobi and desert protected-agriculture project",
+          "summary": "978 steel-frame earth-backfill solar greenhouses with insulating quilts, ventilation and drip fertigation for fruit and vegetable growing in the Gobi region.",
+          "body": "978 steel-frame earth-backfill solar greenhouses with insulating quilts, ventilation and drip fertigation for fruit and vegetable growing in the Gobi region.\n\nThe rear walls combine trapezoidal oval-tube framing, nonwoven fabric, wire mesh and local earth fill, with a stated footprint of 2.2 m. Galvanized C-steel trusses support the greenhouse; enclosure and environmental systems address local wind, sand and winter production conditions.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Proyecto de agricultura protegida en el Gobi de Xinjiang",
+          "summary": "978 invernaderos solares de acero con relleno de tierra, mantas térmicas, ventilación y fertirriego para frutas y hortalizas en el Gobi.",
+          "body": "978 invernaderos solares de acero con relleno de tierra, mantas térmicas, ventilación y fertirriego para frutas y hortalizas en el Gobi.\n\nLos muros traseros combinan tubos ovalados trapezoidales, tejido no tejido, malla y tierra local, con una base indicada de 2,2 m. Cerchas de acero C galvanizado soportan la estructura; cerramiento y sistemas responden al viento, arena e invierno locales.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Projet d’agriculture sous abri dans le Gobi du Xinjiang",
+          "summary": "978 serres solaires à ossature acier et remblai de terre, avec couvertures, ventilation et fertigation pour fruits et légumes dans le Gobi.",
+          "body": "978 serres solaires à ossature acier et remblai de terre, avec couvertures, ventilation et fertigation pour fruits et légumes dans le Gobi.\n\nLes murs arrière associent ossature trapézoïdale en tubes ovales, non-tissé, grillage et terre locale, avec une emprise indiquée de 2,2 m. Les fermes en acier C galvanisé et les systèmes sont adaptés au vent, au sable et à l’hiver.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "مشروع الزراعة المحمية في صحراء غوبي بشينجيانغ",
+          "summary": "978 بيتاً شمسياً بهياكل فولاذية وردم ترابي مع أغطية عازلة وتهوية وتسميد بالتنقيط لإنتاج الفواكه والخضروات في غوبي.",
+          "body": "978 بيتاً شمسياً بهياكل فولاذية وردم ترابي مع أغطية عازلة وتهوية وتسميد بالتنقيط لإنتاج الفواكه والخضروات في غوبي.\n\nتجمع الجدران الخلفية أنابيب بيضاوية بهيكل شبه منحرف ونسيجاً غير منسوج وشبكاً وردماً محلياً بقاعدة مذكورة 2.2 متر. يدعم الهيكل فولاذ C مجلفن، وتراعي التغطية والأنظمة ظروف الرياح والرمال والإنتاج الشتوي.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Проект защищённого грунта в пустыне Гоби, Синьцзян",
+          "summary": "978 солнечных теплиц со стальным каркасом и грунтовой засыпкой, утепляющими матами, вентиляцией и капельной фертигацией для овощей и фруктов в Гоби.",
+          "body": "978 солнечных теплиц со стальным каркасом и грунтовой засыпкой, утепляющими матами, вентиляцией и капельной фертигацией для овощей и фруктов в Гоби.\n\nЗадняя стена включает трапециевидный каркас из овальных труб, нетканое полотно, сетку и местный грунт; указанная ширина основания — 2,2 м. Фермы из оцинкованного C-профиля и оборудование учитывают ветер, песок и зимнее производство.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "projects",
+      "category": null,
+      "slug": "tibet-agricultural-university",
+      "title": "西藏农牧大学蔬菜推广项目",
+      "sourceDocument": "案例",
+      "sourceBody": "建设日光温室和高标准连栋温室，棚体采用热镀锌钢架，承载力强且稳定。配套保温、通风、水肥相关系统，解决高原低温、昼夜温差大的生产痛点，用于蔬菜种植教学与技术示范推广。",
+      "versions": {
+        "zh": {
+          "title": "西藏农牧大学蔬菜推广项目",
+          "summary": "日光温室与高标准连栋温室结合，用于高原蔬菜种植教学和技术示范推广。",
+          "body": "日光温室与高标准连栋温室结合，用于高原蔬菜种植教学和技术示范推广。\n\n采用热镀锌钢架，配套保温、通风与水肥系统，围绕高原低温和昼夜温差大的条件组织设施配置。",
+          "verbatimBody": false
+        },
+        "en": {
+          "title": "Vegetable demonstration project for Tibet Agriculture & Animal Husbandry University",
+          "summary": "Solar and multi-span greenhouses support high-altitude vegetable teaching and cultivation demonstrations.",
+          "body": "Solar and multi-span greenhouses support high-altitude vegetable teaching and cultivation demonstrations.\n\nGalvanized steel frames, insulation, ventilation and fertigation are configured for low temperatures and large day-night temperature differences at altitude.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Proyecto demostrativo hortícola para la Universidad de Agricultura y Ganadería del Tíbet",
+          "summary": "Invernaderos solares y multitúnel para enseñanza y demostración del cultivo de hortalizas en altura.",
+          "body": "Invernaderos solares y multitúnel para enseñanza y demostración del cultivo de hortalizas en altura.\n\nEstructuras galvanizadas, aislamiento, ventilación y fertirriego se adaptan al frío y a las grandes oscilaciones térmicas diarias de la altitud.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Projet de démonstration maraîchère pour l’Université d’agriculture et d’élevage du Tibet",
+          "summary": "Serres solaires et multichapelles pour l’enseignement et la démonstration maraîchère en altitude.",
+          "body": "Serres solaires et multichapelles pour l’enseignement et la démonstration maraîchère en altitude.\n\nOssatures galvanisées, isolation, ventilation et fertigation répondent au froid et aux fortes amplitudes thermiques de l’altitude.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "مشروع إرشاد زراعي للخضروات بجامعة التبت للزراعة وتربية الحيوان",
+          "summary": "بيوت شمسية ومتعددة البحور لتعليم زراعة الخضروات والعروض الإرشادية في المرتفعات.",
+          "body": "بيوت شمسية ومتعددة البحور لتعليم زراعة الخضروات والعروض الإرشادية في المرتفعات.\n\nهياكل مجلفنة وعزل وتهوية وتسميد بالري تراعي البرودة والفروق الكبيرة بين حرارة الليل والنهار في المرتفعات.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Демонстрационный овощеводческий проект Тибетского университета сельского хозяйства и животноводства",
+          "summary": "Солнечные и многопролётные теплицы для обучения овощеводству и демонстраций в высокогорье.",
+          "body": "Солнечные и многопролётные теплицы для обучения овощеводству и демонстраций в высокогорье.\n\nОцинкованные каркасы, утепление, вентиляция и фертигация подобраны для низких температур и большого суточного перепада в горах.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "projects",
+      "category": null,
+      "slug": "turkmenistan-materials-export",
+      "title": "土库曼斯坦特色温室材料输出项目",
+      "sourceDocument": "案例",
+      "sourceBody": "面向中亚市场开展的温室材料出口项目，根据当地气候条件和客户种植需求，输出温室骨架、覆盖材料及配套保温、通风部件，完成从生产、包装、发运到安装技术指导的全流程交付，适配土库曼斯坦高温干燥、昼夜温差大的环境特点。",
+      "versions": {
+        "zh": {
+          "title": "土库曼斯坦特色温室材料输出项目",
+          "summary": "面向中亚市场供应温室骨架、覆盖材料和保温通风部件，提供生产、包装、发运及安装技术指导。",
+          "body": "面向中亚市场供应温室骨架、覆盖材料和保温通风部件，提供生产、包装、发运及安装技术指导。\n\n项目服务范围为材料出口与技术指导。选材结合当地高温干燥、昼夜温差及客户种植需求，按供货方案协调部件与运输安排。",
+          "verbatimBody": false
+        },
+        "en": {
+          "title": "Greenhouse materials export to Turkmenistan",
+          "summary": "Supply of frames, coverings, insulation and ventilation components for Central Asia, including production, packing, dispatch and installation guidance.",
+          "body": "Supply of frames, coverings, insulation and ventilation components for Central Asia, including production, packing, dispatch and installation guidance.\n\nThe scope is materials export and technical guidance. Selection addresses hot, dry conditions, daily temperature changes and crop requirements, with components and logistics coordinated to the supply plan.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Exportación de materiales de invernadero a Turkmenistán",
+          "summary": "Suministro de estructuras, cubiertas y componentes de aislamiento y ventilación para Asia Central, con producción, embalaje, envío y asesoría de instalación.",
+          "body": "Suministro de estructuras, cubiertas y componentes de aislamiento y ventilación para Asia Central, con producción, embalaje, envío y asesoría de instalación.\n\nEl alcance es la exportación de materiales y asesoría técnica. La selección considera calor, sequedad, oscilaciones diarias y cultivos, coordinando componentes y logística según el suministro.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Exportation de matériaux de serre au Turkménistan",
+          "summary": "Fourniture d’ossatures, couvertures et composants d’isolation et de ventilation pour l’Asie centrale, avec production, emballage, expédition et assistance au montage.",
+          "body": "Fourniture d’ossatures, couvertures et composants d’isolation et de ventilation pour l’Asie centrale, avec production, emballage, expédition et assistance au montage.\n\nLe périmètre porte sur l’exportation de matériaux et l’assistance technique. Le choix tient compte de la chaleur, de l’aridité, des écarts thermiques et des cultures, avec une logistique adaptée à la fourniture.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "تصدير مواد بيوت محمية إلى تركمانستان",
+          "summary": "توريد هياكل وأغطية ومكونات عزل وتهوية لآسيا الوسطى، مع الإنتاج والتعبئة والشحن والإرشاد الفني للتركيب.",
+          "body": "توريد هياكل وأغطية ومكونات عزل وتهوية لآسيا الوسطى، مع الإنتاج والتعبئة والشحن والإرشاد الفني للتركيب.\n\nنطاق العمل تصدير مواد وإرشاد فني. يراعي الاختيار الحرارة والجفاف وتباين الحرارة اليومي ومتطلبات المحاصيل، وتُنسَّق المكونات والنقل وفق خطة التوريد.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Экспорт материалов для теплиц в Туркменистан",
+          "summary": "Поставка каркасов, покрытий, утепления и элементов вентиляции в Центральную Азию, включая производство, упаковку, отправку и техническое сопровождение монтажа.",
+          "body": "Поставка каркасов, покрытий, утепления и элементов вентиляции в Центральную Азию, включая производство, упаковку, отправку и техническое сопровождение монтажа.\n\nОбъём работ — экспорт материалов и технические консультации. Подбор учитывает жару, сухость, суточные перепады и культуры; комплектование и логистика согласуются с планом поставки.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "projects",
+      "category": null,
+      "slug": "canada-solar-greenhouse",
+      "title": "加拿大特色日光温室项目",
+      "sourceDocument": "案例",
+      "sourceBody": "建设C型钢双模骨架日光温室，针对当地冬季漫长低温、积雪量大的特点，主体采用热镀锌C型钢双模骨架，经过风雪荷载验算，强化抗雪承载能力。项目重点强化结构抗雪承载与冬季保温能力，适配加拿大冬季漫长低温、雪压大的生产环境。",
+      "versions": {
+        "zh": {
+          "title": "加拿大特色日光温室项目",
+          "summary": "采用热镀锌C型钢桁架日光温室，重点围绕积雪荷载和长冬季保温进行设计。",
+          "body": "采用热镀锌C型钢桁架日光温室，重点围绕积雪荷载和长冬季保温进行设计。\n\n根据当地低温与积雪条件进行风雪荷载验算，统筹主体承载与保温围护配置。",
+          "verbatimBody": false
+        },
+        "en": {
+          "title": "Solar greenhouse project in Canada",
+          "summary": "A solar greenhouse with galvanized C-steel trusses, emphasizing snow-load design and insulation for long winters.",
+          "body": "A solar greenhouse with galvanized C-steel trusses, emphasizing snow-load design and insulation for long winters.\n\nWind and snow calculations address local cold and snowfall conditions, coordinating structural capacity with the insulating enclosure.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Proyecto de invernadero solar en Canadá",
+          "summary": "Invernadero solar con cerchas de acero C galvanizado, diseñado para cargas de nieve y aislamiento durante inviernos largos.",
+          "body": "Invernadero solar con cerchas de acero C galvanizado, diseñado para cargas de nieve y aislamiento durante inviernos largos.\n\nLos cálculos de viento y nieve consideran frío y nevadas locales, coordinando capacidad estructural y cerramiento aislante.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Projet de serre solaire au Canada",
+          "summary": "Serre solaire à fermes en acier C galvanisé, axée sur les charges de neige et l’isolation pour les longs hivers.",
+          "body": "Serre solaire à fermes en acier C galvanisé, axée sur les charges de neige et l’isolation pour les longs hivers.\n\nLes calculs de vent et de neige tiennent compte du froid et de l’enneigement local, en coordonnant structure et enveloppe isolante.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "مشروع بيت شمسي في كندا",
+          "summary": "بيت شمسي بجمالونات C مجلفنة يركز على أحمال الثلوج والعزل في الشتاء الطويل.",
+          "body": "بيت شمسي بجمالونات C مجلفنة يركز على أحمال الثلوج والعزل في الشتاء الطويل.\n\nتراعي حسابات الرياح والثلوج البرد وتساقط الثلوج المحلي، مع تنسيق قدرة الهيكل والتغطية العازلة.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Проект солнечной теплицы в Канаде",
+          "summary": "Солнечная теплица с оцинкованными фермами из C-профиля с акцентом на снеговую нагрузку и утепление для долгой зимы.",
+          "body": "Солнечная теплица с оцинкованными фермами из C-профиля с акцентом на снеговую нагрузку и утепление для долгой зимы.\n\nРасчёты ветровых и снеговых нагрузок учитывают местный холод и снегопады, согласуя несущую способность и теплоизолирующее ограждение.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "projects",
+      "category": null,
+      "slug": "guanxian-ganoderma",
+      "title": "山东冠县灵芝温室大棚项目",
+      "sourceDocument": "案例",
+      "sourceBody": "结合灵芝食药用菌的栽培环境需求进行设施配套，配置遮光、通风、增湿相关配套系统，稳定发菌、出菇阶段温湿度条件，抑制杂菌滋生，保障灵芝规模化种植生产。",
+      "versions": {
+        "zh": {
+          "title": "山东冠县灵芝温室大棚项目",
+          "summary": "针对灵芝栽培需求配置遮光、通风和增湿设施，服务发菌与出菇阶段的环境管理。",
+          "body": "针对灵芝栽培需求配置遮光、通风和增湿设施，服务发菌与出菇阶段的环境管理。\n\n围绕食药用菌的温湿度与新风要求进行设施配套，按生产阶段协调遮光、换气与增湿。",
+          "verbatimBody": false
+        },
+        "en": {
+          "title": "Ganoderma greenhouse project in Guanxian",
+          "summary": "Shading, ventilation and humidification support environmental management during ganoderma incubation and fruiting.",
+          "body": "Shading, ventilation and humidification support environmental management during ganoderma incubation and fruiting.\n\nFacility systems address the mushroom’s temperature, humidity and fresh-air requirements, coordinating shading, air exchange and humidification by growth stage.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Invernadero de ganoderma en Guanxian",
+          "summary": "Sombreo, ventilación y humidificación para gestionar el ambiente durante incubación y fructificación de ganoderma.",
+          "body": "Sombreo, ventilación y humidificación para gestionar el ambiente durante incubación y fructificación de ganoderma.\n\nLas instalaciones atienden temperatura, humedad y aire fresco, coordinando sombreo, renovación de aire y humidificación según la fase.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Serre de ganoderme à Guanxian",
+          "summary": "Ombrage, ventilation et humidification pour gérer l’incubation et la fructification du ganoderme.",
+          "body": "Ombrage, ventilation et humidification pour gérer l’incubation et la fructification du ganoderme.\n\nLes équipements répondent aux besoins thermiques, hygrométriques et d’air neuf, avec une coordination selon la phase de culture.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "مشروع بيت فطر الغانوديرما في قوانشيان",
+          "summary": "تظليل وتهوية وترطيب لإدارة بيئة حضانة فطر الغانوديرما وإثماره.",
+          "body": "تظليل وتهوية وترطيب لإدارة بيئة حضانة فطر الغانوديرما وإثماره.\n\nتلبي التجهيزات احتياجات الحرارة والرطوبة والهواء النقي، مع تنسيق التظليل وتبديل الهواء والترطيب حسب مرحلة النمو.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Теплица для ганодермы в уезде Гуаньсянь",
+          "summary": "Затенение, вентиляция и увлажнение для управления средой при инкубации и плодоношении ганодермы.",
+          "body": "Затенение, вентиляция и увлажнение для управления средой при инкубации и плодоношении ганодермы.\n\nОборудование учитывает температуру, влажность и свежий воздух, согласуя затенение, воздухообмен и увлажнение по стадии роста.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "projects",
+      "category": null,
+      "slug": "hubei-smart-glass",
+      "title": "湖北省安全、可持续、智慧型农业项目玻璃温室建设项目",
+      "sourceDocument": "案例",
+      "sourceBody": "建设智慧型玻璃连栋温室，配置内外遮阳降温系统、湿帘风机负压降温系统、顶侧窗自然通风系统、滴灌水肥一体化系统、物联网智能环境控制系统，用于精品果蔬种植与农业示范。",
+      "versions": {
+        "zh": {
+          "title": "湖北省安全、可持续、智慧型农业项目玻璃温室建设项目",
+          "summary": "智慧玻璃连栋温室，集成遮阳、湿帘风机、自然通风、水肥与物联网控制，用于精品果蔬和农业示范。",
+          "body": "智慧玻璃连栋温室，集成遮阳、湿帘风机、自然通风、水肥与物联网控制，用于精品果蔬和农业示范。\n\n配置内外遮阳、湿帘风机负压降温、顶侧窗、水肥一体化与环境控制终端，围绕温、光、水、湿等环境因素进行系统协同。",
+          "verbatimBody": false
+        },
+        "en": {
+          "title": "Glass greenhouse for safe, sustainable and smart agriculture in Hubei",
+          "summary": "A smart glass multi-span greenhouse integrating screens, pad-and-fan cooling, ventilation, fertigation and IoT for premium crops and demonstrations.",
+          "body": "A smart glass multi-span greenhouse integrating screens, pad-and-fan cooling, ventilation, fertigation and IoT for premium crops and demonstrations.\n\nInternal and external screens, negative-pressure cooling, roof and side vents, fertigation and climate terminals coordinate temperature, light, water and humidity.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Invernadero de vidrio para agricultura segura, sostenible e inteligente en Hubei",
+          "summary": "Invernadero de vidrio multitúnel con sombreo, refrigeración evaporativa, ventilación, fertirriego e IoT para cultivos de calidad y demostración.",
+          "body": "Invernadero de vidrio multitúnel con sombreo, refrigeración evaporativa, ventilación, fertirriego e IoT para cultivos de calidad y demostración.\n\nPantallas interiores y exteriores, refrigeración por presión negativa, ventanas cenitales y laterales, fertirriego y terminales coordinan temperatura, luz, agua y humedad.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Serre en verre pour une agriculture sûre, durable et intelligente au Hubei",
+          "summary": "Serre multichapelle en verre avec ombrage, refroidissement, ventilation, fertigation et IoT pour cultures de qualité et démonstration.",
+          "body": "Serre multichapelle en verre avec ombrage, refroidissement, ventilation, fertigation et IoT pour cultures de qualité et démonstration.\n\nÉcrans intérieurs et extérieurs, refroidissement par dépression, ouvrants hauts et latéraux, fertigation et terminaux coordonnent température, lumière, eau et humidité.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "بيت زجاجي للزراعة الآمنة والمستدامة والذكية في هوبي",
+          "summary": "بيت زجاجي ذكي متعدد البحور يدمج التظليل والتبريد والتهوية والتسميد بالري والتحكم الذكي للمحاصيل عالية الجودة والإرشاد.",
+          "body": "بيت زجاجي ذكي متعدد البحور يدمج التظليل والتبريد والتهوية والتسميد بالري والتحكم الذكي للمحاصيل عالية الجودة والإرشاد.\n\nتنسق الشاشات الداخلية والخارجية والتبريد بالضغط السالب والنوافذ العلوية والجانبية والتسميد بالري ووحدات التحكم الحرارة والضوء والماء والرطوبة.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Стеклянная теплица для безопасного, устойчивого и умного сельского хозяйства в Хубэе",
+          "summary": "Умная многопролётная стеклянная теплица с экранами, испарительным охлаждением, вентиляцией, фертигацией и IoT для качественных культур и демонстраций.",
+          "body": "Умная многопролётная стеклянная теплица с экранами, испарительным охлаждением, вентиляцией, фертигацией и IoT для качественных культур и демонстраций.\n\nВнутренние и наружные экраны, охлаждение с разрежением, верхние и боковые окна, фертигация и контроллеры согласуют температуру, свет, воду и влажность.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "projects",
+      "category": null,
+      "slug": "chiping-smart-agriculture",
+      "title": "山东茌平特色智慧农业项目",
+      "sourceDocument": "案例",
+      "sourceBody": "智慧农业示范项目，搭载物联网智能环境控制系统，联动遮阳、通风、水肥等设备实现自动化运行，降低人工管理成本，服务当地特色农作物种植及农业示范展示。",
+      "versions": {
+        "zh": {
+          "title": "山东茌平特色智慧农业项目",
+          "summary": "通过物联网联动遮阳、通风与水肥设备，服务当地特色作物种植及农业示范展示。",
+          "body": "通过物联网联动遮阳、通风与水肥设备，服务当地特色作物种植及农业示范展示。\n\n以智能环境控制系统为核心，依据环境数据和设定条件协调设备运行，支持种植管理与示范应用。",
+          "verbatimBody": false
+        },
+        "en": {
+          "title": "Smart agriculture project in Chiping",
+          "summary": "IoT-linked screening, ventilation and fertigation support local specialty crops and agricultural demonstrations.",
+          "body": "IoT-linked screening, ventilation and fertigation support local specialty crops and agricultural demonstrations.\n\nA smart climate controller coordinates equipment using environmental readings and configured conditions for cultivation management and demonstration use.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Proyecto de agricultura inteligente en Chiping",
+          "summary": "Sombreo, ventilación y fertirriego conectados por IoT para cultivos locales y demostración agrícola.",
+          "body": "Sombreo, ventilación y fertirriego conectados por IoT para cultivos locales y demostración agrícola.\n\nUn controlador climático coordina equipos mediante lecturas ambientales y consignas para la gestión del cultivo y uso demostrativo.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Projet d’agriculture intelligente à Chiping",
+          "summary": "Ombrage, ventilation et fertigation reliés par IoT pour les cultures locales et la démonstration agricole.",
+          "body": "Ombrage, ventilation et fertigation reliés par IoT pour les cultures locales et la démonstration agricole.\n\nUn contrôleur climatique coordonne les équipements selon les mesures et les consignes pour la conduite des cultures et la démonstration.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "مشروع زراعة ذكية في تشيبينغ",
+          "summary": "تظليل وتهوية وتسميد بالري مترابطة بإنترنت الأشياء للمحاصيل المحلية والعروض الزراعية.",
+          "body": "تظليل وتهوية وتسميد بالري مترابطة بإنترنت الأشياء للمحاصيل المحلية والعروض الزراعية.\n\nينسق متحكم مناخي ذكي تشغيل التجهيزات وفق القراءات والشروط المحددة لإدارة الزراعة والتطبيقات الإرشادية.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Проект умного сельского хозяйства в Чипине",
+          "summary": "Связанные через IoT экраны, вентиляция и фертигация для местных культур и аграрных демонстраций.",
+          "body": "Связанные через IoT экраны, вентиляция и фертигация для местных культур и аграрных демонстраций.\n\nКонтроллер микроклимата согласует работу оборудования по измерениям и заданным условиям для выращивания и демонстраций.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "projects",
+      "category": null,
+      "slug": "ningxia-integrated-park",
+      "title": "宁夏一二三产业融合示范园以工代赈建设项目",
+      "sourceDocument": "案例",
+      "sourceBody": "适配西北大风、昼夜温差大的地域条件，新建大棚并完善基础设施，配置卷帘保温、通风、滴灌水肥一体化设施，保障当地蔬菜错季、越冬生产。",
+      "versions": {
+        "zh": {
+          "title": "宁夏一二三产业融合示范园以工代赈建设项目",
+          "summary": "新建温室并完善基础设施，配置卷帘保温、通风和水肥，适应西北风大与昼夜温差条件。",
+          "body": "新建温室并完善基础设施，配置卷帘保温、通风和水肥，适应西北风大与昼夜温差条件。\n\n设施配置围绕当地蔬菜错季及冬季生产需求，协调围护、保温和灌溉条件。",
+          "verbatimBody": false
+        },
+        "en": {
+          "title": "Work-relief construction project for an integrated-industry demonstration park in Ningxia",
+          "summary": "New greenhouses and infrastructure with rolling insulation, ventilation and fertigation address northwest China’s wind and daily temperature swings.",
+          "body": "New greenhouses and infrastructure with rolling insulation, ventilation and fertigation address northwest China’s wind and daily temperature swings.\n\nThe facility configuration coordinates enclosure, insulation and irrigation for local off-season and winter vegetable production.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Proyecto de obras con empleo para un parque demostrativo de industrias integradas en Ningxia",
+          "summary": "Nuevos invernaderos e infraestructura con mantas enrollables, ventilación y fertirriego para viento y oscilaciones térmicas del noroeste chino.",
+          "body": "Nuevos invernaderos e infraestructura con mantas enrollables, ventilación y fertirriego para viento y oscilaciones térmicas del noroeste chino.\n\nLa configuración coordina cerramiento, aislamiento y riego para hortalizas locales fuera de temporada y en invierno.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Projet de travaux avec aide par l’emploi pour un parc de démonstration intégré au Ningxia",
+          "summary": "Nouvelles serres et infrastructures avec couvertures motorisées, ventilation et fertigation adaptées au vent et aux écarts thermiques du nord-ouest chinois.",
+          "body": "Nouvelles serres et infrastructures avec couvertures motorisées, ventilation et fertigation adaptées au vent et aux écarts thermiques du nord-ouest chinois.\n\nLa configuration coordonne enveloppe, isolation et irrigation pour les légumes locaux hors saison et en hiver.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "مشروع إنشاء مقابل العمل لحديقة صناعات زراعية متكاملة في نينغشيا",
+          "summary": "بيوت جديدة وبنية تحتية مع عزل ملفوف وتهوية وتسميد بالري تراعي الرياح وتباين الحرارة بشمال غرب الصين.",
+          "body": "بيوت جديدة وبنية تحتية مع عزل ملفوف وتهوية وتسميد بالري تراعي الرياح وتباين الحرارة بشمال غرب الصين.\n\nينسق تجهيز المنشأة التغطية والعزل والري لإنتاج الخضروات المحلية خارج الموسم وخلال الشتاء.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Строительство демонстрационного парка интегрированных отраслей по программе трудовой помощи в Нинся",
+          "summary": "Новые теплицы и инфраструктура с рулонным утеплением, вентиляцией и фертигацией для ветров и суточных перепадов северо-запада Китая.",
+          "body": "Новые теплицы и инфраструктура с рулонным утеплением, вентиляцией и фертигацией для ветров и суточных перепадов северо-запада Китая.\n\nКомплектация согласует ограждение, утепление и полив для местного внесезонного и зимнего овощеводства.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "projects",
+      "category": null,
+      "slug": "jiangxi-vegetable-base",
+      "title": "江西高标准设施蔬菜基地建设项目",
+      "sourceDocument": "案例",
+      "sourceBody": "高标准规模化蔬菜种植基地，配置滴灌水肥一体化系统、顶侧窗自然通风系统、物联网环境监测设备，实现分区水肥管理，满足蔬菜标准化、集约化生产要求。",
+      "versions": {
+        "zh": {
+          "title": "江西高标准设施蔬菜基地建设项目",
+          "summary": "规模化蔬菜基地配置分区滴灌水肥、顶侧通风与环境监测，支持标准化生产管理。",
+          "body": "规模化蔬菜基地配置分区滴灌水肥、顶侧通风与环境监测，支持标准化生产管理。\n\n通过分区管理协调不同种植区域的水肥供给，并结合自然通风与环境数据开展种植管理。",
+          "verbatimBody": false
+        },
+        "en": {
+          "title": "Protected-vegetable production base in Jiangxi",
+          "summary": "Zoned drip fertigation, roof and side ventilation and environmental monitoring support standardized management of a commercial vegetable base.",
+          "body": "Zoned drip fertigation, roof and side ventilation and environmental monitoring support standardized management of a commercial vegetable base.\n\nZonal management coordinates water and nutrients across growing areas, using natural ventilation and environmental readings for cultivation decisions.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Base de producción hortícola protegida en Jiangxi",
+          "summary": "Fertirriego por sectores, ventilación cenital y lateral y monitoreo para la gestión estandarizada de una base hortícola comercial.",
+          "body": "Fertirriego por sectores, ventilación cenital y lateral y monitoreo para la gestión estandarizada de una base hortícola comercial.\n\nLa gestión por sectores coordina agua y nutrientes entre zonas, usando ventilación natural y datos ambientales para el cultivo.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Base de production maraîchère sous abri au Jiangxi",
+          "summary": "Fertigation par zones, ventilation haute et latérale et suivi environnemental pour la gestion standardisée d’une base maraîchère.",
+          "body": "Fertigation par zones, ventilation haute et latérale et suivi environnemental pour la gestion standardisée d’une base maraîchère.\n\nLa gestion par zones coordonne l’eau et les nutriments, en s’appuyant sur la ventilation naturelle et les données environnementales.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "قاعدة إنتاج خضروات محمية في جيانغشي",
+          "summary": "تسميد بالتنقيط مقسم وتهوية علوية وجانبية ومراقبة بيئية لدعم الإدارة المنظمة لقاعدة خضروات تجارية.",
+          "body": "تسميد بالتنقيط مقسم وتهوية علوية وجانبية ومراقبة بيئية لدعم الإدارة المنظمة لقاعدة خضروات تجارية.\n\nتنسق الإدارة المقسمة الماء والمغذيات بين مناطق الزراعة، بالاستفادة من التهوية الطبيعية والقراءات البيئية لاتخاذ القرارات.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "База защищённого овощеводства в Цзянси",
+          "summary": "Зональная капельная фертигация, верхняя и боковая вентиляция и мониторинг для стандартизированного управления овощной базой.",
+          "body": "Зональная капельная фертигация, верхняя и боковая вентиляция и мониторинг для стандартизированного управления овощной базой.\n\nЗональное управление согласует воду и питание между участками с использованием естественной вентиляции и данных среды.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    },
+    {
+      "collection": "projects",
+      "category": null,
+      "slug": "qingfeng-renovation",
+      "title": "河南清丰旧棚改造升级项目",
+      "sourceDocument": "案例",
+      "sourceBody": "对原有老旧日光温室、连栋温室实施升级改造，更换热镀锌钢架、棚膜、保温被及电动卷帘，配套通风、滴灌水肥一体化设施，提升棚体结构安全与保温性能，改善棚内作业条件。",
+      "versions": {
+        "zh": {
+          "title": "河南清丰旧棚改造升级项目",
+          "summary": "对既有日光温室、连栋温室升级，更换钢架、棚膜、保温被和电动卷帘，配套通风与水肥。",
+          "body": "对既有日光温室、连栋温室升级，更换钢架、棚膜、保温被和电动卷帘，配套通风与水肥。\n\n项目以旧棚改造为服务内容，围绕结构安全、保温围护及作业条件进行更新，具体改造范围依据既有棚体状况确定。",
+          "verbatimBody": false
+        },
+        "en": {
+          "title": "Greenhouse renovation in Qingfeng",
+          "summary": "Upgrades to existing solar and multi-span greenhouses replace frames, film, quilts and rolling drives, adding ventilation and fertigation.",
+          "body": "Upgrades to existing solar and multi-span greenhouses replace frames, film, quilts and rolling drives, adding ventilation and fertigation.\n\nThis is a renovation project, updating structural safety, insulation and working conditions. The scope depends on the condition of the existing greenhouses.",
+          "usesInitialCondensedCopy": true
+        },
+        "es": {
+          "title": "Renovación de invernaderos en Qingfeng",
+          "summary": "Mejora de invernaderos solares y multitúnel existentes: estructuras, película, mantas y motores renovados, con ventilación y fertirriego.",
+          "body": "Mejora de invernaderos solares y multitúnel existentes: estructuras, película, mantas y motores renovados, con ventilación y fertirriego.\n\nSe trata de una reforma para mejorar estructura, aislamiento y condiciones de trabajo. El alcance depende del estado de los invernaderos existentes.",
+          "usesInitialCondensedCopy": true
+        },
+        "fr": {
+          "title": "Rénovation de serres à Qingfeng",
+          "summary": "Modernisation de serres solaires et multichapelles existantes : ossatures, films, couvertures et motorisations renouvelés, avec ventilation et fertigation.",
+          "body": "Modernisation de serres solaires et multichapelles existantes : ossatures, films, couvertures et motorisations renouvelés, avec ventilation et fertigation.\n\nCe projet de rénovation porte sur la structure, l’isolation et les conditions de travail. Son périmètre dépend de l’état des serres existantes.",
+          "usesInitialCondensedCopy": true
+        },
+        "ar": {
+          "title": "تجديد بيوت محمية في تشينغفنغ",
+          "summary": "تحديث بيوت شمسية ومتعددة البحور قائمة باستبدال الهياكل والأغشية والعزل ومحركات اللف، مع التهوية والتسميد بالري.",
+          "body": "تحديث بيوت شمسية ومتعددة البحور قائمة باستبدال الهياكل والأغشية والعزل ومحركات اللف، مع التهوية والتسميد بالري.\n\nيركز المشروع على تجديد السلامة الإنشائية والعزل وظروف العمل، ويتحدد نطاقه وفق حالة البيوت القائمة.",
+          "usesInitialCondensedCopy": true
+        },
+        "ru": {
+          "title": "Реконструкция теплиц в Цинфэне",
+          "summary": "Обновление существующих солнечных и многопролётных теплиц: замена каркасов, плёнки, матов и приводов, добавление вентиляции и фертигации.",
+          "body": "Обновление существующих солнечных и многопролётных теплиц: замена каркасов, плёнки, матов и приводов, добавление вентиляции и фертигации.\n\nПроект реконструкции обновляет конструктивную безопасность, утепление и условия работы. Объём зависит от состояния существующих теплиц.",
+          "usesInitialCondensedCopy": true
+        }
+      }
+    }
+  ],
+  "counts": {
+    "sourceEntries": 31,
+    "chineseVerbatimBodies": 13,
+    "chineseRewrittenBodies": 18,
+    "foreignCondensedBodies": 155
+  },
+  "renderedPagesChecked": 186
+}

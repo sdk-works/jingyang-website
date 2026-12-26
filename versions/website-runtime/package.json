@@ -1,0 +1,49 @@
+{
+  "name": "greenhouse-website",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "node --env-file-if-exists=.env node_modules/payload/bin.js generate:importmap && next build",
+    "start": "next start --hostname 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "seed": "node --env-file=.env --import tsx scripts/seed.ts",
+    "import:jingyang": "node --env-file=.env --import tsx scripts/import-jingyang.ts",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "test:integration": "node --env-file=.env --import tsx scripts/integration.ts",
+    "payload": "payload",
+    "import:markets": "node --env-file=.env --import tsx scripts/import-markets.ts",
+    "translations:generate": "node --import tsx scripts/generate-translations.ts",
+    "import:company-materials": "node --env-file=.env --import tsx scripts/import-company-materials.ts",
+    "check:company-materials": "node --env-file=.env --import tsx scripts/check-company-materials.ts",
+    "restore:original-materials": "node --env-file=.env --import tsx scripts/restore-full-materials.ts"
+  },
+  "dependencies": {
+    "@payloadcms/db-sqlite": "3.96.0",
+    "@payloadcms/email-nodemailer": "3.96.0",
+    "@payloadcms/next": "3.96.0",
+    "@payloadcms/richtext-lexical": "3.96.0",
+    "@payloadcms/translations": "3.96.0",
+    "graphql": "^16.11.0",
+    "lucide-react": "^0.468.0",
+    "next": "16.5.2",
+    "payload": "3.96.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sharp": "^0.35.6",
+    "three": "^0.187.0"
+  },
+  "overrides": {
+    "dompurify": "^3.5.0",
+    "esbuild": "^0.28.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.187.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}

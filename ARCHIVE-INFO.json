@@ -1,0 +1,19 @@
+{
+  "snapshot_date": "2026-12-26",
+  "branch": "archive/20261226-all-versions",
+  "versions": [
+    "candidate-website",
+    "local-development",
+    "website-runtime"
+  ],
+  "secret_redactions": {
+    "versions/candidate-website/tests/tests/seo-r1.test.ts": 1,
+    "versions/website-runtime/scripts/ops-integration.ts": 2,
+    "versions/website-runtime/scripts/preview-account.ts": 1,
+    "versions/website-runtime/scripts/review-selfcheck.ts": 1,
+    "versions/website-runtime/tests/audit.test.ts": 1
+  },
+  "excluded": "secrets, env, credentials, DB/customer/media/maps/runtime data, dependencies/build outputs and >5MB files; source archives only",
+  "production_changed": false,
+  "tests": "NOT RUN: archive only; use original candidate test evidence; sanitized files not deployment artifacts"
+}

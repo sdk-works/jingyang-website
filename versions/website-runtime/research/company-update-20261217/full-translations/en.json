@@ -1,0 +1,208 @@
+{
+  "wenlo-glass": {
+    "title": "Glass greenhouse",
+    "paragraphs": [
+      "A glass greenhouse is a signature facility of modern high-end smart agriculture. It uses the classic Venlo structure with a hot-dip galvanized steel frame and aluminum-alloy gutters, window frames and connecting members, providing corrosion resistance, durability and stability. Insulating tempered glass covers the roof and all sides, offering high light transmission, good sealing and a long service life.",
+      "The interior can incorporate elevated suspended cultivation. Strawberry growing gutters are raised above the ground and combined with lifting or fixed elevated nursery benches, substrate troughs and drip irrigation lines for premium fruit and vegetables, including elevated soilless strawberries.",
+      "The greenhouse has rack-and-pinion roof and side windows for natural ventilation. Optional systems include internal and external shading, internal insulation, pad-and-fan cooling, water-source air-conditioning heating, integrated fertigation and IoT environmental control terminals, enabling precise control of temperature, light, water, air and nutrients. Its transparent, spacious appearance combines practical production with demonstration and display functions, making it suitable for premium fruit and vegetables, agritourism and demonstration parks."
+    ]
+  },
+  "solar-room": {
+    "title": "Traditional earth-wall solar greenhouse",
+    "paragraphs": [
+      "The traditional earth-wall solar greenhouse is a classic winter-warm greenhouse widely used in northern regions. It faces south, with its back to the north, and uses thick earth walls as its main heat-storage and insulation structure, together with oval tubes, high-transmission film, insulating quilts and rolling equipment. Sunlight enters during the day and the walls absorb and store heat; at night they release it gradually, maintaining the indoor temperature and supporting off-season production in deep winter with little or no heating, with clear energy-saving advantages.",
+      "It offers good investment value and uses a hot-dip galvanized oval-tube frame. It is suitable for overwinter cultivation of vegetables, melons, fruit and strawberries, as well as winter nursery production. Optional side-window ventilation, drip fertigation and automatic quilt rolling improve the indoor environment and reduce manual work.",
+      "As a mature greenhouse type validated through years of field use, it meets northern overwinter growing requirements and is a mainstream choice for off-season production, stable yields and increased income for growers and production bases."
+    ]
+  },
+  "adobe-wall-solar": {
+    "title": "New adobe-wall solar greenhouse",
+    "paragraphs": [
+      "The new adobe-wall solar greenhouse is a new generation of land-saving winter-warm solar greenhouse. Its rear wall consists of high-density hydraulically compressed earth blocks stacked vertically at 90°. The wall occupies only 1.4 m, increasing land-use efficiency by more than 40% compared with traditional earth-wall greenhouses. The wall has excellent heat-storage properties and can maintain temperatures suitable for crop growth in extreme cold without extensive heating equipment.",
+      "The greenhouse uses a dual-profile C-section steel frame. Upper and lower chords are joined by diagonal connectors to form a stable triangular load-bearing system without welds, effectively avoiding corrosion risks and providing strong wind and snow load resistance. Imported film, multilayer composite high-insulation quilts, electric rolling, roof and side ventilation, integrated drip fertigation and temperature and humidity collection terminals provide real-time environmental monitoring.",
+      "The open interior has no columns obstructing operations and accommodates small farm machinery for mechanized management. Combining land savings, thermal storage, structural safety and smart control, it suits off-season overwinter fruit and vegetable cultivation and winter seedling production in northern regions, and is a preferred upgrade for traditional thick earth-wall greenhouses."
+    ]
+  },
+  "backfilled-solar": {
+    "title": "All-steel earth-backfill solar greenhouse",
+    "paragraphs": [
+      "The all-steel earth-backfill solar greenhouse is a highly adaptable, land-saving, heat-storing winter-warm greenhouse. It overcomes the soil and site limitations of traditional earth walls, with no restriction on region or soil type, and can be built on Gobi or gravel terrain. The rear wall uses oval tubes or C-section steel assembled into a trapezoidal frame, with wire mesh and black nonwoven fabric holding locally sourced earth backfill. Its footprint is only 2.2 m, allowing more greenhouses on the same plot and greatly improving land-use efficiency.",
+      "The greenhouse uses hot-dip galvanized oval tubes or a dual-profile C-section steel frame verified by load calculations for stable bearing performance. The steel frame restrains the earth, reducing the risk of sliding or collapse while combining steel strength with the excellent heat storage of natural soil. Solar heat is absorbed and stored by day and released continuously at night to meet deep-winter off-season growing temperatures and provide stable overwinter insulation. Imported film, composite insulating quilts, electric rolling, roof and side ventilation, integrated drip fertigation and environmental monitoring terminals are provided, with automation upgrades as needed.",
+      "The spacious interior has no unnecessary columns and accommodates small machinery for rotary tillage and transplanting. It retains the energy-saving thermal mass of earth-wall solar greenhouses while addressing the large footprint and collapse risk of older walls. It also supports reinforcement and renovation of existing earth-wall greenhouses, and suits overwinter vegetables, melons, fruit, strawberries and large-scale nursery facilities."
+    ]
+  },
+  "c-steel-solar": {
+    "title": "Dual-profile C-section steel-frame solar greenhouse",
+    "paragraphs": [
+      "This is an integrated all-steel winter-warm solar greenhouse using a dual-profile C-section steel frame. Upper and lower chords and diagonal connectors form a stable triangular load-bearing structure. Components are factory-prefabricated and bolted together without welding, preserving the hot-dip galvanized coating for durable corrosion protection. Professional load calculations provide excellent wind and snow resistance and a long design service life.",
+      "The light-catching layout follows solar greenhouse principles and uses high-transmission, aging-resistant PO film. Composite insulating quilts, electric rolling, roof and side ventilation, integrated drip fertigation and temperature and humidity terminals can be fitted, with heat-storage walls built as required to combine overwinter insulation and environmental regulation. The open, column-free interior accommodates small machines for rotary tillage and transplanting and simplifies management."
+    ]
+  },
+  "double-layer-solar": {
+    "title": "Double-layer winter-warm solar greenhouse",
+    "paragraphs": [
+      "The double-layer winter-warm solar greenhouse combines solar light collection, soil heat storage and double-layer insulation as an upgraded solar greenhouse. Independent double frames and two film layers form a stable insulating air gap that further slows heat loss. Insulating quilts are placed within the gap, protecting them from rain and snow wetting and freezing damage and extending their life.",
+      "The main frame uses hot-dip galvanized oval tubes or dual-profile C-section steel, with a simple structure, compact footprint, short construction period and controlled investment costs. Imported film can be combined with ventilation, integrated drip fertigation and environmental monitoring for flexible temperature and humidity control. Soil stores solar heat during the day and releases it gradually at night; together with double-film insulation, this enables crops to overwinter steadily without any heating."
+    ]
+  },
+  "brick-wall-solar": {
+    "title": "Brick-wall solar greenhouse",
+    "paragraphs": [
+      "The brick-wall solar greenhouse is a long-lasting winter-warm option for sites with restricted geological conditions. A brick-and-concrete composite wall provides the heat-storing enclosure, combining structural stability with solar thermal storage and insulation, and suits plots where earth walls cannot be built. Brickwork can incorporate an insulation layer to improve thermal performance, absorbing solar energy by day and releasing it steadily at night to maintain the temperatures crops need in deep winter.",
+      "Hot-dip galvanized all-steel framing permits wide, column-free spans and a spacious interior for machinery and field management. Imported film, composite insulating quilts, electric rolling, roof and side ventilation, integrated drip fertigation and temperature and humidity terminals enable detailed environmental management as required. The wall resists erosion and collapse, is durable, uses land more efficiently than traditional thick earth walls and provides a neat, orderly appearance."
+    ]
+  },
+  "film-multispan": {
+    "title": "Multi-span greenhouse",
+    "paragraphs": [
+      "The multi-span greenhouse is a standard connected greenhouse type for modern large-scale agriculture, with an 8 m span and 4 m bay spacing. Its balanced structural layout combines mechanical stability, ventilation, daylight and convenient site planning, achieving high land-use efficiency and supporting centralized control, mechanized operations and intensive production.",
+      "The main hot-dip galvanized steel frame is checked for wind and snow loads and provides durable corrosion resistance. Film, polycarbonate panels or glass can be selected as covering materials. Internal and external shading, natural roof and side ventilation, pad-and-fan cooling, heating, integrated drip fertigation and IoT control terminals precisely regulate temperature, light, water and humidity for early-spring, extended-autumn and year-round continuous production. Film multi-span greenhouses offer good value and are widely used for seedlings, flowers, fruit and vegetables. They suit large nursery centers, modern agricultural parks and demonstration bases, and are a preferred solution for large-scale protected agriculture."
+    ]
+  },
+  "sawtooth-multispan": {
+    "title": "Sawtooth multi-span greenhouse",
+    "paragraphs": [
+      "The sawtooth multi-span greenhouse is designed for hot, humid southern climates. Ventilation openings are on upright vertical surfaces, allowing accumulated hot and humid air near the roof to escape quickly upwards. Thermal buoyancy creates a continuous natural air-exchange path, providing excellent ventilation and humidity reduction and helping reduce crop disease caused by stuffy, hot and humid conditions.",
+      "The main hot-dip galvanized steel frame uses standardized factory-prefabricated components assembled on site. Wind and snow load calculations ensure corrosion resistance, durability and structural stability.",
+      "Options include internal and external shading, pad-and-fan cooling, integrated drip fertigation and IoT environmental monitoring and control. In rainy, hot southern conditions, high vertical vents prioritize natural ventilation and reduce cooling energy use, providing suitable conditions for humidity-sensitive flowers, leafy vegetables and seedlings. This is a preferred type for large-scale southern nurseries, premium vegetable farms and flower-growing parks."
+    ]
+  },
+  "double-layer-multispan": {
+    "title": "Double-layer multi-span greenhouse",
+    "paragraphs": [
+      "The double-layer multi-span greenhouse is a modular connected facility for year-round nursery production and multiple crop cycles. Two frames and two film layers create a still-air insulation layer, providing better insulation than conventional single-layer multi-span greenhouses. Connected spans form an orderly, open interior for unified management, mobile nursery benches, elevated cultivation facilities and mechanized work.",
+      "The main hot-dip galvanized steel frame is checked for wind and snow loads and provides durable corrosion protection. The double-layer construction reduces heat loss and eases condensation. A water-source heat pump can provide continuous, stable winter heating for overwinter nursery production. External shading, internal shading and insulation, pad-and-fan cooling, integrated drip fertigation and IoT control can also be installed for summer cooling, spring and autumn insulation and winter heating, enabling continuous production across seasons. It suits nursery centers, flower bases and extended-season leafy vegetables, and is preferred for year-round seedling and staggered-season production parks."
+    ]
+  },
+  "single-arch": {
+    "title": "Spring-autumn oval-tube tunnel greenhouse",
+    "paragraphs": [
+      "The spring-autumn oval-tube tunnel is a cost-effective, simple prefabricated greenhouse developed for early-spring planting and extended-autumn cultivation. Its hot-dip galvanized oval-tube frame provides good bending resistance, even load distribution and greater wind and compression resistance than ordinary round-tube arches. Highly standardized components make site assembly convenient.",
+      "Imported film can be combined with roll-up ventilation, insect nets and drip irrigation to regulate temperature and humidity flexibly. The simple structure has a flexible footprint, low investment costs and a short payback period. It focuses on advancing spring and extending autumn production to help growers avoid peak market supply periods and improve returns.",
+      "Tunnels can be built individually or in groups. They suit short-term protection of fruit, vegetables, peppers, watermelons and other cash crops, as well as temporary seedling holding and nursery production, and are commonly used for lightweight expansion and flexible additional cropping."
+    ]
+  },
+  "winter-arch": {
+    "title": "Winter-warm oval-tube tunnel greenhouse",
+    "paragraphs": [
+      "The winter-warm oval-tube tunnel is a reinforced greenhouse balancing investment cost and winter insulation. It uses the mechanical advantages of hot-dip galvanized oval tubes for bending and snow resistance and resistance to deformation, with greater structural strength than ordinary round-tube tunnels. Imported film, electric rolling and multilayer composite rainproof insulating quilts retain heat at night for winter protected cultivation.",
+      "The light-facing roof slope captures daylight and stores heat by day, while quilts reduce heat loss at night. Roll-up ventilation, integrated drip fertigation and environmental monitoring can be added. Compared with traditional solar greenhouses, it has a shorter construction period, fewer site restrictions and flexible layouts. It suits overwinter strawberries, melons, fruit and cold-tolerant vegetables, as well as winter nursery production. Auxiliary heating can be selected according to local winter severity to improve cold resistance, offering good value for small and medium bases seeking winter off-season production."
+    ]
+  },
+  "mushroom-greenhouse": {
+    "title": "Mushroom greenhouse",
+    "paragraphs": [
+      "The mushroom greenhouse is customized for edible mushroom growth. Unlike fruit and vegetable greenhouses, it focuses on a stable shaded environment with constant temperature and humidity and low carbon dioxide, serving large-scale cultivation of edible and medicinal species including shiitake, oyster mushrooms, morels and ganoderma. Hot-dip galvanized tunnel frames or multi-span steel structures can be selected to suit the cultivation method and regional climate, providing a stable, corrosion-resistant and durable structure.",
+      "Multilayer shading and insulation, external screens and black-and-white film adjust low-light conditions. Forced ventilation, fine-mist humidification, pad-and-fan cooling, heating and insect nets precisely control temperature, humidity and fresh-air volume, remove accumulated carbon dioxide promptly and avoid contamination and overheating of the mycelium caused by excessive heat and humidity. Multi-tier mushroom racks increase cultivation capacity per unit area, with properly arranged aisles for placing substrate bags, harvesting and cleaning.",
+      "Optional IoT monitoring and control collects data 24 hours a day and links equipment to environmental settings for detailed management throughout incubation and fruiting. It supports both continuous factory production and conventional base cultivation, enabling stable mushroom production without seasonal restrictions, as a professional facility solution for mushroom industrial parks and large growing bases."
+    ]
+  },
+  "iot-control": {
+    "title": "IoT intelligent environmental control system",
+    "paragraphs": [
+      "The system consists of environmental sensors, an intelligent control cabinet, a gateway, a cloud platform and mobile or computer terminals. Sensors collect real-time temperature, humidity, light and carbon dioxide data. The system can link pad-and-fan cooling, internal and external shading, EVA internal insulation, roof and side windows, motorized insulating quilts, integrated drip fertigation, high-pressure fogging and heating equipment. Equipment starts and stops automatically according to set thresholds, with manual and remote mobile or computer operation also supported. Data storage, out-of-range alarms and historical queries reduce manual supervision and enable precise environmental management."
+    ]
+  },
+  "pad-fan-cooling": {
+    "title": "Pad-and-fan cooling system",
+    "paragraphs": [
+      "This negative-pressure cooling system consists of wet-pad boxes, water circulation pipes, a circulation pump and exhaust fans. Fans extract air from the greenhouse, creating negative pressure; outdoor atmospheric pressure forces hot outside air into the greenhouse through thoroughly wetted pads. Evaporating water absorbs heat for overall cooling. Combining it with external shading improves the cooling effect."
+    ]
+  },
+  "shading-system": {
+    "title": "Internal and external shading and cooling system",
+    "paragraphs": [
+      "The system has two independent mechanisms for external and internal shading, mainly consisting of shading screens, rack-and-pinion or steel-cable drives, motors and limit switches. Screens can be operated manually or automatically through IoT control. External shading sits outside the roof and intercepts solar radiation before it enters, reducing heat accumulation at the source with a pronounced cooling effect without obstructing roof ventilation and heat dissipation. Internal shading sits above the interior trusses, softening and reducing light in summer to prevent strong-light scorch. Projects can use external shading alone or combine internal and external screens."
+    ]
+  },
+  "thermal-screen": {
+    "title": "Internal insulation system",
+    "paragraphs": [
+      "Installed beneath the internal trusses, this system mainly comprises EVA composite folding insulating quilts, rack-and-pinion or steel-cable drives, motors, screen-support and guide fittings and a control cabinet. The multilayer EVA quilts fold for storage and resist water, dampness, temperature changes and aging. Fully closed at night, they create an upper insulation layer that blocks upward radiative heat loss and greatly reduces winter heating energy. Folded by day, they preserve daylight. Operation can be manual or linked to IoT for automatic opening and closing by time or temperature."
+    ]
+  },
+  "water-source-heating": {
+    "title": "Water-source air-conditioning heating system",
+    "paragraphs": [
+      "The system comprises a water-source heat-pump unit, circulation pipes, terminal fan coils or radiators and an electrical control unit. It uses the stable year-round temperature of groundwater, extracting heat from the water and transferring it into the greenhouse for winter nursery production and overwinter crop heating. Manual operation or IoT cabinet control is available, automatically switching equipment according to indoor temperature data. Low energy consumption, energy efficiency, environmental friendliness and stable operation make it widely used for winter heating in double-layer multi-span and glass greenhouses."
+    ]
+  },
+  "high-pressure-fogging": {
+    "title": "High-pressure fogging system",
+    "paragraphs": [
+      "The system comprises a high-pressure unit, multistage precision filters, high-pressure pipes, anti-drip atomizing nozzles and a controller. Pressurized water forms micron-scale fine droplets that quickly evaporate in the air to humidify and assist cooling. Anti-drip nozzles prevent dripping after shutdown from damaging crops. Manual timed control or automatic IoT cabinet control based on indoor temperature and humidity is available. Ventilation must work with the system to avoid excessive humidity and associated disease."
+    ]
+  },
+  "fertigation": {
+    "title": "Integrated water and fertilizer irrigation system",
+    "paragraphs": [
+      "The system has five main sections: water filtration, fertilizer dosing, distribution piping, drip irrigation outlets and control. Filters remove impurities to prevent emitter blockage. Venturi injectors or intelligent fertilizer dosing machines are selected according to base size. Water and fertilizer travel through PE pipes and reach roots directly through drip lines and pressure-compensating emitters. Manual operation or an IoT cabinet supports zoned, timed automatic irrigation and fertilization. Compared with conventional flood irrigation, it saves water and fertilizer, lowers indoor air humidity and reduces high-humidity diseases such as downy mildew and gray mold."
+    ]
+  },
+  "natural-ventilation": {
+    "title": "Roof and side-window natural ventilation system",
+    "paragraphs": [
+      "The system includes rack-and-pinion roof and side windows opened by electric motors. Thermal buoyancy and wind pressure exchange indoor and outdoor air and remove heat and humidity. Sawtooth multi-span greenhouses discharge hot humid air quickly through vertical side windows, while solar greenhouses use side windows for air exchange and humidity regulation, saving electricity."
+    ]
+  },
+  "xinjiang-gobi-agriculture": {
+    "title": "10,000-mu Gobi (desert) modern protected-agriculture project in Xinjiang (Akto, Jiashi and Shufu counties)",
+    "paragraphs": [
+      "The project built 978 all-steel earth-backfill solar greenhouses. Rear walls use oval tubes assembled into trapezoidal frames, combined with nonwoven fabric, wire mesh and locally sourced earth fill, occupying only 2.2 m. All greenhouses use hot-dip galvanized dual-profile C-section steel frames without welds, avoiding rust and providing strong resistance to windblown sand. Insulating quilt rolling, ventilation and integrated drip fertigation support overwinter fruit and vegetable production in the Gobi region."
+    ]
+  },
+  "tibet-agricultural-university": {
+    "title": "Vegetable extension project at Tibet Agriculture and Animal Husbandry University",
+    "paragraphs": [
+      "The project built solar greenhouses and high-standard multi-span greenhouses with hot-dip galvanized steel frames offering strong, stable bearing capacity. Insulation, ventilation and water-and-fertilizer systems address low temperatures and large day-night temperature differences on the plateau, supporting vegetable-growing education and technical demonstration and extension."
+    ]
+  },
+  "turkmenistan-materials-export": {
+    "title": "Specialty greenhouse materials export project in Turkmenistan",
+    "paragraphs": [
+      "This greenhouse materials export project serves the Central Asian market. Frames, covering materials and supporting insulation and ventilation components are supplied according to local climate and customers’ growing requirements. Full-process delivery covers production, packing, shipping and installation technical guidance, adapted to Turkmenistan’s hot, dry conditions and large day-night temperature differences."
+    ]
+  },
+  "canada-solar-greenhouse": {
+    "title": "Specialty solar greenhouse project in Canada",
+    "paragraphs": [
+      "The project built a solar greenhouse with a dual-profile C-section steel frame. For the long, cold winters and heavy snowfall, the main frame uses hot-dip galvanized dual-profile C-section steel and is checked for wind and snow loads to strengthen snow-bearing capacity. The project focuses on structural snow resistance and winter insulation to suit Canada’s prolonged cold winters and high snow pressure."
+    ]
+  },
+  "guanxian-ganoderma": {
+    "title": "Ganoderma greenhouse project in Guanxian, Shandong",
+    "paragraphs": [
+      "Facilities were configured around the growing requirements of ganoderma as an edible and medicinal mushroom. Shading, ventilation and humidification systems stabilize temperature and humidity during incubation and fruiting, suppress contaminants and support large-scale ganoderma production."
+    ]
+  },
+  "hubei-smart-glass": {
+    "title": "Glass greenhouse construction for the Safe, Sustainable and Smart Agriculture Project in Hubei Province",
+    "paragraphs": [
+      "The project built a smart glass multi-span greenhouse with internal and external shading and cooling, pad-and-fan negative-pressure cooling, natural roof and side-window ventilation, integrated drip fertigation and IoT intelligent environmental control, for premium fruit and vegetable growing and agricultural demonstrations."
+    ]
+  },
+  "chiping-smart-agriculture": {
+    "title": "Specialty smart agriculture project in Chiping, Shandong",
+    "paragraphs": [
+      "This smart agriculture demonstration project uses IoT intelligent environmental control to automate linked shading, ventilation and fertigation equipment, reducing manual management costs and serving local specialty crops and agricultural demonstration displays."
+    ]
+  },
+  "ningxia-integrated-park": {
+    "title": "Work-relief construction project for a primary, secondary and tertiary industry integration demonstration park in Ningxia",
+    "paragraphs": [
+      "Adapted to strong winds and large day-night temperature differences in northwest China, the project built new greenhouses and improved infrastructure, with rolling insulation, ventilation and integrated drip fertigation to support local off-season and overwinter vegetable production."
+    ]
+  },
+  "jiangxi-vegetable-base": {
+    "title": "High-standard protected-vegetable base construction project in Jiangxi",
+    "paragraphs": [
+      "This high-standard, large-scale vegetable base uses integrated drip fertigation, natural roof and side-window ventilation and IoT environmental monitoring equipment. Zoned water and fertilizer management meets standardized, intensive vegetable production requirements."
+    ]
+  },
+  "qingfeng-renovation": {
+    "title": "Existing greenhouse renovation and upgrading project in Qingfeng, Henan",
+    "paragraphs": [
+      "The project upgraded existing aging solar and multi-span greenhouses by replacing galvanized steel frames, film, insulating quilts and electric rolling equipment and adding ventilation and integrated drip fertigation. These changes improve structural safety and insulation and enhance indoor working conditions."
+    ]
+  }
+}

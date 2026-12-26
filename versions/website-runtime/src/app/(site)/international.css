@@ -1,0 +1,27 @@
+/* Long translated labels may wrap without widening their grid columns. */
+.reference-header .primary-nav{gap:clamp(10px,1.2vw,20px)}
+.reference-header .nav-label>a{font-size:13px}
+.language-options{min-width:165px;z-index:10}
+.language-options a{white-space:nowrap;text-align:start}
+.reference-header .header-actions{flex-shrink:0}
+.product-panel>div,.service-layout>div,.company-intro>div,.dealer-layout>div,.reference-contact-grid>div,.detail-grid>*{min-width:0}
+h1,h2,h3,h4,.button,.underlined-link{overflow-wrap:anywhere}
+.button{white-space:normal;text-align:center}
+.reference-contact-grid a[href^="tel:"],.reference-contact-grid a[href^="mailto:"],.footer-grid a[href^="tel:"],.footer-grid a[href^="mailto:"]{direction:ltr;unicode-bidi:isolate;width:fit-content;max-width:100%}
+html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] h3,html[dir=rtl] .eyebrow{letter-spacing:normal}
+html[dir=rtl] .brand small{direction:ltr;letter-spacing:.12em}
+html[dir=rtl] .language-options{right:auto;left:0}
+html[dir=rtl] .dropdown-link-arrow{margin-left:0;margin-right:auto}
+html[dir=rtl] .service-accordion summary>b{margin-left:0;margin-right:auto}
+html[dir=rtl] .service-accordion p{padding-left:0;padding-right:32px}
+html[dir=rtl] .company-capabilities h3{padding-right:0;padding-left:25px}
+html[dir=rtl] .company-capabilities svg{right:auto;left:0}
+html[dir=rtl] .principles-scene{direction:ltr}
+html[dir=rtl] .principles-controls input[type=range]{direction:ltr}
+html[dir=rtl] .reference-header .header-actions{margin-left:0;margin-inline-start:auto}
+html[dir=rtl] .breadcrumbs{flex-wrap:wrap}
+@media(min-width:1301px){html[lang=fr] .reference-header .nav-label>a,html[lang=ru] .reference-header .nav-label>a{font-size:12px}.reference-header .brand{font-size:18px}}
+@media(max-width:640px){.application-card h3,.advantages-grid h3,.cooperation-grid h3{overflow-wrap:anywhere}.product-tabs{scrollbar-width:thin}.language-options{max-height:65dvh;overflow:auto}}
+/* Off-screen spam traps must not create a huge left overflow in RTL documents. */
+.contact-form{position:relative}
+.contact-form .honeypot{left:0!important;right:auto!important;top:0;width:1px;height:1px;padding:0;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}

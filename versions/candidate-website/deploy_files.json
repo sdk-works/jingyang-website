@@ -1,0 +1,99 @@
+{
+  "stage": "REVIEW_WEBSITE_R1",
+  "deploy_scope": "授权 staging 最小差异（先审后合并；本轮未部署）；默认不开放收录",
+  "files": [
+    {
+      "path": "candidate/next.config.mjs",
+      "bytes": 970,
+      "sha256": "8797b385b1b7a32a85612db6274ecc1595561dddd356b9f90ed42f7d0fffa7c7"
+    },
+    {
+      "path": "candidate/src/app/robots.ts",
+      "bytes": 261,
+      "sha256": "a6cc1639e6c0319b0bec02037d643efb58db1bfbcd636b25f8d176e651917634"
+    },
+    {
+      "path": "candidate/src/app/(site)/sitemap.ts",
+      "bytes": 971,
+      "sha256": "e91d7bdbe25cef368ec752ed2af1890f898dd0d83078976ad125755f2b1ee444"
+    },
+    {
+      "path": "candidate/src/lib/seo-policy.mjs",
+      "bytes": 5601,
+      "sha256": "a18b738114583a46e3746d8caf1b010c35add302c25217c496490fb43db583c9"
+    },
+    {
+      "path": "candidate/src/lib/seo.ts",
+      "bytes": 1034,
+      "sha256": "d6fa67867392ac65f594c2aad37935c6674e758f37cd6e8541734846c8388440"
+    }
+  ],
+  "test_files_added": [
+    {
+      "path": "candidate/tests/seo-r1.test.ts",
+      "bytes": 11721,
+      "sha256": "aac135f2562821d694063504e28d7d98a7d39a7554389e3aa73843f2a4d69f80"
+    },
+    {
+      "path": "candidate/tests/review-website-r1.test.ts",
+      "bytes": 4005,
+      "sha256": "3515154ee41d460a3f72f996d89273b083d905eedefb087e6a412c1c5986f1fb"
+    }
+  ],
+  "unchanged_from_WEBSITE_R1_candidate": [
+    "next.config.mjs",
+    "src/app/robots.ts",
+    "src/app/(site)/sitemap.ts",
+    "src/lib/seo.ts"
+  ],
+  "review_modified_files": [
+    "src/lib/seo-policy.mjs",
+    "tests/seo-r1.test.ts",
+    "tests/review-website-r1.test.ts"
+  ],
+  "supplement_files_not_in_deploy_patch": [
+    "tsconfig.json",
+    "src/lib/translations/ar.json",
+    "src/lib/translations/fr.json",
+    "src/lib/translations/ru.json",
+    "src/lib/translations/es.json",
+    "research/evidence-p3-2026-12-16.json",
+    "research/evidence-p2-2026-12-16.json",
+    "research/jingyang-source-2026-12-16.json",
+    "research/jingyang-projects.json",
+    "research/jingyang-products.json",
+    "research/cms-source-en.json",
+    "research/evidence-p4-2026-12-16.json",
+    "research/inline-source.json",
+    "research/translation-source-en.json",
+    "research/evidence-p1-2026-12-16.json",
+    "research/company-update-20261217/案例.json",
+    "research/company-update-20261217/restored-render-check.json",
+    "research/company-update-20261217/assets.json",
+    "research/company-update-20261217/copy-audit.json",
+    "research/company-update-20261217/full-restoration-all-report.json",
+    "research/company-update-20261217/import-report.json",
+    "research/company-update-20261217/温室配套系统介绍.json",
+    "research/company-update-20261217/original-copy-report.json",
+    "research/company-update-20261217/棚型介绍.json",
+    "research/company-update-20261217/photos.json",
+    "research/company-update-20261217/copy-audit-notes.json",
+    "research/company-update-20261217/full-restoration-zh-report.json",
+    "research/company-update-20261217/full-translations/ar.json",
+    "research/company-update-20261217/full-translations/fr.json",
+    "research/company-update-20261217/full-translations/en.json",
+    "research/company-update-20261217/full-translations/ru.json",
+    "research/company-update-20261217/full-translations/es.json"
+  ],
+  "excluded": [
+    ".env",
+    "greenhouse.db",
+    "media/",
+    "public/",
+    "node_modules/",
+    ".next/",
+    "config.py",
+    "settings.py"
+  ],
+  "rollback": "保留 12-25 11:06 发布软链与备份 /opt/greenhouse/backups/website-ops-20261225-110643；按文件级还原5个源码文件（seo-policy.mjs为新增，删除即可）后重启服务；不回滚数据库、不覆盖新客户与新内容。"
+}

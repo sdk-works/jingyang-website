@@ -1,0 +1,292 @@
+{
+  "copy": {
+    "nav": [
+      "Home",
+      "Greenhouses",
+      "Projects",
+      "Insights",
+      "About"
+    ],
+    "consultation": "Plan your project",
+    "eyebrow": "A BETTER ENVIRONMENT FOR EVERY HARVEST",
+    "hero": "Built for growth.\nDesigned for you.",
+    "heroDesc": "Greenhouse structures, climate control and growing systems. Brought together around your crop, your climate and your ambitions.",
+    "explore": "Explore greenhouses",
+    "projects": "Discover our projects",
+    "scroll": "SCROLL TO EXPLORE",
+    "strip": [
+      "Greenhouse structures",
+      "Climate control",
+      "Fertigation systems",
+      "Design & installation"
+    ],
+    "productsTag": "GREENHOUSE SOLUTIONS",
+    "productsTitle": "Room for your next harvest.",
+    "productsDesc": "The right structure. The right systems. Built around the way you grow.",
+    "allProducts": "All solutions",
+    "learnMore": "Explore solution",
+    "processTag": "FROM IDEA TO HARVEST",
+    "processTitle": "Your ambition.\nA clear way forward.",
+    "processDesc": "A considered greenhouse starts with a conversation. Turn your site, crop and budget into a practical plan.",
+    "steps": [
+      "Understand",
+      "Design",
+      "Make & deliver",
+      "Build & support"
+    ],
+    "stepDetails": [
+      "Talk through your location, crops and growing ambitions.",
+      "Define the structure, systems and investment scope.",
+      "Coordinate manufacturing and delivery around the plan.",
+      "Support installation, commissioning and daily use."
+    ],
+    "projectTag": "PROJECT JOURNAL",
+    "projectTitle": "See what can grow.",
+    "projectDesc": "Explore greenhouse layouts, growing systems and possibilities for different crops.",
+    "allProjects": "All projects",
+    "knowledgeTag": "GROWING KNOWLEDGE",
+    "knowledgeTitle": "A little insight. A better start.",
+    "allArticles": "More insights",
+    "ctaTitle": "The next harvest\nstarts with a conversation.",
+    "ctaDesc": "Tell us where you grow, what you grow, and where you want to go.",
+    "cta": "Let’s talk about your project",
+    "demo": "JINGYANG · WEBSITE PREVIEW",
+    "demoShort": "Illustrative project",
+    "footerDesc": "Connecting greenhouse technology with the way you grow.",
+    "footerNav": "Explore",
+    "footerContact": "Get in touch",
+    "footerNote": "Company contact details are being confirmed. Please use the project form.",
+    "home": "Home",
+    "products": "Greenhouses",
+    "cases": "Projects",
+    "articles": "Insights",
+    "about": "About us",
+    "contact": "Plan your project",
+    "privacy": "Privacy notice",
+    "productsIntro": "Choose a structure for your site and crops, with the environmental systems you need.",
+    "projectsIntro": "Explore how greenhouse configurations can meet different growing needs.",
+    "articlesIntro": "Practical information on greenhouse selection, budgeting, climate and construction.",
+    "all": "All",
+    "structure": "Structures",
+    "system": "Systems",
+    "empty": "Content is being prepared.",
+    "details": "In detail",
+    "specs": "Specifications",
+    "location": "Location",
+    "area": "Growing area",
+    "crop": "Crop",
+    "aboutTitle": "Understand the grower.\nThen design the greenhouse.",
+    "aboutBody": "Our company profile, manufacturing facilities, team and credentials will be added here once verified for the public website.",
+    "contactTitle": "Let’s shape your greenhouse.",
+    "contactIntro": "Share your growing plans. We will get in touch to understand your requirements.",
+    "name": "Your name",
+    "email": "Email address",
+    "company": "Company",
+    "country": "Country / region",
+    "phone": "Phone / WhatsApp",
+    "plannedArea": "Planned area",
+    "plannedCrop": "Your crop",
+    "message": "Tell us about your project",
+    "messageHint": "For example: greenhouse type, local climate, crops and your preferred timeline.",
+    "submit": "Send project inquiry",
+    "submitting": "Sending…",
+    "consent": "I have read the privacy notice and agree to the storage and use of these details to respond to my inquiry.",
+    "success": "Your inquiry has been received. We will follow up using the contact details you provided.",
+    "failed": "Unable to send. Please try again later.",
+    "testNotice": "Local preview: submissions are saved to the demonstration CMS and are not sent to an external company.",
+    "required": "Required",
+    "back": "Back to list",
+    "noTranslation": "This translation has not been published"
+  },
+  "structure": {
+    "solutions": "Solutions",
+    "services": "Services",
+    "dealer": "Partners",
+    "resources": "Resources",
+    "productTitle": "Jingyang Greenhouse Product Series",
+    "serviceTitle": "One-Stop Service For Your Greenhouse Project",
+    "serviceDesc": "Connect planning, materials, construction and support around your location, crop and investment.",
+    "servicesList": [
+      [
+        "design",
+        "Greenhouse Design",
+        "Discuss your site, climate and crops to plan structures, layouts and supporting systems."
+      ],
+      [
+        "manufacturing",
+        "Materials & Equipment",
+        "Coordinate frames, covering materials, components and environmental systems for the agreed design."
+      ],
+      [
+        "construction",
+        "Construction & Installation",
+        "Plan construction coordination, installation guidance and commissioning around site conditions."
+      ],
+      [
+        "support",
+        "Technical & After-Sales Support",
+        "Discuss operation and maintenance support, with the scope agreed in the project contract."
+      ]
+    ],
+    "solutionTitle": "Greenhouse Applications For Different Growing Needs",
+    "solutionDesc": "Start with the crop, then select the structure and environment. Final configurations depend on climate, varieties and production plans.",
+    "applications": [
+      [
+        "vegetables",
+        "Vegetable Cultivation",
+        "Plan ventilation, screening and irrigation for tomatoes, cucumbers and leafy greens.",
+        "film"
+      ],
+      [
+        "fruit",
+        "Fruit Cultivation",
+        "Discuss greenhouse type and growing space around light, climate and crop cycles.",
+        "solar"
+      ],
+      [
+        "flowers",
+        "Flowers & Horticulture",
+        "Coordinate light, temperature, humidity and working space for horticultural production.",
+        "glass"
+      ],
+      [
+        "seedlings",
+        "Seedling & Nursery",
+        "Plan multi-span structures and systems around nursery density, irrigation and climate.",
+        "project-1"
+      ]
+    ],
+    "whoTitle": "Greenhouse Design, Construction & Supporting Systems",
+    "culture": "Our Philosophy",
+    "cultureTitle": "Quality First. Customers At The Centre.",
+    "cultureBody": "This principle is stated on Jingyang’s existing website. Our work connects greenhouse design, construction, supporting equipment and service with practical growing requirements.",
+    "capabilities": [
+      "Design & construction coordination",
+      "Structures & supporting systems",
+      "Practical growing requirements",
+      "Operation & maintenance communication"
+    ],
+    "market": "Service Regions",
+    "marketTitle": "Based In Shandong. Connected To Growing Projects.",
+    "marketBody": "The existing website lists work across Shandong, Henan, Hebei, northeastern China, Shanxi, Shaanxi, Jiangsu and Anhui. Supply, shipping and on-site service for overseas projects require destination-specific confirmation.",
+    "dealerTitle": "Connect More Greenhouse Projects With Jingyang",
+    "dealerDesc": "Contractors, agricultural project operators and equipment distributors are welcome to discuss cooperation. Supply, technical coordination and regional service are agreed for each project.",
+    "cooperation": [
+      "Project requirements",
+      "Product & system planning",
+      "Delivery coordination",
+      "Ongoing technical contact"
+    ],
+    "faqTitle": "Greenhouse Project FAQ",
+    "faqs": [
+      [
+        "How do I choose a greenhouse type?",
+        "Start with location, crops, production cycles and budget. Compare wind and snow loads, insulation and ventilation before choosing glass, PC, film or solar structures."
+      ],
+      [
+        "What information should I provide?",
+        "Share your country or region, site area, crops, preferred greenhouse and timeline. Site surveys or initial drawings can be discussed with the team."
+      ],
+      [
+        "Is there a standard price per square metre?",
+        "Cost depends on structural loads, covering materials, equipment and construction conditions. A quotation requires an agreed project configuration."
+      ],
+      [
+        "Can we discuss an overseas project?",
+        "Yes. Supply, shipping, installation arrangements and local requirements need to be confirmed for the destination."
+      ]
+    ],
+    "contactTitle": "Let’s Build Your Greenhouse Project Together",
+    "contactDesc": "Share your project location, growing area and crops so we can start with your requirements.",
+    "history": "Development History",
+    "team": "Team & Credentials",
+    "historyPending": "This section is reserved for verified founding dates and company milestones.",
+    "teamPending": "This section is reserved for actual team photographs, factory equipment and valid company credentials."
+  },
+  "principles": {
+    "title": "See How A Greenhouse Works",
+    "intro": "Switch systems and adjust the controls to explore air, light and water inside a greenhouse.",
+    "pageTitle": "How Greenhouses Work",
+    "badge": "INTERACTIVE EXPLAINER",
+    "pause": "Pause motion",
+    "play": "Play motion",
+    "reset": "Reset",
+    "enabled": "System on",
+    "disabled": "System off",
+    "toggle": "Enable this system",
+    "operation": "How it works",
+    "outcome": "What to observe",
+    "zero": "The control is at 0. Flow and equipment motion stop.",
+    "off": "This system is off. Turn it on to explore its equipment and flow direction.",
+    "note": "Conceptual illustration, not an engineering simulation. Actual performance depends on climate, structure, equipment and controls.",
+    "reduced": "Reduced motion is enabled. You can still adjust the static illustration.",
+    "diagram": "Cutaway greenhouse illustration showing roof vents, a cooling pad and exhaust fan, a shade screen and drip irrigation lines.",
+    "explore": "Explore greenhouse principles",
+    "modes": {
+      "ventilation": {
+        "name": "Natural ventilation",
+        "control": "Roof vent opening",
+        "description": "Roof vents provide an exchange path. Buoyancy and wind pressure help move air between the greenhouse and outdoors.",
+        "steps": [
+          "Air enters through side openings",
+          "Air mixes and warmer air rises",
+          "Air leaves through the roof vents"
+        ],
+        "observation": "A larger opening raises the vents and strengthens the illustrated flow. Actual exchange also depends on wind and temperature differences.",
+        "legend": [
+          "Blue dashes · incoming air",
+          "Orange dashes · outgoing air",
+          "Roof vents · opening position"
+        ]
+      },
+      "cooling": {
+        "name": "Pad & fan cooling",
+        "control": "Fan intensity (illustrative)",
+        "description": "An exhaust fan draws air through a wetted pad. Evaporation absorbs heat as air enters, then air crosses the growing area and exits.",
+        "steps": [
+          "A pump wets the cooling pad",
+          "The fan draws air through the pad",
+          "Air crosses the crop area and exits"
+        ],
+        "observation": "Higher fan intensity speeds up the illustrated flow. Evaporative cooling is limited by the outdoor wet-bulb depression and is less effective in humid conditions.",
+        "legend": [
+          "Blue panel · cooling pad",
+          "Blue dashes · airflow",
+          "Rotating blades · exhaust fan"
+        ]
+      },
+      "shading": {
+        "name": "Shade control",
+        "control": "Screen deployment",
+        "description": "A shade screen deploys along its supports to reduce solar radiation entering the growing area. Deployment indicates coverage, not the material’s shading factor.",
+        "steps": [
+          "Solar radiation reaches the greenhouse",
+          "The drive deploys the screen",
+          "The screen intercepts part of the radiation"
+        ],
+        "observation": "Greater deployment covers more of the roof and dims the rays below. Operation should account for crop light needs and ventilation.",
+        "legend": [
+          "Yellow lines · solar radiation",
+          "Green mesh · shade screen",
+          "Lower rays · transmitted light"
+        ]
+      },
+      "irrigation": {
+        "name": "Drip fertigation",
+        "control": "Delivery intensity (illustrative)",
+        "description": "Mixed and filtered nutrient solution travels through the main pipe and drip lines to emitters at the root zone.",
+        "steps": [
+          "Mixing and filtration",
+          "Pumping through main and lateral lines",
+          "Emitters deliver solution to the roots"
+        ],
+        "observation": "Higher intensity speeds up the illustrated droplets and pipe flow. Actual volume, frequency and concentration depend on crops, growing media and water quality.",
+        "legend": [
+          "Tank · mixing and filtration",
+          "Blue lines · main and laterals",
+          "Falling drops · root-zone delivery"
+        ]
+      }
+    }
+  }
+}

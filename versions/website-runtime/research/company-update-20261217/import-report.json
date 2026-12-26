@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-17T03-45-07-527Z",
+  "backup": "backups/before-materials-import-2026-12-17T03-45-07-527Z.db",
+  "products": 21,
+  "structures": 13,
+  "systems": 8,
+  "projects": 10,
+  "images": 45,
+  "languages": [
+    "zh",
+    "en",
+    "es",
+    "fr",
+    "ar",
+    "ru"
+  ],
+  "inquiriesPreserved": true,
+  "archived": [
+    "pc-panel",
+    "shandong-sunrise-seed",
+    "liaocheng-ruitai"
+  ]
+}
